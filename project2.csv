@@ -1,0 +1,1201 @@
+admission_id,patient_id,age,gender,department,primary_diagnosis,admission_type,admission_date,discharge_date,billing_amount,insurance_provider,discharge_status,readmitted_30d,length_of_stay_days
+ADM-11171,PAT-1157,33,Male,Oncology,Breast Cancer,Elective,2025-03-27 12:00:00,2025-04-09 15:00:00,102506.59,ICICI Lombard,Against Medical Advice,No,13
+ADM-10922,PAT-1230,,Female,Orthopedics,Lumbar Disc Herniation,Emergency,2025-08-23 00:00:00,2025-12-08 00:00:00,111444.96,Self-Pay,Rehab Facility,No,107
+ADM-10352,PAT-1091,43,Male,Pulmonology,COPD Exacerbation,Elective,2026-09-25 13:00:00,2026-10-05 18:00:00,61161.67,Ayushman Bharat,Against Medical Advice,No,10
+ADM-11034,PAT-1636,57,Male,Pulmonology,Pneumonia,Elective,2026-07-14 00:00:00,2026-12-07 14:00:00,8202.86,ICICI Lombard,Discharged Home,No,146
+ADM-10743,PAT-1133,24,Female,Orthopedics,Lumbar Disc Herniation,Elective,2025-02-24 11:00:00,2025-04-03 18:00:00,58340.28,Ayushman Bharat,Discharged Home,Yes,38
+ADM-10548,PAT-1848,45,,Cardiology,Hypertension,Elective,2025-02-28 03:00:00,2025-03-18 10:00:00,250442.39,ICICI Lombard,Transferred,No,18
+ADM-10982,PAT-1207,55,Male,General Medicine,Urinary Tract Infection,Urgent,2026-06-16 15:00:00,2026-06-26 01:00:00,42279.22,Self-Pay,Rehab Facility,No,9
+ADM-10018,PAT-1315,23,Male,Orthopedics,Hip Fracture,Elective,2026-07-28 13:00:00,2026-08-08 01:00:00,127137.54,ICICI Lombard,Against Medical Advice,No,10
+ADM-10502,PAT-1566,59,Female,Cardiology,Heart Failure,Elective,2025-01-12 20:00:00,2025-01-31 23:00:00,251667.29,Ayushman Bharat,Rehab Facility,No,19
+ADM-10966,PAT-1270,39,Female,Cardiology,Hypertension,Emergency,2026-09-29 11:00:00,2026-12-09 23:00:00,191303.93,HDFC ERGO,Transferred,No,71
+ADM-10288,PAT-1627,61,Male,Cardiology,Hypertension,Urgent,2026-04-26 18:00:00,2026-08-05 01:00:00,67004.6,ICICI Lombard,Discharged Home,No,100
+ADM-10339,PAT-1020,22,Female,Pulmonology,Pulmonary Embolism,Elective,2025-01-21 22:00:00,2025-01-30 08:00:00,79346.87,HDFC ERGO,Rehab Facility,No,8
+ADM-10732,PAT-1565,48,Female,Cardiology,Acute Myocardial Infarction,Emergency,2026-01-28 06:00:00,2026-02-15 16:00:00,223352.61,HDFC ERGO,Against Medical Advice,No,18
+ADM-10808,PAT-1596,69,,Oncology,Lymphoma,Urgent,2026-01-09 17:00:00,2026-10-08 12:00:00,254917.97,Self-Pay,Rehab Facility,No,271
+ADM-10383,PAT-1683,59,Male,Oncology,Lymphoma,Elective,2025-08-27 12:00:00,2025-09-07 21:00:00,95803.55,,Rehab Facility,No,11
+ADM-11100,PAT-1361,69,Female,Neurology,Epilepsy,Urgent,2026-02-26 06:00:00,2026-03-17 11:00:00,256210.4,Self-Pay,Transferred,No,19
+ADM-10608,PAT-1023,49,Female,Oncology,Lymphoma,Urgent,2025-04-04 11:00:00,2025-05-04 23:00:00,9357.69,HDFC ERGO,Transferred,No,30
+ADM-10583,PAT-1514,52,Male,Pulmonology,Pulmonary Embolism,Elective,2025-02-14 00:00:00,2025-02-27 00:00:00,57468.62,HDFC ERGO,Against Medical Advice,No,13
+ADM-10489,PAT-1096,39,Male,Orthopedics,Lumbar Disc Herniation,Urgent,2026-01-08 11:00:00,2026-01-10 13:00:00,13900.94,HDFC ERGO,Discharged Home,No,2
+ADM-11003,PAT-1312,87,Male,Orthopedics,Lumbar Disc Herniation,Urgent,2025-04-19 00:00:00,2025-04-26 00:00:00,81727.49,,Rehab Facility,Yes,7
+ADM-10573,PAT-1658,36,,Pulmonology,COPD Exacerbation,Urgent,2025-06-23 00:00:00,2025-07-07 00:00:00,174463.36,Ayushman Bharat,Rehab Facility,No,14
+ADM-10842,PAT-1501,88,Female,Neurology,Epilepsy,Elective,2026-02-18 16:00:00,2026-02-22 03:00:00,27182.27,Ayushman Bharat,Transferred,No,3
+ADM-10813,PAT-1784,85,Male,Oncology,Lung Carcinoma,Elective,2025-07-16 08:00:00,2025-07-29 17:00:00,153983.39,HDFC ERGO,Against Medical Advice,No,13
+ADM-11084,PAT-1073,20,Female,Cardiology,Acute Myocardial Infarction,Elective,2025-04-03 11:00:00,2025-10-02 10:00:00,137612.68,HDFC ERGO,Discharged Home,No,181
+ADM-10431,PAT-1433,72,Male,Pulmonology,Pulmonary Embolism,Urgent,2025-11-20 00:00:00,2025-12-11 00:00:00,84536.01,,Rehab Facility,Yes,21
+ADM-10936,PAT-1701,42,Female,Orthopedics,Lumbar Disc Herniation,Emergency,2025-11-06 20:00:00,2025-11-17 03:00:00,156772.99,HDFC ERGO,Rehab Facility,No,10
+ADM-10247,PAT-1541,27,,Neurology,Epilepsy,Urgent,2025-04-18 00:00:00,2025-10-04 00:00:00,79322.1,,Rehab Facility,No,169
+ADM-10204,PAT-1656,26,,Pulmonology,COPD Exacerbation,Elective,2026-04-06 00:00:00,2026-05-30 00:00:00,43289.62,HDFC ERGO,Against Medical Advice,No,54
+ADM-11055,PAT-1740,40,Female,Orthopedics,Hip Fracture,Elective,2025-02-04 04:00:00,2025-03-04 15:00:00,4609.52,,Rehab Facility,No,28
+ADM-10908,PAT-1059,84,Female,Oncology,Breast Cancer,Urgent,2025-09-26 22:00:00,2025-10-12 02:00:00,77829.54,Star Health,Against Medical Advice,No,15
+ADM-10452,PAT-1026,49,Male,Neurology,Ischemic Stroke,Urgent,2026-07-16 13:00:00,2026-07-19 19:00:00,21287.71,HDFC ERGO,Against Medical Advice,Yes,3
+ADM-11060,PAT-1743,66,Male,Orthopedics,Knee Osteoarthritis,Emergency,2025-11-12 20:00:00,2025-12-19 01:00:00,60719.66,ICICI Lombard,Discharged Home,No,36
+ADM-11031,PAT-1207,44,Male,Oncology,Lung Carcinoma,Urgent,2026-05-21 06:00:00,2026-08-06 14:00:00,119038.04,ICICI Lombard,Discharged Home,No,77
+ADM-10179,PAT-1483,82,Male,Pulmonology,Asthma,Elective,2025-02-25 04:00:00,2025-02-28 08:00:00,41619.5,ICICI Lombard,Transferred,Yes,3
+ADM-10589,PAT-1159,44,Female,General Medicine,Urinary Tract Infection,Emergency,2025-12-17 22:00:00,2025-12-27 07:00:00,133283.09,,Transferred,Yes,9
+ADM-10248,PAT-1690,72,Male,Orthopedics,Femur Fracture,Urgent,2025-12-12 21:00:00,2025-12-16 06:00:00,22481.92,Ayushman Bharat,Rehab Facility,No,3
+ADM-10464,PAT-1149,43,Male,Cardiology,Hypertension,Urgent,2025-11-10 22:00:00,2025-12-02 02:00:00,106739.27,ICICI Lombard,Against Medical Advice,Yes,21
+ADM-10993,PAT-1675,25,Male,General Medicine,Dengue Fever,Emergency,2026-04-14 13:00:00,2026-04-18 17:00:00,64752.93,HDFC ERGO,Transferred,No,4
+ADM-10686,PAT-1824,58,,Oncology,Lung Carcinoma,Emergency,2025-04-20 00:00:00,2025-04-23 00:00:00,44622.48,Self-Pay,Discharged Home,Yes,3
+ADM-10760,PAT-1404,85,Female,Cardiology,Hypertension,Emergency,2026-02-25 01:00:00,2026-11-02 00:00:00,214148.1,,Rehab Facility,No,249
+ADM-10951,PAT-1046,67,Male,General Medicine,Sepsis,Emergency,2026-01-26 00:00:00,2026-01-28 00:00:00,26564.15,,Transferred,Yes,2
+ADM-10181,PAT-1775,42,Male,Pulmonology,Pneumonia,Emergency,2025-12-19 09:00:00,2025-12-22 11:00:00,46224.44,ICICI Lombard,Against Medical Advice,No,3
+ADM-11082,PAT-1379,80,Female,Oncology,Lymphoma,Emergency,2026-03-10 05:00:00,2026-03-12 10:00:00,20083.79,Star Health,Rehab Facility,No,2
+ADM-10626,PAT-1804,58,,Neurology,Epilepsy,Emergency,2025-03-12 00:00:00,2025-11-25 00:00:00,69607.45,Ayushman Bharat,Against Medical Advice,Yes,258
+ADM-10360,PAT-1216,54,Male,Cardiology,Hypertension,Emergency,2026-02-13 08:00:00,2026-02-19 12:00:00,94479.64,,Transferred,No,6
+ADM-10700,PAT-1017,59,Male,General Medicine,Sepsis,Elective,2026-01-20 17:00:00,2026-01-22 04:00:00,10324.28,Star Health,Discharged Home,No,1
+ADM-11058,PAT-1521,71,Female,General Medicine,Dengue Fever,Emergency,2025-05-14 08:00:00,2025-05-16 18:00:00,24212.22,Ayushman Bharat,Discharged Home,No,2
+ADM-10059,PAT-1101,32,,Pulmonology,Pulmonary Embolism,Elective,2025-08-22 13:00:00,2025-08-28 21:00:00,44813.84,Star Health,Discharged Home,No,6
+ADM-11181,PAT-1393,45,Female,Pulmonology,Asthma,Emergency,2026-05-07 11:00:00,2026-06-27 02:00:00,81241.06,Self-Pay,Discharged Home,No,50
+ADM-10948,PAT-1122,56,Female,Oncology,Lung Carcinoma,Emergency,2026-02-12 16:00:00,2026-03-06 04:00:00,344665.51,HDFC ERGO,Against Medical Advice,No,21
+ADM-11148,PAT-1719,66,Male,Neurology,Ischemic Stroke,Emergency,2026-01-29 02:00:00,2026-02-16 07:00:00,275019.03,Star Health,Rehab Facility,No,18
+ADM-10318,PAT-1165,23,Male,Oncology,Lymphoma,Elective,2026-01-14 05:00:00,2026-01-21 14:00:00,41338.29,Star Health,Against Medical Advice,No,7
+ADM-10367,PAT-1496,75,Male,Orthopedics,Lumbar Disc Herniation,Urgent,2026-02-06 01:00:00,2026-02-12 02:00:00,51611.91,ICICI Lombard,Discharged Home,No,6
+ADM-10010,PAT-1032,27,Male,Orthopedics,Femur Fracture,Emergency,2026-07-07 00:00:00,2026-07-19 00:00:00,125506.04,,Discharged Home,No,12
+ADM-10454,PAT-1488,51,Male,Pulmonology,Pneumonia,Emergency,2026-01-23 18:00:00,2026-02-04 23:00:00,206366.23,HDFC ERGO,Against Medical Advice,No,12
+ADM-10354,PAT-1254,76,Male,Cardiology,Acute Myocardial Infarction,Elective,2026-02-20 09:00:00,2026-12-02 21:00:00,36358.2,ICICI Lombard,Discharged Home,No,285
+ADM-10854,PAT-1640,61,,Cardiology,Acute Myocardial Infarction,Emergency,2026-09-03 09:00:00,2026-09-16 12:00:00,103020.32,Star Health,Discharged Home,No,13
+ADM-10872,PAT-1181,88,Male,Orthopedics,Femur Fracture,Elective,2025-01-05 01:00:00,2025-04-20 14:00:00,49290.92,Ayushman Bharat,Against Medical Advice,No,105
+ADM-10165,PAT-1713,87,Male,Pulmonology,Asthma,Emergency,2025-04-16 11:00:00,2025-09-04 01:00:00,39692.17,Star Health,Discharged Home,No,140
+ADM-10511,PAT-1472,69,Male,Oncology,Lung Carcinoma,Elective,2026-10-23 00:00:00,2026-10-26 08:00:00,34112.73,ICICI Lombard,Against Medical Advice,No,3
+ADM-10879,PAT-1319,66,Male,Neurology,Migraine,Elective,2026-08-26 08:00:00,2026-09-06 19:00:00,63583.22,ICICI Lombard,Transferred,No,11
+ADM-10376,PAT-1352,,Female,Pulmonology,Pulmonary Embolism,Urgent,2025-07-30 17:00:00,2025-10-08 03:00:00,119248.49,Ayushman Bharat,Transferred,Yes,69
+ADM-10630,PAT-1193,44,Male,Orthopedics,Hip Fracture,Urgent,2026-09-09 01:00:00,2026-09-22 04:00:00,97444.03,ICICI Lombard,Transferred,No,13
+ADM-10651,PAT-1771,40,,General Medicine,Urinary Tract Infection,Elective,2026-06-10 21:00:00,2026-09-24 17:00:00,64309.3,HDFC ERGO,Rehab Facility,No,105
+ADM-10994,PAT-1834,28,Male,Neurology,Parkinson's Disease,Emergency,2026-02-16 18:00:00,2026-12-02 14:00:00,22538.97,HDFC ERGO,Transferred,No,288
+ADM-11065,PAT-1778,63,Female,Pulmonology,Asthma,Emergency,2026-08-19 20:00:00,2026-08-25 07:00:00,82825.08,ICICI Lombard,Transferred,No,5
+ADM-10142,PAT-1322,49,Male,Pulmonology,Pneumonia,Urgent,2026-08-09 19:00:00,2026-09-21 05:00:00,150565.98,Ayushman Bharat,Rehab Facility,No,42
+ADM-11032,PAT-1238,19,Male,Cardiology,Acute Myocardial Infarction,Urgent,2026-10-15 13:00:00,2026-10-16 16:00:00,11981.48,HDFC ERGO,Discharged Home,Yes,1
+ADM-10152,PAT-1820,59,Male,General Medicine,Sepsis,Emergency,2025-07-27 04:00:00,2025-08-09 14:00:00,142526.87,Ayushman Bharat,Rehab Facility,No,13
+ADM-10772,PAT-1631,33,Female,General Medicine,Dengue Fever,Emergency,2025-04-28 12:00:00,2025-08-05 16:00:00,152965.49,HDFC ERGO,Transferred,No,99
+ADM-10739,PAT-1156,41,Female,Cardiology,Acute Myocardial Infarction,Elective,2026-06-27 09:00:00,2026-10-06 00:00:00,152254.3,ICICI Lombard,Against Medical Advice,No,100
+ADM-10527,PAT-1695,35,Female,Orthopedics,Knee Osteoarthritis,Elective,2026-07-22 06:00:00,2026-07-27 11:00:00,52345.14,HDFC ERGO,Against Medical Advice,No,5
+ADM-10187,PAT-1410,76,Male,General Medicine,Dengue Fever,Urgent,2025-06-20 03:00:00,2025-06-23 15:00:00,16455.82,Self-Pay,Against Medical Advice,No,3
+ADM-11103,PAT-1429,85,Female,General Medicine,Type 2 Diabetes,Elective,2026-02-14 08:00:00,2026-02-21 10:00:00,35150.38,Self-Pay,Rehab Facility,No,7
+ADM-10491,PAT-1758,19,Female,Cardiology,Hypertension,Emergency,2026-07-08 12:00:00,2026-10-08 16:00:00,33471.89,,Discharged Home,No,92
+ADM-10955,PAT-1668,37,Male,Pulmonology,Pneumonia,Elective,2025-06-28 12:00:00,2025-09-07 13:00:00,109160.15,ICICI Lombard,Against Medical Advice,No,71
+ADM-10246,PAT-1538,50,Male,Neurology,Ischemic Stroke,Emergency,2025-02-08 20:00:00,2025-08-18 22:00:00,231260.71,Self-Pay,Rehab Facility,No,191
+ADM-10455,PAT-1362,82,Male,Neurology,Epilepsy,Elective,2026-10-13 02:00:00,2026-10-23 09:00:00,52285.86,ICICI Lombard,Against Medical Advice,No,10
+ADM-10192,PAT-1733,75,Male,Cardiology,Heart Failure,Elective,2025-12-30 20:00:00,2026-10-01 05:00:00,60594.76,Self-Pay,Transferred,No,274
+ADM-10130,PAT-1770,26,Male,Cardiology,Atrial Fibrillation,Elective,2025-07-21 14:00:00,2025-07-25 19:00:00,29909.36,Ayushman Bharat,Transferred,Yes,4
+ADM-10504,PAT-1184,81,,Neurology,Parkinson's Disease,Emergency,2026-01-06 02:00:00,2026-05-18 00:00:00,148559.56,ICICI Lombard,Discharged Home,No,131
+ADM-10201,PAT-1117,75,Female,Pulmonology,COPD Exacerbation,Urgent,2025-08-12 14:00:00,2025-11-25 12:00:00,171049.99,Star Health,Rehab Facility,No,104
+ADM-10298,PAT-1580,63,Male,Pulmonology,Pulmonary Embolism,Emergency,2026-10-10 20:00:00,2026-10-13 02:00:00,22166.43,,Transferred,No,2
+ADM-10551,PAT-1784,51,,General Medicine,Sepsis,Urgent,2025-06-28 00:00:00,2025-12-07 00:00:00,87505.98,HDFC ERGO,Discharged Home,No,162
+ADM-10692,PAT-1755,71,Male,Orthopedics,Femur Fracture,Urgent,2025-02-06 12:00:00,2025-08-06 13:00:00,35609.2,ICICI Lombard,Rehab Facility,Yes,181
+ADM-10704,PAT-1007,28,Male,Neurology,Parkinson's Disease,Emergency,2025-05-06 17:00:00,2025-07-06 04:00:00,11691.7,ICICI Lombard,Rehab Facility,No,60
+ADM-10572,PAT-1227,53,Female,Neurology,Parkinson's Disease,Emergency,2026-05-24 23:00:00,2026-07-06 05:00:00,,Ayushman Bharat,Discharged Home,No,42
+ADM-10973,PAT-1400,75,,Neurology,Epilepsy,Emergency,2025-05-17 00:00:00,2025-05-23 00:00:00,47729.98,HDFC ERGO,Transferred,Yes,6
+ADM-10516,PAT-1133,64,Female,General Medicine,Dengue Fever,Emergency,2025-03-19 11:00:00,2025-12-03 08:00:00,47859.1,HDFC ERGO,Rehab Facility,No,258
+ADM-10929,PAT-1520,79,Female,Oncology,Colorectal Cancer,Elective,2025-02-24 21:00:00,2025-03-01 06:00:00,,ICICI Lombard,Transferred,Yes,4
+ADM-10530,PAT-1062,83,Female,Pulmonology,Pneumonia,Urgent,2025-05-28 17:00:00,2025-06-10 01:00:00,126922.17,Ayushman Bharat,Transferred,No,12
+ADM-10977,PAT-1328,70,Male,Oncology,Breast Cancer,Elective,2025-02-21 12:00:00,2025-05-03 23:00:00,71565.82,Star Health,Transferred,No,71
+ADM-10477,PAT-1173,46,Male,Neurology,Ischemic Stroke,Urgent,2025-08-12 03:00:00,2025-12-20 05:00:00,114474.79,ICICI Lombard,Rehab Facility,Yes,130
+ADM-11019,PAT-1654,75,Male,General Medicine,Urinary Tract Infection,Urgent,2026-01-07 15:00:00,2026-06-26 09:00:00,32290.26,Self-Pay,Discharged Home,No,169
+ADM-10925,PAT-1772,87,Female,Neurology,Ischemic Stroke,Emergency,2026-08-31 23:00:00,2026-09-20 06:00:00,297113.93,HDFC ERGO,Against Medical Advice,No,19
+ADM-10796,PAT-1412,65,Male,Oncology,Breast Cancer,Elective,2025-07-16 23:00:00,2025-07-18 10:00:00,8406.32,Self-Pay,Discharged Home,No,1
+ADM-10167,PAT-1231,25,Female,Pulmonology,COPD Exacerbation,Urgent,2025-12-19 17:00:00,2025-12-27 03:00:00,57242.56,Self-Pay,Transferred,No,7
+ADM-10677,PAT-1251,42,Male,Orthopedics,Femur Fracture,Urgent,2026-02-23 11:00:00,2026-03-06 16:00:00,60853.94,Self-Pay,Against Medical Advice,No,11
+ADM-10323,PAT-1727,35,Female,Orthopedics,Lumbar Disc Herniation,Urgent,2026-01-06 06:00:00,2026-05-18 01:00:00,,,Against Medical Advice,Yes,131
+ADM-10427,PAT-1368,39,Female,General Medicine,Dengue Fever,Emergency,2026-05-22 00:00:00,2026-09-05 00:00:00,119473.25,ICICI Lombard,Against Medical Advice,Yes,106
+ADM-10846,PAT-1224,68,Male,Orthopedics,Lumbar Disc Herniation,Elective,2025-01-10 02:00:00,2025-09-17 18:00:00,113683.1,HDFC ERGO,Against Medical Advice,No,250
+ADM-10409,PAT-1008,54,,Neurology,Parkinson's Disease,Urgent,2026-03-11 00:00:00,2026-11-19 11:00:00,132420.8,Self-Pay,Against Medical Advice,No,253
+ADM-10953,PAT-1649,55,Male,Orthopedics,Knee Osteoarthritis,Urgent,2026-11-12 21:00:00,2026-11-24 00:00:00,91825.36,HDFC ERGO,Rehab Facility,No,11
+ADM-10425,PAT-1750,49,Female,Oncology,Breast Cancer,Urgent,2025-08-16 19:00:00,2025-08-30 04:00:00,165928.54,HDFC ERGO,Transferred,No,13
+ADM-10604,PAT-1689,69,Male,Pulmonology,Pulmonary Embolism,Urgent,2025-12-20 02:00:00,2025-12-24 14:00:00,29982.85,ICICI Lombard,Against Medical Advice,No,4
+ADM-10969,PAT-1541,68,Female,Neurology,Parkinson's Disease,Emergency,2026-07-23 13:00:00,2026-07-26 23:00:00,29717.68,Star Health,Discharged Home,No,3
+ADM-10237,PAT-1848,51,Male,General Medicine,Urinary Tract Infection,Elective,2026-06-11 04:00:00,2026-10-27 23:00:00,65260.4,HDFC ERGO,Rehab Facility,No,138
+ADM-10724,PAT-1149,83,Female,Cardiology,Heart Failure,Urgent,2025-06-18 07:00:00,2025-09-07 14:00:00,146862.46,Star Health,Transferred,No,81
+ADM-10744,PAT-1360,57,Male,Orthopedics,Hip Fracture,Emergency,2026-07-30 08:00:00,2026-07-31 09:00:00,10949.26,ICICI Lombard,Discharged Home,No,1
+ADM-10217,PAT-1793,73,Male,General Medicine,Type 2 Diabetes,Urgent,2026-01-07 21:00:00,2026-06-27 13:00:00,46172.97,Ayushman Bharat,Transferred,Yes,170
+ADM-10738,PAT-1094,40,Male,Oncology,Lymphoma,Emergency,2025-06-09 00:00:00,2025-08-30 00:00:00,107312.21,,Transferred,No,82
+ADM-10814,PAT-1770,18,Female,Oncology,Lymphoma,Elective,2025-06-03 00:00:00,2025-10-03 00:00:00,48943.92,Ayushman Bharat,Discharged Home,Yes,122
+ADM-10526,PAT-1146,43,Female,Oncology,Colorectal Cancer,Emergency,2025-02-02 15:00:00,2025-02-14 19:00:00,205284.22,Self-Pay,Against Medical Advice,No,12
+ADM-10734,PAT-1629,20,Male,Neurology,Parkinson's Disease,Elective,2026-02-07 11:00:00,2026-06-21 10:00:00,112884.89,Ayushman Bharat,Transferred,No,133
+ADM-11168,PAT-1233,18,Female,Cardiology,Hypertension,Elective,2025-06-17 04:00:00,2025-06-24 14:00:00,64597.56,,Against Medical Advice,No,7
+ADM-11130,PAT-1464,70,Female,Orthopedics,Femur Fracture,Urgent,2026-08-09 22:00:00,2026-08-28 19:00:00,126204.67,Ayushman Bharat,Against Medical Advice,No,18
+ADM-10542,PAT-1277,31,Male,General Medicine,Urinary Tract Infection,Elective,2026-05-05 09:00:00,2026-05-18 13:00:00,154041.24,,Discharged Home,No,13
+ADM-10183,PAT-1789,24,Male,Cardiology,Heart Failure,Emergency,2025-04-29 13:00:00,2025-05-14 20:00:00,209395.28,Star Health,Rehab Facility,Yes,15
+ADM-10930,PAT-1640,47,Female,Pulmonology,COPD Exacerbation,Elective,2025-01-04 08:00:00,2025-06-04 16:00:00,66416.35,ICICI Lombard,Transferred,Yes,151
+ADM-11194,PAT-1070,50,Male,Orthopedics,Femur Fracture,Emergency,2026-04-23 06:00:00,2026-04-28 11:00:00,51208.59,ICICI Lombard,Discharged Home,No,5
+ADM-10413,PAT-1210,85,Male,General Medicine,Urinary Tract Infection,Urgent,2025-01-18 12:00:00,2025-12-01 05:00:00,50849.55,HDFC ERGO,Rehab Facility,No,316
+ADM-10642,PAT-1794,,,Orthopedics,Lumbar Disc Herniation,Urgent,2025-03-09 00:00:00,2025-08-24 00:00:00,94733.73,Self-Pay,Against Medical Advice,No,168
+ADM-10051,PAT-1749,55,Male,Pulmonology,Pneumonia,Emergency,2025-05-16 17:00:00,2025-05-23 02:00:00,98875.99,Star Health,Against Medical Advice,No,6
+ADM-10668,PAT-1181,47,Male,General Medicine,Sepsis,Emergency,2026-06-09 07:00:00,2026-09-16 18:00:00,140582.98,ICICI Lombard,Against Medical Advice,No,99
+ADM-11116,PAT-1783,27,Male,General Medicine,Type 2 Diabetes,Elective,2026-05-02 06:00:00,2026-08-02 07:00:00,40031.58,Self-Pay,Transferred,No,92
+ADM-10110,PAT-1713,37,Male,General Medicine,Dengue Fever,Emergency,2025-08-19 09:00:00,2025-09-02 21:00:00,88329.98,ICICI Lombard,Transferred,No,14
+ADM-10529,PAT-1635,55,Male,General Medicine,Dengue Fever,Urgent,2025-01-20 00:00:00,2025-07-01 00:00:00,160991.94,Ayushman Bharat,Rehab Facility,Yes,162
+ADM-10054,PAT-1686,87,Female,Oncology,Breast Cancer,Elective,2026-02-11 03:00:00,2026-11-18 13:00:00,128320.55,,Rehab Facility,No,280
+ADM-10824,PAT-1414,27,Male,Pulmonology,COPD Exacerbation,Urgent,2025-02-06 17:00:00,2025-05-23 10:00:00,97965.01,Self-Pay,Rehab Facility,Yes,105
+ADM-10849,PAT-1683,41,Female,Pulmonology,COPD Exacerbation,Emergency,2025-07-26 00:00:00,2025-07-31 05:00:00,32994.34,ICICI Lombard,Transferred,No,5
+ADM-10461,PAT-1404,60,Male,Orthopedics,Femur Fracture,Urgent,2025-07-10 11:00:00,2025-09-30 03:00:00,53105.03,Ayushman Bharat,Transferred,No,81
+ADM-10175,PAT-1622,57,Female,Pulmonology,Pulmonary Embolism,Elective,2025-12-24 14:00:00,2025-12-29 18:00:00,41364.75,ICICI Lombard,Rehab Facility,No,5
+ADM-10384,PAT-1574,28,Female,Oncology,Lung Carcinoma,Urgent,2026-05-07 00:00:00,2026-06-19 00:00:00,,,Against Medical Advice,No,43
+ADM-10459,PAT-1364,,Male,Cardiology,Atrial Fibrillation,Urgent,2025-07-10 12:00:00,2025-07-22 13:00:00,63660.79,HDFC ERGO,Rehab Facility,No,12
+ADM-10046,PAT-1419,37,Male,General Medicine,Urinary Tract Infection,Urgent,2026-02-15 02:00:00,2026-12-02 20:00:00,15016.56,HDFC ERGO,Rehab Facility,Yes,290
+ADM-10622,PAT-1234,78,,Neurology,Epilepsy,Elective,2025-08-12 23:00:00,2025-12-21 11:00:00,,Ayushman Bharat,Rehab Facility,No,130
+ADM-10105,PAT-1572,57,Female,Cardiology,Atrial Fibrillation,Emergency,2025-08-15 19:00:00,2025-12-08 18:00:00,19021.61,HDFC ERGO,Transferred,No,114
+ADM-10443,PAT-1744,38,Male,Oncology,Colorectal Cancer,Elective,2026-04-30 11:00:00,2026-05-13 18:00:00,93371.96,ICICI Lombard,Discharged Home,No,13
+ADM-10522,PAT-1469,,Male,Pulmonology,COPD Exacerbation,Elective,2026-06-16 23:00:00,2026-06-28 00:00:00,72516.71,,Against Medical Advice,Yes,11
+ADM-10856,PAT-1076,37,Male,Orthopedics,Hip Fracture,Elective,2025-05-17 14:00:00,2025-07-05 11:00:00,60803.42,Ayushman Bharat,Discharged Home,No,48
+ADM-10662,PAT-1548,62,Male,Pulmonology,Asthma,Urgent,2025-01-07 14:00:00,2025-07-13 17:00:00,124917.42,ICICI Lombard,Rehab Facility,No,187
+ADM-10702,PAT-1537,68,Female,Orthopedics,Knee Osteoarthritis,Elective,2025-06-12 03:00:00,2025-06-25 08:00:00,,Ayushman Bharat,Discharged Home,No,13
+ADM-10147,PAT-1508,64,Male,General Medicine,Urinary Tract Infection,Emergency,2025-09-19 00:00:00,2025-09-29 00:00:00,61479.5,HDFC ERGO,Transferred,No,10
+ADM-10321,PAT-1682,36,Female,General Medicine,Dengue Fever,Elective,2025-01-13 09:00:00,2025-01-19 15:00:00,39294.62,HDFC ERGO,Against Medical Advice,No,6
+ADM-10356,PAT-1320,34,Female,Neurology,Parkinson's Disease,Elective,2025-07-10 04:00:00,2025-09-27 19:00:00,125535.31,Ayushman Bharat,Discharged Home,No,79
+ADM-10538,PAT-1829,18,Male,General Medicine,Urinary Tract Infection,Emergency,2026-10-20 16:00:00,2026-10-28 20:00:00,78450.07,Ayushman Bharat,Against Medical Advice,Yes,8
+ADM-10758,PAT-1345,82,Female,Orthopedics,Lumbar Disc Herniation,Urgent,2026-02-16 00:00:00,2026-05-02 00:00:00,114470.75,Ayushman Bharat,Discharged Home,No,75
+ADM-11104,PAT-1010,,Female,Orthopedics,Femur Fracture,Emergency,2026-01-04 13:00:00,2026-12-04 16:00:00,175172.16,Self-Pay,Rehab Facility,Yes,334
+ADM-11101,PAT-1608,,Female,Pulmonology,COPD Exacerbation,Emergency,2026-02-24 12:00:00,2026-02-25 17:00:00,6249.81,ICICI Lombard,Discharged Home,Yes,1
+ADM-10231,PAT-1124,43,Male,Oncology,Breast Cancer,Elective,2025-12-30 10:00:00,2026-01-21 19:00:00,178643.84,ICICI Lombard,Against Medical Advice,No,22
+ADM-10619,PAT-1000,70,Male,Neurology,Epilepsy,Elective,2026-04-06 15:00:00,2026-06-21 20:00:00,116717.05,HDFC ERGO,Against Medical Advice,No,76
+ADM-10777,PAT-1278,84,,Neurology,Ischemic Stroke,Emergency,2026-04-08 00:00:00,2026-12-08 00:00:00,133480.3,,Against Medical Advice,No,244
+ADM-10752,PAT-1375,63,Female,Oncology,Lung Carcinoma,Emergency,2025-11-14 00:00:00,2025-11-18 00:00:00,22510.12,Ayushman Bharat,Discharged Home,No,4
+ADM-10252,PAT-1649,66,Male,Neurology,Migraine,Urgent,2026-02-08 00:00:00,2026-08-13 00:00:00,153724.88,Ayushman Bharat,Rehab Facility,No,186
+ADM-10492,PAT-1406,43,Female,Neurology,Migraine,Elective,2026-09-19 00:00:00,2026-11-09 00:00:00,67747.9,Self-Pay,Against Medical Advice,No,51
+ADM-10334,PAT-1238,81,Male,Pulmonology,Pulmonary Embolism,Elective,2026-03-05 21:00:00,2026-05-14 04:00:00,88190.3,Star Health,Discharged Home,No,69
+ADM-10058,PAT-1411,31,Female,Pulmonology,COPD Exacerbation,Emergency,2025-11-26 19:00:00,2025-11-29 21:00:00,37728.62,Self-Pay,Against Medical Advice,No,3
+ADM-10391,PAT-1623,19,Female,Orthopedics,Femur Fracture,Elective,2026-06-07 02:00:00,2026-07-19 13:00:00,159282.99,Self-Pay,Rehab Facility,No,42
+ADM-11035,PAT-1507,36,Female,Neurology,Migraine,Urgent,2026-01-11 00:00:00,2026-10-24 00:00:00,34932.58,HDFC ERGO,Discharged Home,No,286
+ADM-11043,PAT-1261,72,,Oncology,Lymphoma,Emergency,2025-08-08 14:00:00,2025-08-21 15:00:00,,,Discharged Home,No,13
+ADM-10914,PAT-1554,88,Male,Orthopedics,Knee Osteoarthritis,Elective,2026-08-10 09:00:00,2026-10-15 12:00:00,85784.24,ICICI Lombard,Rehab Facility,No,66
+ADM-10229,PAT-1410,41,Male,Orthopedics,Hip Fracture,Urgent,2025-04-10 00:00:00,2025-10-13 00:00:00,103645.34,,Rehab Facility,No,186
+ADM-10495,PAT-1079,36,Male,Pulmonology,COPD Exacerbation,Emergency,2026-04-15 04:00:00,2026-04-23 10:00:00,83606.73,HDFC ERGO,Against Medical Advice,No,8
+ADM-10691,PAT-1307,58,Male,Pulmonology,Pneumonia,Urgent,2025-06-07 07:00:00,2025-06-24 01:00:00,144772.69,HDFC ERGO,Transferred,No,16
+ADM-10741,PAT-1805,69,,Neurology,Epilepsy,Urgent,2026-05-27 04:00:00,2026-05-29 08:00:00,24996.97,Star Health,Rehab Facility,No,2
+ADM-10721,PAT-1448,73,Male,Pulmonology,COPD Exacerbation,Elective,2026-01-05 01:00:00,2026-06-05 08:00:00,34981.84,HDFC ERGO,Discharged Home,No,151
+ADM-10659,PAT-1601,27,Male,Cardiology,Acute Myocardial Infarction,Urgent,2025-07-19 00:00:00,2025-08-08 00:00:00,228446.75,,Against Medical Advice,No,20
+ADM-11063,PAT-1030,69,Male,Neurology,Ischemic Stroke,Emergency,2026-05-24 04:00:00,2026-05-28 16:00:00,69404.08,Ayushman Bharat,Discharged Home,No,4
+ADM-10921,PAT-1659,,Male,Cardiology,Hypertension,Elective,2025-05-10 09:00:00,2025-09-27 01:00:00,103622.02,,Rehab Facility,No,139
+ADM-11150,PAT-1606,39,Male,Pulmonology,COPD Exacerbation,Emergency,2026-09-01 00:00:00,2026-10-01 00:00:00,16820.25,Star Health,Transferred,No,30
+ADM-11052,PAT-1141,83,Female,Oncology,Lung Carcinoma,Emergency,2026-05-02 04:00:00,2026-07-02 13:00:00,27609.65,HDFC ERGO,Against Medical Advice,No,61
+ADM-10971,PAT-1679,71,Male,Pulmonology,COPD Exacerbation,Emergency,2026-07-20 00:00:00,2026-07-27 00:00:00,60926.82,,Against Medical Advice,No,7
+ADM-11023,PAT-1124,72,Male,Oncology,Colorectal Cancer,Urgent,2025-04-14 00:00:00,2025-04-18 00:00:00,26062.74,Self-Pay,Against Medical Advice,No,4
+ADM-10394,PAT-1535,53,Female,Pulmonology,Asthma,Urgent,2026-07-28 14:00:00,2026-07-29 21:00:00,13418.21,Ayushman Bharat,Against Medical Advice,No,1
+ADM-10810,PAT-1799,73,Female,Oncology,Lung Carcinoma,Elective,2026-02-10 07:00:00,2026-09-30 22:00:00,11756.02,ICICI Lombard,Transferred,No,232
+ADM-10755,PAT-1152,54,,Neurology,Epilepsy,Urgent,2026-05-23 15:00:00,2026-09-05 13:00:00,160007.6,ICICI Lombard,Transferred,No,104
+ADM-10116,PAT-1548,20,Male,Pulmonology,Pneumonia,Emergency,2025-04-09 16:00:00,2025-04-12 20:00:00,45917.01,Self-Pay,Transferred,No,3
+ADM-10634,PAT-1531,78,,Cardiology,Acute Myocardial Infarction,Urgent,2026-08-11 00:00:00,2026-11-20 00:00:00,160737.24,Star Health,Transferred,No,101
+ADM-10647,PAT-1718,71,Male,Pulmonology,Asthma,Urgent,2025-10-10 08:00:00,2025-10-21 17:00:00,,Self-Pay,Against Medical Advice,No,11
+ADM-10250,PAT-1022,53,Male,Oncology,Breast Cancer,Emergency,2025-02-08 14:00:00,2025-02-20 17:00:00,150457.19,HDFC ERGO,Discharged Home,Yes,12
+ADM-10865,PAT-1802,81,Female,Orthopedics,Knee Osteoarthritis,Elective,2026-08-09 16:00:00,2026-08-28 14:00:00,80078.37,ICICI Lombard,Discharged Home,Yes,18
+ADM-10382,PAT-1220,80,Male,Cardiology,Heart Failure,Emergency,2026-03-23 20:00:00,2026-04-03 15:00:00,214098.22,Ayushman Bharat,Against Medical Advice,No,10
+ADM-11073,PAT-1017,53,Female,General Medicine,Sepsis,Elective,2026-02-06 00:00:00,2026-06-16 00:00:00,126648.48,Star Health,Against Medical Advice,No,130
+ADM-10145,PAT-1827,59,Female,Oncology,Lung Carcinoma,Elective,2026-03-24 23:00:00,2026-04-02 00:00:00,44814.98,HDFC ERGO,Discharged Home,No,8
+ADM-10963,PAT-1631,77,Female,Cardiology,Atrial Fibrillation,Emergency,2026-06-08 00:00:00,2026-08-20 00:00:00,,Self-Pay,Transferred,No,73
+ADM-10999,PAT-1139,20,Female,Neurology,Epilepsy,Urgent,2026-02-26 13:00:00,2026-03-17 18:00:00,197181.83,ICICI Lombard,Against Medical Advice,No,19
+ADM-10419,PAT-1452,84,Female,Pulmonology,Pulmonary Embolism,Urgent,2025-11-12 14:00:00,2025-11-14 00:00:00,11787.59,Ayushman Bharat,Discharged Home,No,1
+ADM-10957,PAT-1606,59,Female,Oncology,Colorectal Cancer,Emergency,2025-03-03 15:00:00,2025-03-04 18:00:00,17219.68,HDFC ERGO,Discharged Home,No,1
+ADM-10533,PAT-1714,77,Female,General Medicine,Type 2 Diabetes,Elective,2026-04-14 03:00:00,2026-04-24 10:00:00,106285.35,HDFC ERGO,Against Medical Advice,Yes,10
+ADM-10223,PAT-1743,62,Male,Neurology,Epilepsy,Elective,2026-02-18 18:00:00,2026-02-19 23:00:00,9806.99,ICICI Lombard,Rehab Facility,Yes,1
+ADM-10375,PAT-1322,39,Female,Cardiology,Heart Failure,Urgent,2026-07-11 05:00:00,2026-10-19 04:00:00,243584.31,ICICI Lombard,Rehab Facility,No,99
+ADM-10081,PAT-1080,41,Male,Neurology,Ischemic Stroke,Emergency,2025-02-12 21:00:00,2025-12-13 02:00:00,108964.12,Ayushman Bharat,Rehab Facility,No,303
+ADM-10446,PAT-1794,29,,General Medicine,Urinary Tract Infection,Urgent,2026-10-31 14:00:00,2026-11-06 15:00:00,54885.45,Self-Pay,Against Medical Advice,Yes,6
+ADM-11040,PAT-1147,68,Male,Orthopedics,Knee Osteoarthritis,Emergency,2026-08-25 08:00:00,2026-09-07 10:00:00,217700.15,Ayushman Bharat,Transferred,No,13
+ADM-10719,PAT-1514,53,Female,Oncology,Lung Carcinoma,Elective,2026-08-23 03:00:00,2026-09-09 11:00:00,214349.14,Star Health,Transferred,No,17
+ADM-10028,PAT-1085,35,,General Medicine,Type 2 Diabetes,Elective,2026-01-24 10:00:00,2026-01-28 18:00:00,46576.37,Star Health,Rehab Facility,Yes,4
+ADM-11047,PAT-1607,18,Male,Oncology,Lung Carcinoma,Emergency,2025-09-16 03:00:00,2025-09-29 04:00:00,204404.69,HDFC ERGO,Against Medical Advice,No,13
+ADM-10968,PAT-1250,,Female,Neurology,Ischemic Stroke,Emergency,2026-07-10 00:00:00,2026-09-18 00:00:00,187145.94,Ayushman Bharat,Rehab Facility,No,70
+ADM-10696,PAT-1130,47,Female,Oncology,Breast Cancer,Emergency,2026-01-06 19:00:00,2026-05-16 18:00:00,118187.54,,Rehab Facility,No,129
+ADM-10088,PAT-1577,21,Male,Cardiology,Acute Myocardial Infarction,Urgent,2026-03-03 19:00:00,2026-03-24 20:00:00,285351.71,Star Health,Discharged Home,No,21
+ADM-10387,PAT-1207,48,Female,Oncology,Lymphoma,Emergency,2025-03-10 00:00:00,2025-10-14 00:00:00,144631.33,Star Health,Transferred,No,218
+ADM-11048,PAT-1206,86,,Oncology,Lymphoma,Urgent,2026-08-10 02:00:00,2026-09-25 01:00:00,180640.51,Ayushman Bharat,Rehab Facility,No,45
+ADM-10728,PAT-1285,72,Female,Pulmonology,Pneumonia,Urgent,2025-10-11 17:00:00,2025-10-30 06:00:00,132894.2,,Transferred,No,18
+ADM-10324,PAT-1127,54,Female,Orthopedics,Knee Osteoarthritis,Emergency,2025-03-05 08:00:00,2025-11-05 10:00:00,86426.51,ICICI Lombard,Discharged Home,No,245
+ADM-10033,PAT-1569,28,Female,General Medicine,Sepsis,Urgent,2026-03-05 00:00:00,2026-05-16 00:00:00,100101.73,ICICI Lombard,Against Medical Advice,No,72
+ADM-10992,PAT-1552,87,Female,Orthopedics,Hip Fracture,Elective,2026-09-10 01:00:00,2026-10-15 04:00:00,,Ayushman Bharat,Transferred,No,35
+ADM-10496,PAT-1654,30,Male,Orthopedics,Femur Fracture,Urgent,2026-07-14 05:00:00,2026-07-24 12:00:00,63160.11,ICICI Lombard,Rehab Facility,No,10
+ADM-10876,PAT-1260,83,Male,General Medicine,Type 2 Diabetes,Emergency,2026-01-17 13:00:00,2026-04-01 08:00:00,139339.17,Self-Pay,Against Medical Advice,No,73
+ADM-10071,PAT-1341,36,Male,Neurology,Epilepsy,Urgent,2025-03-28 09:00:00,2025-04-15 16:00:00,201184.08,,Against Medical Advice,No,18
+ADM-10364,PAT-1402,71,Female,Neurology,Parkinson's Disease,Urgent,2026-04-16 01:00:00,2026-06-04 19:00:00,56324.97,Self-Pay,Discharged Home,No,49
+ADM-11106,PAT-1432,44,,Neurology,Epilepsy,Urgent,2025-02-03 10:00:00,2025-02-16 08:00:00,,Self-Pay,Transferred,Yes,12
+ADM-10466,PAT-1339,64,Female,Oncology,Colorectal Cancer,Emergency,2026-04-11 18:00:00,2026-10-28 08:00:00,101102.58,HDFC ERGO,Transferred,No,199
+ADM-10374,PAT-1155,85,Female,Orthopedics,Femur Fracture,Elective,2026-02-24 14:00:00,2026-10-03 23:00:00,,Star Health,Rehab Facility,No,221
+ADM-10276,PAT-1750,57,,Neurology,Ischemic Stroke,Urgent,2025-05-16 06:00:00,2025-05-18 14:00:00,14908.65,Star Health,Discharged Home,No,2
+ADM-10055,PAT-1557,63,Male,General Medicine,Sepsis,Emergency,2026-04-22 06:00:00,2026-11-04 02:00:00,164650.04,Self-Pay,Transferred,No,195
+ADM-10045,PAT-1239,70,Male,Neurology,Parkinson's Disease,Elective,2026-11-11 00:00:00,2026-11-17 00:00:00,38269.75,Star Health,Transferred,Yes,6
+ADM-10351,PAT-1811,75,Female,Pulmonology,Asthma,Emergency,2026-08-31 10:00:00,2026-09-13 15:00:00,101204.15,Star Health,Transferred,No,13
+ADM-10037,PAT-1794,75,Female,Neurology,Migraine,Urgent,2026-09-28 01:00:00,2026-10-18 13:00:00,208847.86,HDFC ERGO,Discharged Home,No,20
+ADM-10271,PAT-1495,54,Female,Oncology,Colorectal Cancer,Urgent,2026-08-24 22:00:00,2026-12-08 19:00:00,110742.49,HDFC ERGO,Discharged Home,No,105
+ADM-10645,PAT-1210,53,,Neurology,Ischemic Stroke,Urgent,2025-11-15 00:00:00,2025-11-20 00:00:00,49245.13,,Rehab Facility,Yes,5
+ADM-10333,PAT-1688,74,Male,Pulmonology,COPD Exacerbation,Emergency,2026-02-21 22:00:00,2026-09-02 12:00:00,91543.06,Ayushman Bharat,Discharged Home,Yes,192
+ADM-11165,PAT-1723,83,Female,Neurology,Migraine,Elective,2025-02-04 17:00:00,2025-03-14 09:00:00,123200.27,,Against Medical Advice,No,37
+ADM-10450,PAT-1704,23,Female,Cardiology,Acute Myocardial Infarction,Elective,2025-08-09 04:00:00,2025-08-29 13:00:00,114413.5,HDFC ERGO,Against Medical Advice,No,20
+ADM-10137,PAT-1711,65,Female,General Medicine,Type 2 Diabetes,Urgent,2025-04-15 10:00:00,2025-06-04 23:00:00,76616.26,ICICI Lombard,Rehab Facility,No,50
+ADM-11001,PAT-1299,86,Male,Neurology,Migraine,Emergency,2026-04-10 16:00:00,2026-12-09 05:00:00,375817.74,Ayushman Bharat,Discharged Home,Yes,242
+ADM-10505,PAT-1182,22,Male,Neurology,Parkinson's Disease,Urgent,2026-07-09 17:00:00,2026-08-09 20:00:00,10258.05,ICICI Lombard,Discharged Home,No,31
+ADM-10959,PAT-1135,67,Female,Cardiology,Atrial Fibrillation,Urgent,2026-02-09 02:00:00,2026-08-14 16:00:00,224752.87,,Rehab Facility,No,186
+ADM-11007,PAT-1489,72,,Orthopedics,Knee Osteoarthritis,Emergency,2026-09-16 00:00:00,2026-09-22 04:00:00,80768.34,Ayushman Bharat,Rehab Facility,No,6
+ADM-10536,PAT-1331,48,Male,Orthopedics,Femur Fracture,Emergency,2025-03-05 19:00:00,2025-03-10 21:00:00,54340.75,Star Health,Against Medical Advice,Yes,5
+ADM-10701,PAT-1740,34,Female,Cardiology,Acute Myocardial Infarction,Emergency,2025-04-15 16:00:00,2025-04-22 04:00:00,103027.76,Self-Pay,Discharged Home,No,6
+ADM-10292,PAT-1543,19,Male,General Medicine,Urinary Tract Infection,Urgent,2025-02-21 14:00:00,2025-12-02 03:00:00,96251.64,Self-Pay,Against Medical Advice,No,283
+ADM-10128,PAT-1356,76,,Orthopedics,Lumbar Disc Herniation,Elective,2025-04-23 00:00:00,2025-10-04 00:00:00,,HDFC ERGO,Transferred,No,164
+ADM-10555,PAT-1324,55,Female,Neurology,Migraine,Emergency,2026-04-12 10:00:00,2026-04-16 22:00:00,64310.77,,Against Medical Advice,No,4
+ADM-10481,PAT-1301,88,Female,Orthopedics,Knee Osteoarthritis,Emergency,2025-05-22 03:00:00,2025-06-03 15:00:00,166697.46,Ayushman Bharat,Transferred,Yes,12
+ADM-10435,PAT-1836,64,Female,General Medicine,Type 2 Diabetes,Elective,2025-05-12 03:00:00,2025-06-12 11:00:00,,,Transferred,No,31
+ADM-10584,PAT-1767,87,,Cardiology,Atrial Fibrillation,Emergency,2026-09-20 22:00:00,2026-09-26 10:00:00,53037.12,Star Health,Rehab Facility,No,5
+ADM-11027,PAT-1070,70,Male,Cardiology,Hypertension,Elective,2026-10-23 15:00:00,2026-12-10 06:00:00,136050.61,Self-Pay,Discharged Home,Yes,47
+ADM-10432,PAT-1006,80,Male,Cardiology,Hypertension,Urgent,2026-03-03 00:00:00,2026-03-14 00:00:00,57761.55,HDFC ERGO,Transferred,Yes,11
+ADM-10625,PAT-1483,27,Male,Pulmonology,Pneumonia,Emergency,2026-06-09 13:00:00,2026-08-27 09:00:00,121156.99,HDFC ERGO,Discharged Home,No,78
+ADM-10890,PAT-1461,68,,Orthopedics,Lumbar Disc Herniation,Urgent,2026-01-11 00:00:00,2026-10-19 00:00:00,117280.13,,Discharged Home,Yes,281
+ADM-11143,PAT-1675,87,Male,Orthopedics,Lumbar Disc Herniation,Emergency,2026-09-15 22:00:00,2026-09-22 00:00:00,84287.2,HDFC ERGO,Transferred,Yes,6
+ADM-10371,PAT-1267,38,Female,Oncology,Lung Carcinoma,Elective,2026-03-17 03:00:00,2026-04-06 07:00:00,138986.21,ICICI Lombard,Transferred,Yes,20
+ADM-10042,PAT-1530,81,Female,General Medicine,Sepsis,Elective,2026-07-17 04:00:00,2026-07-22 12:00:00,52426.06,Star Health,Transferred,No,5
+ADM-10817,PAT-1164,26,,Neurology,Parkinson's Disease,Urgent,2026-07-01 08:00:00,2026-07-04 12:00:00,16041.83,HDFC ERGO,Rehab Facility,No,3
+ADM-10979,PAT-1102,29,Male,Cardiology,Heart Failure,Emergency,2025-12-21 22:00:00,2026-09-01 05:00:00,297115.71,Ayushman Bharat,Rehab Facility,No,253
+ADM-10633,PAT-1369,26,Female,Pulmonology,Pneumonia,Urgent,2025-03-28 00:00:00,2025-09-04 00:00:00,125746.24,Star Health,Transferred,No,160
+ADM-10693,PAT-1202,,,Oncology,Breast Cancer,Emergency,2026-05-14 19:00:00,2026-05-31 02:00:00,216499.95,Self-Pay,Rehab Facility,No,16
+ADM-10312,PAT-1642,60,Male,Cardiology,Hypertension,Elective,2026-09-10 00:00:00,2026-09-20 00:00:00,218304.82,Star Health,Against Medical Advice,No,10
+ADM-10316,PAT-1485,74,Female,Pulmonology,Asthma,Emergency,2025-03-20 04:00:00,2025-06-03 00:00:00,174959.64,Self-Pay,Against Medical Advice,No,74
+ADM-10574,PAT-1421,61,,Orthopedics,Lumbar Disc Herniation,Urgent,2026-02-08 00:00:00,2026-09-08 00:00:00,64000.34,Ayushman Bharat,Discharged Home,No,212
+ADM-10132,PAT-1568,54,Female,Orthopedics,Femur Fracture,Urgent,2025-02-24 11:00:00,2025-02-25 19:00:00,13656.38,Ayushman Bharat,Against Medical Advice,No,1
+ADM-10006,PAT-1093,32,Female,Pulmonology,Pulmonary Embolism,Urgent,2025-03-14 22:00:00,2025-07-03 12:00:00,,Self-Pay,Rehab Facility,No,110
+ADM-10266,PAT-1092,38,Female,Pulmonology,COPD Exacerbation,Emergency,2026-06-04 20:00:00,2026-12-04 22:00:00,70206.23,ICICI Lombard,Transferred,No,183
+ADM-10442,PAT-1280,79,Female,Orthopedics,Lumbar Disc Herniation,Urgent,2026-01-21 01:00:00,2026-02-03 07:00:00,163236.64,HDFC ERGO,Against Medical Advice,No,13
+ADM-10092,PAT-1131,68,Male,Neurology,Epilepsy,Emergency,2026-09-09 16:00:00,2026-09-23 01:00:00,183285.74,HDFC ERGO,Rehab Facility,Yes,13
+ADM-11167,PAT-1303,34,Female,Orthopedics,Femur Fracture,Emergency,2025-05-14 03:00:00,2025-05-17 15:00:00,45573.84,Self-Pay,Rehab Facility,Yes,3
+ADM-10840,PAT-1147,46,Female,General Medicine,Urinary Tract Infection,Urgent,2026-02-28 04:00:00,2026-03-12 05:00:00,166266.06,Star Health,Transferred,No,12
+ADM-10663,PAT-1110,41,Male,Oncology,Lung Carcinoma,Elective,2025-07-17 19:00:00,2025-07-23 05:00:00,48529.07,ICICI Lombard,Transferred,Yes,5
+ADM-10036,PAT-1451,24,Male,General Medicine,Type 2 Diabetes,Elective,2026-05-19 00:00:00,2026-05-29 00:00:00,135166.94,Self-Pay,Transferred,No,10
+ADM-10377,PAT-1532,54,Female,Cardiology,Atrial Fibrillation,Urgent,2025-06-13 00:00:00,2025-06-14 00:00:00,11401.84,,Rehab Facility,Yes,1
+ADM-10386,PAT-1786,57,Female,Pulmonology,COPD Exacerbation,Urgent,2025-11-30 05:00:00,2025-12-01 17:00:00,7540.39,Star Health,Discharged Home,No,1
+ADM-10410,PAT-1739,61,,Cardiology,Acute Myocardial Infarction,Elective,2026-03-19 00:00:00,2026-04-03 00:00:00,192009.41,ICICI Lombard,Rehab Facility,No,15
+ADM-10809,PAT-1148,64,Male,General Medicine,Sepsis,Elective,2026-02-08 03:00:00,2026-07-08 04:00:00,60134.18,HDFC ERGO,Rehab Facility,No,150
+ADM-11002,PAT-1406,88,Male,Cardiology,Acute Myocardial Infarction,Elective,2026-07-02 08:00:00,2026-07-14 17:00:00,117416.14,ICICI Lombard,Against Medical Advice,No,12
+ADM-10820,PAT-1209,31,Female,General Medicine,Sepsis,Elective,2026-05-27 00:00:00,2026-06-06 00:00:00,95139.84,Star Health,Transferred,No,10
+ADM-10163,PAT-1448,39,Female,General Medicine,Urinary Tract Infection,Urgent,2026-01-20 03:00:00,2026-03-02 11:00:00,93002.5,Star Health,Discharged Home,Yes,41
+ADM-11172,PAT-1681,69,Male,Neurology,Parkinson's Disease,Elective,2025-04-13 00:00:00,2025-04-22 00:00:00,85282.75,HDFC ERGO,Rehab Facility,No,9
+ADM-10709,PAT-1593,52,Male,Cardiology,Heart Failure,Urgent,2025-06-06 00:00:00,2025-09-06 00:00:00,37167.86,ICICI Lombard,Rehab Facility,Yes,92
+ADM-10023,PAT-1674,83,Female,Pulmonology,COPD Exacerbation,Emergency,2025-11-14 07:00:00,2025-11-27 11:00:00,225020.12,Self-Pay,Transferred,No,13
+ADM-10554,PAT-1220,22,Female,Pulmonology,Pulmonary Embolism,Urgent,2025-03-22 02:00:00,2025-03-26 12:00:00,33887.04,Ayushman Bharat,Against Medical Advice,No,4
+ADM-10301,PAT-1500,78,Male,Cardiology,Acute Myocardial Infarction,Emergency,2025-06-26 00:00:00,2025-06-29 00:00:00,31089.61,Self-Pay,Transferred,Yes,3
+ADM-10761,PAT-1787,24,Female,Oncology,Colorectal Cancer,Emergency,2025-08-29 12:00:00,2025-09-17 00:00:00,247686.71,,Rehab Facility,No,18
+ADM-10475,PAT-1811,31,Male,Pulmonology,COPD Exacerbation,Emergency,2025-05-23 15:00:00,2025-06-06 01:00:00,147056.48,Star Health,Discharged Home,Yes,13
+ADM-10120,PAT-1649,75,Female,Orthopedics,Femur Fracture,Elective,2025-07-21 08:00:00,2025-10-07 21:00:00,68412.73,HDFC ERGO,Against Medical Advice,No,78
+ADM-10537,PAT-1386,43,Female,Neurology,Parkinson's Disease,Urgent,2025-10-20 07:00:00,2025-10-27 19:00:00,85276.7,HDFC ERGO,Discharged Home,No,7
+ADM-10236,PAT-1010,,Female,Oncology,Lymphoma,Elective,2025-03-11 00:00:00,2025-11-17 05:00:00,88079.94,,Against Medical Advice,No,251
+ADM-10480,PAT-1393,71,Male,Oncology,Breast Cancer,Urgent,2025-03-31 07:00:00,2025-04-12 08:00:00,95313.42,ICICI Lombard,Transferred,Yes,12
+ADM-10874,PAT-1281,34,Male,Oncology,Breast Cancer,Elective,2026-02-07 12:00:00,2026-07-21 00:00:00,104505.56,Ayushman Bharat,Discharged Home,No,163
+ADM-10199,PAT-1386,53,Male,Neurology,Epilepsy,Urgent,2025-09-19 00:00:00,2025-09-30 00:00:00,83214.84,Ayushman Bharat,Rehab Facility,No,11
+ADM-10025,PAT-1773,82,Female,Oncology,Breast Cancer,Urgent,2026-02-05 14:00:00,2026-11-05 18:00:00,81933.04,ICICI Lombard,Rehab Facility,No,273
+ADM-10756,PAT-1400,26,Male,Cardiology,Hypertension,Emergency,2026-05-25 14:00:00,2026-06-16 21:00:00,336872.84,Self-Pay,Transferred,No,22
+ADM-10830,PAT-1471,43,Female,Neurology,Epilepsy,Urgent,2025-09-16 07:00:00,2025-10-09 20:00:00,41090.8,Self-Pay,Discharged Home,No,23
+ADM-10770,PAT-1554,38,Male,Oncology,Lung Carcinoma,Elective,2025-06-22 00:00:00,2025-07-13 00:00:00,188327.98,,Transferred,No,21
+ADM-10220,PAT-1457,38,Male,Orthopedics,Lumbar Disc Herniation,Urgent,2026-09-21 22:00:00,2026-10-03 10:00:00,115949.11,Star Health,Discharged Home,No,11
+ADM-10847,PAT-1071,60,Female,Pulmonology,Pulmonary Embolism,Urgent,2025-04-05 18:00:00,2025-04-26 06:00:00,78431.73,Star Health,Transferred,No,20
+ADM-10267,PAT-1166,40,,Pulmonology,Pulmonary Embolism,Elective,2025-11-13 00:00:00,2025-11-27 00:00:00,,Ayushman Bharat,Discharged Home,No,14
+ADM-10079,PAT-1797,79,Female,Orthopedics,Hip Fracture,Urgent,2026-04-14 01:00:00,2026-04-19 05:00:00,24490.53,ICICI Lombard,Discharged Home,No,5
+ADM-11138,PAT-1604,79,Female,Orthopedics,Hip Fracture,Emergency,2025-02-11 23:00:00,2025-06-11 04:00:00,27085.52,Self-Pay,Against Medical Advice,No,119
+ADM-10470,PAT-1310,55,Female,Neurology,Epilepsy,Emergency,2025-02-16 17:00:00,2025-02-24 22:00:00,128942.23,HDFC ERGO,Transferred,No,8
+ADM-10889,PAT-1312,54,Female,General Medicine,Sepsis,Emergency,2025-03-20 03:00:00,2025-03-23 07:00:00,32815.38,,Discharged Home,No,3
+ADM-10815,PAT-1626,28,Male,Pulmonology,Asthma,Emergency,2026-04-23 16:00:00,2026-10-04 13:00:00,219692.29,,Rehab Facility,Yes,163
+ADM-10713,PAT-1835,68,Male,General Medicine,Type 2 Diabetes,Urgent,2025-04-17 18:00:00,2025-04-18 23:00:00,6654.43,ICICI Lombard,Against Medical Advice,Yes,1
+ADM-10644,PAT-1143,38,,Orthopedics,Knee Osteoarthritis,Urgent,2026-03-06 12:00:00,2026-03-16 16:00:00,66498.98,Self-Pay,Transferred,No,10
+ADM-10456,PAT-1827,72,Female,Oncology,Breast Cancer,Elective,2026-05-25 16:00:00,2026-06-17 03:00:00,227803.9,,Rehab Facility,No,22
+ADM-10096,PAT-1624,49,Male,Oncology,Breast Cancer,Elective,2025-10-23 22:00:00,2025-10-31 10:00:00,93591.07,Ayushman Bharat,Against Medical Advice,No,7
+ADM-10757,PAT-1007,39,Male,General Medicine,Dengue Fever,Elective,2025-01-06 01:00:00,2025-04-06 05:00:00,19264.28,ICICI Lombard,Rehab Facility,Yes,90
+ADM-10714,PAT-1535,68,Female,Oncology,Lymphoma,Urgent,2025-04-19 07:00:00,2025-10-05 18:00:00,,Star Health,Against Medical Advice,No,169
+ADM-10940,PAT-1706,52,Female,Neurology,Parkinson's Disease,Urgent,2025-02-10 23:00:00,2025-10-24 05:00:00,168458.41,Self-Pay,Against Medical Advice,No,255
+ADM-10157,PAT-1352,82,Male,General Medicine,Sepsis,Emergency,2025-11-23 19:00:00,2025-11-27 20:00:00,69597.74,Star Health,Transferred,No,4
+ADM-10805,PAT-1179,50,Male,Neurology,Parkinson's Disease,Urgent,2026-07-18 05:00:00,2026-08-01 15:00:00,127540.93,Self-Pay,Rehab Facility,No,14
+ADM-10535,PAT-1403,79,Female,General Medicine,Urinary Tract Infection,Emergency,2025-09-12 00:00:00,2025-11-28 18:00:00,59755.72,,Against Medical Advice,No,77
+ADM-11185,PAT-1420,20,,Orthopedics,Femur Fracture,Elective,2025-03-23 00:00:00,2025-03-27 00:00:00,42000.67,Self-Pay,Discharged Home,No,4
+ADM-10941,PAT-1826,44,Male,Orthopedics,Knee Osteoarthritis,Elective,2025-10-20 00:00:00,2025-10-21 00:00:00,12468.33,HDFC ERGO,Against Medical Advice,No,1
+ADM-11036,PAT-1486,,Female,Pulmonology,COPD Exacerbation,Emergency,2025-02-15 00:00:00,2025-05-02 00:00:00,105424.92,Self-Pay,Discharged Home,Yes,76
+ADM-10433,PAT-1205,41,,Orthopedics,Femur Fracture,Elective,2026-10-04 19:00:00,2026-10-07 06:00:00,16176.84,,Discharged Home,No,2
+ADM-10170,PAT-1576,54,,Oncology,Lymphoma,Elective,2026-01-28 00:00:00,2026-02-14 00:00:00,93865.61,ICICI Lombard,Transferred,Yes,17
+ADM-10623,PAT-1661,76,,Neurology,Epilepsy,Emergency,2026-09-11 00:00:00,2026-11-19 00:00:00,91494.68,Ayushman Bharat,Rehab Facility,No,69
+ADM-10008,PAT-1613,20,Male,Neurology,Epilepsy,Emergency,2025-04-09 18:00:00,2025-07-09 20:00:00,35852.66,Self-Pay,Against Medical Advice,No,91
+ADM-10295,PAT-1478,27,Female,General Medicine,Dengue Fever,Urgent,2025-01-12 00:00:00,2025-11-28 00:00:00,41884.82,HDFC ERGO,Against Medical Advice,No,320
+ADM-10306,PAT-1660,44,Female,Neurology,Parkinson's Disease,Emergency,2025-04-17 23:00:00,2025-04-20 08:00:00,22770.21,ICICI Lombard,Against Medical Advice,No,2
+ADM-10837,PAT-1286,39,Female,General Medicine,Urinary Tract Infection,Urgent,2025-10-14 17:00:00,2025-10-25 23:00:00,140079.94,ICICI Lombard,Discharged Home,No,11
+ADM-10679,PAT-1421,49,,Pulmonology,Pulmonary Embolism,Elective,2026-09-18 00:00:00,2026-09-28 00:00:00,,ICICI Lombard,Discharged Home,No,10
+ADM-10129,PAT-1528,38,Male,Oncology,Lymphoma,Emergency,2026-02-19 20:00:00,2026-02-25 23:00:00,77505.12,HDFC ERGO,Rehab Facility,No,6
+ADM-10638,PAT-1336,77,Female,Oncology,Colorectal Cancer,Emergency,2025-12-02 13:00:00,2025-12-15 00:00:00,188731.65,HDFC ERGO,Discharged Home,No,12
+ADM-11020,PAT-1084,45,Female,Cardiology,Atrial Fibrillation,Elective,2026-07-04 03:00:00,2026-07-07 13:00:00,27513.0,Star Health,Transferred,No,3
+ADM-10609,PAT-1483,43,Male,Orthopedics,Hip Fracture,Emergency,2025-07-31 18:00:00,2025-08-09 02:00:00,139022.77,Self-Pay,Rehab Facility,No,8
+ADM-10388,PAT-1781,34,Male,Oncology,Lymphoma,Emergency,2026-10-14 16:00:00,2026-10-21 19:00:00,84057.65,Self-Pay,Rehab Facility,No,7
+ADM-10397,PAT-1794,74,,Cardiology,Heart Failure,Emergency,2025-03-17 07:00:00,2025-04-03 01:00:00,82696.59,Star Health,Discharged Home,No,16
+ADM-10753,PAT-1273,85,Male,Oncology,Breast Cancer,Emergency,2026-04-19 19:00:00,2026-04-28 22:00:00,115442.93,,Against Medical Advice,No,9
+ADM-10286,PAT-1139,71,,General Medicine,Sepsis,Elective,2026-06-06 00:00:00,2026-06-15 00:00:00,41135.26,Self-Pay,Rehab Facility,No,9
+ADM-11005,PAT-1583,79,Female,Cardiology,Hypertension,Emergency,2026-03-01 20:00:00,2026-03-03 21:00:00,21408.51,ICICI Lombard,Rehab Facility,Yes,2
+ADM-10401,PAT-1592,60,Male,Neurology,Migraine,Emergency,2025-04-18 14:00:00,2025-04-20 22:00:00,16546.85,ICICI Lombard,Against Medical Advice,No,2
+ADM-10362,PAT-1095,61,Female,Pulmonology,Pneumonia,Elective,2026-06-24 20:00:00,2026-07-06 05:00:00,57774.64,ICICI Lombard,Transferred,No,11
+ADM-11070,PAT-1091,32,,General Medicine,Sepsis,Elective,2025-03-16 00:00:00,2025-03-24 01:00:00,110421.11,HDFC ERGO,Rehab Facility,No,8
+ADM-10255,PAT-1451,47,Female,Pulmonology,Pneumonia,Urgent,2025-03-29 03:00:00,2025-04-10 04:00:00,70835.19,ICICI Lombard,Against Medical Advice,No,12
+ADM-10177,PAT-1738,,Female,General Medicine,Type 2 Diabetes,Urgent,2026-08-15 18:00:00,2026-09-08 06:00:00,54116.91,,Transferred,No,23
+ADM-10987,PAT-1065,28,Female,Orthopedics,Knee Osteoarthritis,Emergency,2026-01-17 23:00:00,2026-01-23 08:00:00,60088.13,ICICI Lombard,Discharged Home,No,5
+ADM-10198,PAT-1565,50,Female,Oncology,Breast Cancer,Urgent,2026-10-26 00:00:00,2026-11-14 00:00:00,120426.34,,Discharged Home,Yes,19
+ADM-10598,PAT-1153,,,Oncology,Lymphoma,Elective,2025-02-19 14:00:00,2025-03-01 15:00:00,79874.89,ICICI Lombard,Discharged Home,No,10
+ADM-10115,PAT-1782,35,Female,Orthopedics,Knee Osteoarthritis,Urgent,2026-04-13 21:00:00,2026-12-04 11:00:00,,Star Health,Rehab Facility,No,234
+ADM-10313,PAT-1374,23,Male,Neurology,Ischemic Stroke,Urgent,2025-07-29 04:00:00,2025-09-08 08:00:00,128112.96,ICICI Lombard,Rehab Facility,No,41
+ADM-10924,PAT-1005,87,Male,General Medicine,Sepsis,Emergency,2025-05-06 00:00:00,2025-07-06 00:00:00,33278.56,Ayushman Bharat,Rehab Facility,No,61
+ADM-11155,PAT-1539,25,Male,Orthopedics,Lumbar Disc Herniation,Elective,2025-03-18 06:00:00,2025-03-22 16:00:00,44966.9,ICICI Lombard,Against Medical Advice,No,4
+ADM-10329,PAT-1480,50,Male,Cardiology,Heart Failure,Emergency,2025-05-15 00:00:00,2025-07-05 00:00:00,46921.03,HDFC ERGO,Transferred,No,51
+ADM-10044,PAT-1348,82,Male,Cardiology,Atrial Fibrillation,Urgent,2026-03-09 00:00:00,2026-08-17 21:00:00,187956.65,HDFC ERGO,Against Medical Advice,No,161
+ADM-10906,PAT-1738,52,Female,Cardiology,Atrial Fibrillation,Elective,2026-05-13 00:00:00,2026-05-24 00:00:00,64290.51,Star Health,Discharged Home,No,11
+ADM-10019,PAT-1821,49,Male,Orthopedics,Femur Fracture,Emergency,2026-01-05 15:00:00,2026-04-27 07:00:00,33088.87,ICICI Lombard,Rehab Facility,No,111
+ADM-10811,PAT-1532,59,Female,Pulmonology,Pneumonia,Urgent,2025-05-22 21:00:00,2025-05-31 22:00:00,117214.94,,Against Medical Advice,Yes,9
+ADM-10366,PAT-1138,20,,Cardiology,Hypertension,Urgent,2025-05-29 20:00:00,2025-07-06 03:00:00,42543.11,HDFC ERGO,Against Medical Advice,No,37
+ADM-10322,PAT-1746,35,,Oncology,Lung Carcinoma,Emergency,2025-01-08 00:00:00,2025-08-17 00:00:00,233661.67,Self-Pay,Against Medical Advice,No,221
+ADM-10553,PAT-1146,,Female,Neurology,Migraine,Urgent,2025-01-02 00:00:00,2025-02-13 00:00:00,66110.46,Self-Pay,Rehab Facility,No,42
+ADM-10233,PAT-1171,20,Female,Pulmonology,Asthma,Urgent,2025-03-23 06:00:00,2025-03-26 13:00:00,38542.69,Star Health,Discharged Home,No,3
+ADM-10462,PAT-1112,20,Female,Orthopedics,Hip Fracture,Urgent,2025-08-31 01:00:00,2025-11-09 07:00:00,99680.17,,Transferred,No,70
+ADM-10520,PAT-1174,26,Female,Orthopedics,Femur Fracture,Emergency,2025-01-14 00:00:00,2025-01-23 00:00:00,52312.82,Self-Pay,Discharged Home,No,9
+ADM-10241,PAT-1682,32,Female,Pulmonology,Asthma,Emergency,2025-01-07 00:00:00,2025-06-21 00:00:00,125252.9,HDFC ERGO,Transferred,Yes,165
+ADM-10358,PAT-1095,54,Female,Orthopedics,Knee Osteoarthritis,Urgent,2025-01-05 16:00:00,2025-01-19 02:00:00,88900.44,,Discharged Home,No,13
+ADM-10859,PAT-1113,25,,Cardiology,Heart Failure,Emergency,2025-01-28 23:00:00,2025-02-12 08:00:00,124663.26,Self-Pay,Discharged Home,Yes,14
+ADM-10336,PAT-1516,61,,Oncology,Lung Carcinoma,Emergency,2026-03-17 03:00:00,2026-03-30 11:00:00,78197.73,Ayushman Bharat,Against Medical Advice,No,13
+ADM-10675,PAT-1699,50,Male,Pulmonology,Pulmonary Embolism,Emergency,2026-04-11 17:00:00,2026-04-17 21:00:00,46172.66,Star Health,Against Medical Advice,No,6
+ADM-10262,PAT-1081,79,Female,Oncology,Lymphoma,Urgent,2026-03-11 00:00:00,2026-10-28 00:00:00,28837.08,,Transferred,No,231
+ADM-11079,PAT-1529,84,Female,Oncology,Breast Cancer,Emergency,2025-02-28 22:00:00,2025-12-03 04:00:00,65192.79,Self-Pay,Against Medical Advice,No,277
+ADM-11135,PAT-1128,87,,Cardiology,Hypertension,Urgent,2025-05-15 00:00:00,2025-05-18 00:00:00,26284.24,Ayushman Bharat,Transferred,No,3
+ADM-10314,PAT-1273,72,Male,Cardiology,Atrial Fibrillation,Elective,2026-04-27 00:00:00,2026-09-04 15:00:00,209798.71,,Discharged Home,No,130
+ADM-10680,PAT-1320,63,Female,Pulmonology,Pneumonia,Elective,2025-03-19 17:00:00,2025-09-03 11:00:00,111842.31,HDFC ERGO,Transferred,No,167
+ADM-10670,PAT-1187,39,Female,Neurology,Migraine,Urgent,2025-10-21 09:00:00,2025-11-09 14:00:00,234029.39,HDFC ERGO,Discharged Home,No,19
+ADM-10654,PAT-1845,88,Female,Pulmonology,COPD Exacerbation,Elective,2025-08-18 22:00:00,2025-08-23 02:00:00,23524.31,Ayushman Bharat,Against Medical Advice,No,4
+ADM-10800,PAT-1797,85,Male,Cardiology,Acute Myocardial Infarction,Emergency,2025-01-31 00:00:00,2025-05-02 00:00:00,50866.84,,Against Medical Advice,No,91
+ADM-10866,PAT-1496,52,Female,Orthopedics,Lumbar Disc Herniation,Elective,2025-07-07 06:00:00,2025-07-19 18:00:00,120446.49,ICICI Lombard,Transferred,No,12
+ADM-10319,PAT-1511,76,Male,Orthopedics,Lumbar Disc Herniation,Urgent,2025-05-11 01:00:00,2025-10-30 15:00:00,66308.87,Self-Pay,Discharged Home,No,172
+ADM-10602,PAT-1283,23,Male,General Medicine,Urinary Tract Infection,Elective,2025-06-01 13:00:00,2025-10-01 14:00:00,35572.77,,Rehab Facility,Yes,122
+ADM-10154,PAT-1096,35,Male,Cardiology,Acute Myocardial Infarction,Emergency,2025-03-08 23:00:00,2025-07-22 12:00:00,104381.94,Ayushman Bharat,Transferred,Yes,135
+ADM-10013,PAT-1158,45,Male,Oncology,Lung Carcinoma,Urgent,2025-11-18 01:00:00,2025-11-20 11:00:00,10080.71,HDFC ERGO,Against Medical Advice,Yes,2
+ADM-10038,PAT-1418,78,Male,Cardiology,Atrial Fibrillation,Urgent,2025-02-11 00:00:00,2025-10-17 22:00:00,156570.77,,Transferred,No,248
+ADM-10009,PAT-1216,43,Female,Neurology,Migraine,Elective,2026-06-14 14:00:00,2026-06-18 18:00:00,40355.73,HDFC ERGO,Discharged Home,Yes,4
+ADM-10277,PAT-1533,57,Male,Oncology,Breast Cancer,Elective,2025-04-08 11:00:00,2025-07-25 06:00:00,70902.15,Star Health,Transferred,No,107
+ADM-10066,PAT-1447,49,Female,Oncology,Lung Carcinoma,Elective,2025-11-14 00:00:00,2025-11-26 00:00:00,61415.78,,Transferred,No,12
+ADM-10015,PAT-1469,30,Male,Oncology,Colorectal Cancer,Emergency,2025-12-24 02:00:00,2026-01-01 08:00:00,73739.13,Self-Pay,Rehab Facility,No,8
+ADM-10124,PAT-1181,58,Male,Pulmonology,Pneumonia,Elective,2026-01-21 08:00:00,2026-04-02 15:00:00,195636.24,,Transferred,Yes,71
+ADM-10765,PAT-1762,81,Male,General Medicine,Urinary Tract Infection,Urgent,2026-01-13 00:00:00,2026-01-14 00:00:00,13882.79,ICICI Lombard,Against Medical Advice,No,1
+ADM-10934,PAT-1804,,Male,Oncology,Lymphoma,Emergency,2025-04-06 18:00:00,2025-07-06 22:00:00,18865.62,Ayushman Bharat,Against Medical Advice,No,91
+ADM-10515,PAT-1076,25,Female,Cardiology,Hypertension,Elective,2025-07-12 15:00:00,2025-07-16 21:00:00,38050.5,HDFC ERGO,Discharged Home,No,4
+ADM-10861,PAT-1369,53,Female,Neurology,Parkinson's Disease,Emergency,2025-04-27 22:00:00,2025-05-04 23:00:00,68380.1,Self-Pay,Rehab Facility,No,7
+ADM-10898,PAT-1732,19,Male,Cardiology,Acute Myocardial Infarction,Elective,2026-01-28 00:00:00,2026-07-02 00:00:00,133212.84,Star Health,Against Medical Advice,Yes,155
+ADM-10839,PAT-1324,18,Male,Neurology,Ischemic Stroke,Urgent,2025-07-28 00:00:00,2025-08-19 00:00:00,155000.85,,Against Medical Advice,No,22
+ADM-10185,PAT-1338,19,Female,Cardiology,Hypertension,Emergency,2025-03-04 16:00:00,2025-07-04 04:00:00,33146.76,Star Health,Rehab Facility,Yes,121
+ADM-11158,PAT-1250,30,Male,Orthopedics,Hip Fracture,Urgent,2026-01-04 13:00:00,2026-01-12 17:00:00,46917.89,HDFC ERGO,Against Medical Advice,No,8
+ADM-10474,PAT-1436,69,Male,Pulmonology,COPD Exacerbation,Urgent,2025-04-13 12:00:00,2025-04-20 13:00:00,86729.39,,Discharged Home,No,7
+ADM-10328,PAT-1726,33,Female,Orthopedics,Knee Osteoarthritis,Elective,2025-09-05 06:00:00,2025-12-05 08:00:00,14035.98,Self-Pay,Discharged Home,No,91
+ADM-10821,PAT-1267,71,Female,Oncology,Colorectal Cancer,Urgent,2026-05-19 23:00:00,2026-11-06 09:00:00,147410.42,Self-Pay,Rehab Facility,Yes,170
+ADM-10149,PAT-1792,59,Male,Oncology,Lung Carcinoma,Elective,2025-07-25 00:00:00,2025-08-13 00:00:00,260920.32,HDFC ERGO,Transferred,No,19
+ADM-10742,PAT-1498,20,Female,General Medicine,Dengue Fever,Urgent,2025-05-24 00:00:00,2025-07-06 00:00:00,170102.46,HDFC ERGO,Against Medical Advice,No,43
+ADM-10468,PAT-1374,33,Female,Cardiology,Hypertension,Urgent,2026-05-31 00:00:00,2026-06-06 10:00:00,81480.77,Ayushman Bharat,Discharged Home,No,6
+ADM-10990,PAT-1187,,Female,Oncology,Breast Cancer,Emergency,2025-02-11 08:00:00,2025-10-16 23:00:00,254509.81,Ayushman Bharat,Rehab Facility,No,247
+ADM-10764,PAT-1166,38,Male,Pulmonology,Pulmonary Embolism,Urgent,2025-12-26 00:00:00,2026-01-01 07:00:00,71224.14,Self-Pay,Discharged Home,No,6
+ADM-10698,PAT-1843,42,Male,Oncology,Colorectal Cancer,Urgent,2025-04-03 23:00:00,2025-12-03 08:00:00,59628.92,Star Health,Discharged Home,No,243
+ADM-10330,PAT-1517,30,,Oncology,Breast Cancer,Urgent,2025-07-16 09:00:00,2025-07-22 18:00:00,79681.23,HDFC ERGO,Against Medical Advice,No,6
+ADM-10950,PAT-1716,84,Male,Oncology,Lung Carcinoma,Elective,2026-01-08 15:00:00,2026-01-16 21:00:00,68438.43,Star Health,Against Medical Advice,No,8
+ADM-10532,PAT-1673,73,Female,Pulmonology,Pneumonia,Emergency,2026-05-11 07:00:00,2026-08-11 16:00:00,27207.54,Ayushman Bharat,Against Medical Advice,No,92
+ADM-10952,PAT-1723,81,Female,Pulmonology,Asthma,Urgent,2025-09-22 12:00:00,2025-09-30 16:00:00,51946.33,HDFC ERGO,Discharged Home,No,8
+ADM-10100,PAT-1190,55,Male,Cardiology,Heart Failure,Elective,2025-09-11 23:00:00,2025-10-19 14:00:00,195090.43,,Rehab Facility,No,37
+ADM-10904,PAT-1389,28,,Oncology,Breast Cancer,Emergency,2026-04-18 11:00:00,2026-04-29 20:00:00,121559.93,Self-Pay,Transferred,Yes,11
+ADM-10016,PAT-1679,35,Male,Cardiology,Acute Myocardial Infarction,Elective,2025-10-16 19:00:00,2025-10-24 07:00:00,65109.7,ICICI Lombard,Discharged Home,Yes,7
+ADM-10342,PAT-1019,84,,Orthopedics,Knee Osteoarthritis,Urgent,2026-04-24 08:00:00,2026-05-05 17:00:00,147169.46,HDFC ERGO,Transferred,Yes,11
+ADM-10178,PAT-1300,34,Female,Neurology,Migraine,Urgent,2025-02-04 07:00:00,2025-04-14 11:00:00,91770.15,,Discharged Home,No,69
+ADM-10127,PAT-1227,84,Male,Oncology,Breast Cancer,Elective,2026-01-19 12:00:00,2026-03-02 23:00:00,71000.18,,Transferred,No,42
+ADM-11125,PAT-1275,66,Female,Pulmonology,Asthma,Elective,2026-04-07 00:00:00,2026-06-19 00:00:00,162268.36,ICICI Lombard,Transferred,Yes,73
+ADM-11074,PAT-1504,30,Female,Orthopedics,Femur Fracture,Urgent,2025-04-11 10:00:00,2025-04-17 15:00:00,63451.03,Ayushman Bharat,Discharged Home,No,6
+ADM-11184,PAT-1463,77,Male,Cardiology,Heart Failure,Elective,2026-05-21 19:00:00,2026-05-24 04:00:00,23480.01,ICICI Lombard,Against Medical Advice,No,2
+ADM-10996,PAT-1432,65,,Oncology,Lung Carcinoma,Urgent,2026-06-07 00:00:00,2026-11-07 00:00:00,22842.55,,Discharged Home,Yes,153
+ADM-10727,PAT-1480,80,Male,Oncology,Lung Carcinoma,Elective,2026-07-10 00:00:00,2026-10-16 00:00:00,68216.05,ICICI Lombard,Against Medical Advice,No,98
+ADM-10531,PAT-1117,37,Male,Cardiology,Acute Myocardial Infarction,Emergency,2025-04-17 00:00:00,2025-04-19 00:00:00,10429.12,Self-Pay,Against Medical Advice,No,2
+ADM-10788,PAT-1073,87,Male,Pulmonology,Pulmonary Embolism,Emergency,2025-10-10 10:00:00,2025-11-10 11:00:00,13829.24,,Discharged Home,Yes,31
+ADM-10932,PAT-1795,82,Male,General Medicine,Type 2 Diabetes,Elective,2025-09-17 12:00:00,2025-09-21 13:00:00,48135.79,Self-Pay,Discharged Home,No,4
+ADM-10138,PAT-1560,80,,Neurology,Ischemic Stroke,Emergency,2026-04-10 00:00:00,2026-05-10 00:00:00,17403.08,ICICI Lombard,Transferred,No,30
+ADM-11011,PAT-1056,24,Male,Pulmonology,Asthma,Elective,2026-06-09 02:00:00,2026-11-09 10:00:00,39890.77,,Rehab Facility,No,153
+ADM-10385,PAT-1086,59,Female,Oncology,Lymphoma,Emergency,2025-12-15 13:00:00,2025-12-21 20:00:00,60968.28,HDFC ERGO,Rehab Facility,No,6
+ADM-11054,PAT-1354,54,Female,General Medicine,Type 2 Diabetes,Emergency,2026-04-21 19:00:00,2026-04-24 23:00:00,17713.31,Star Health,Discharged Home,No,3
+ADM-10816,PAT-1276,,Male,Neurology,Epilepsy,Emergency,2026-04-18 11:00:00,2026-05-04 04:00:00,158874.83,Ayushman Bharat,Discharged Home,No,15
+ADM-10048,PAT-1634,81,Male,Orthopedics,Femur Fracture,Urgent,2025-09-18 14:00:00,2025-09-24 01:00:00,65307.45,Self-Pay,Rehab Facility,No,5
+ADM-10457,PAT-1250,85,Female,Oncology,Lymphoma,Emergency,2026-06-21 00:00:00,2026-06-27 00:00:00,37377.09,,Transferred,No,6
+ADM-10001,PAT-1654,53,Female,Orthopedics,Hip Fracture,Urgent,2026-07-13 02:00:00,2026-07-23 09:00:00,67102.78,Ayushman Bharat,Transferred,No,10
+ADM-10556,PAT-1619,71,Female,Oncology,Breast Cancer,Elective,2026-08-22 21:00:00,2026-08-28 07:00:00,26371.53,HDFC ERGO,Transferred,No,5
+ADM-10153,PAT-1474,33,Male,Orthopedics,Hip Fracture,Emergency,2025-12-02 04:00:00,2025-12-04 16:00:00,23444.67,Ayushman Bharat,Transferred,No,2
+ADM-10799,PAT-1646,81,Female,Orthopedics,Lumbar Disc Herniation,Emergency,2025-02-24 14:00:00,2025-10-02 13:00:00,180474.25,Ayushman Bharat,Against Medical Advice,No,219
+ADM-10303,PAT-1566,49,Male,Cardiology,Heart Failure,Urgent,2026-09-20 00:00:00,2026-09-26 00:00:00,79789.81,Ayushman Bharat,Transferred,No,6
+ADM-10614,PAT-1598,,Female,General Medicine,Urinary Tract Infection,Urgent,2025-06-24 03:00:00,2025-09-06 18:00:00,127537.69,Star Health,Discharged Home,Yes,74
+ADM-10184,PAT-1637,35,Female,Cardiology,Atrial Fibrillation,Emergency,2025-04-19 15:00:00,2025-04-27 01:00:00,82861.52,HDFC ERGO,Against Medical Advice,No,7
+ADM-10694,PAT-1144,81,,Orthopedics,Femur Fracture,Emergency,2025-11-16 02:00:00,2025-12-11 20:00:00,21215.81,HDFC ERGO,Rehab Facility,No,25
+ADM-10270,PAT-1036,56,Male,Neurology,Ischemic Stroke,Elective,2026-07-18 02:00:00,2026-07-28 10:00:00,71069.76,Star Health,Discharged Home,No,10
+ADM-10666,PAT-1540,42,Male,Neurology,Migraine,Urgent,2025-02-19 17:00:00,2025-02-20 18:00:00,9608.75,HDFC ERGO,Rehab Facility,No,1
+ADM-10168,PAT-1487,68,,Pulmonology,Pneumonia,Emergency,2026-05-04 00:00:00,2026-08-04 00:00:00,52082.47,ICICI Lombard,Rehab Facility,No,92
+ADM-10981,PAT-1570,38,Male,Neurology,Epilepsy,Emergency,2025-02-05 19:00:00,2025-04-26 12:00:00,96383.74,Star Health,Transferred,No,79
+ADM-10545,PAT-1672,50,Male,Orthopedics,Lumbar Disc Herniation,Emergency,2026-03-31 22:00:00,2026-06-04 04:00:00,59406.37,Ayushman Bharat,Against Medical Advice,No,64
+ADM-10451,PAT-1467,50,Female,General Medicine,Sepsis,Emergency,2026-07-10 00:00:00,2026-10-13 00:00:00,67153.26,Ayushman Bharat,Against Medical Advice,No,95
+ADM-10007,PAT-1787,32,Male,General Medicine,Dengue Fever,Emergency,2025-09-27 00:00:00,2025-10-10 00:00:00,203057.71,Self-Pay,Discharged Home,No,13
+ADM-10146,PAT-1012,19,Female,General Medicine,Urinary Tract Infection,Emergency,2026-01-16 00:00:00,2026-01-28 00:00:00,115239.07,,Discharged Home,No,12
+ADM-10857,PAT-1422,34,,Neurology,Migraine,Elective,2025-09-25 00:00:00,2025-10-17 00:00:00,158660.26,Ayushman Bharat,Against Medical Advice,No,22
+ADM-10798,PAT-1783,42,,Oncology,Colorectal Cancer,Urgent,2025-05-14 00:00:00,2025-06-05 00:00:00,70560.54,HDFC ERGO,Discharged Home,No,22
+ADM-10090,PAT-1297,71,Female,Orthopedics,Lumbar Disc Herniation,Emergency,2025-06-13 15:00:00,2025-06-22 23:00:00,151646.76,Star Health,Rehab Facility,Yes,9
+ADM-11127,PAT-1325,57,Male,Neurology,Epilepsy,Urgent,2026-03-29 10:00:00,2026-12-03 08:00:00,202289.84,,Rehab Facility,No,248
+ADM-10746,PAT-1780,29,Male,General Medicine,Dengue Fever,Emergency,2025-02-17 00:00:00,2025-12-02 00:00:00,52919.35,HDFC ERGO,Discharged Home,No,288
+ADM-10539,PAT-1072,34,,Oncology,Lung Carcinoma,Emergency,2026-05-26 00:00:00,2026-05-28 00:00:00,18135.04,HDFC ERGO,Rehab Facility,No,2
+ADM-10586,PAT-1282,82,Female,Orthopedics,Lumbar Disc Herniation,Elective,2026-07-29 11:00:00,2026-07-31 17:00:00,26675.18,ICICI Lombard,Discharged Home,Yes,2
+ADM-10118,PAT-1235,78,Male,Cardiology,Atrial Fibrillation,Urgent,2026-01-08 21:00:00,2026-04-08 00:00:00,20153.69,HDFC ERGO,Transferred,No,89
+ADM-10072,PAT-1520,64,Male,Orthopedics,Lumbar Disc Herniation,Elective,2025-07-16 07:00:00,2025-07-19 10:00:00,16382.51,Self-Pay,Transferred,Yes,3
+ADM-10083,PAT-1379,27,Male,Orthopedics,Femur Fracture,Elective,2026-10-28 08:00:00,2026-11-01 10:00:00,37674.32,HDFC ERGO,Rehab Facility,No,4
+ADM-10928,PAT-1582,78,Female,Pulmonology,Pulmonary Embolism,Urgent,2026-06-14 01:00:00,2026-06-26 02:00:00,108577.52,Ayushman Bharat,Transferred,No,12
+ADM-11131,PAT-1727,41,Male,General Medicine,Urinary Tract Infection,Emergency,2025-09-10 08:00:00,2025-09-19 11:00:00,136924.36,Self-Pay,Transferred,Yes,9
+ADM-10822,PAT-1418,,Female,Cardiology,Hypertension,Elective,2025-05-02 14:00:00,2025-05-19 02:00:00,147462.59,Star Health,Rehab Facility,No,16
+ADM-10639,PAT-1146,48,Female,General Medicine,Type 2 Diabetes,Urgent,2026-05-08 15:00:00,2026-05-22 21:00:00,192113.71,Ayushman Bharat,Discharged Home,No,14
+ADM-10594,PAT-1474,30,Female,Orthopedics,Knee Osteoarthritis,Elective,2025-01-12 09:00:00,2025-12-15 20:00:00,72530.35,Self-Pay,Transferred,No,337
+ADM-10369,PAT-1021,42,Female,Neurology,Epilepsy,Urgent,2025-05-09 00:00:00,2025-08-13 18:00:00,196909.66,,Rehab Facility,No,96
+ADM-10257,PAT-1054,19,Male,General Medicine,Urinary Tract Infection,Emergency,2025-01-20 09:00:00,2025-03-02 20:00:00,196735.76,HDFC ERGO,Against Medical Advice,No,41
+ADM-11188,PAT-1523,84,,Pulmonology,Pneumonia,Elective,2025-12-29 22:00:00,2026-06-01 23:00:00,94211.6,ICICI Lombard,Rehab Facility,No,154
+ADM-10087,PAT-1330,46,Male,Oncology,Lung Carcinoma,Elective,2025-07-21 20:00:00,2025-08-09 01:00:00,172224.74,,Rehab Facility,No,18
+ADM-10621,PAT-1327,78,Male,Pulmonology,Pneumonia,Urgent,2025-08-06 10:00:00,2025-11-06 14:00:00,30888.51,Ayushman Bharat,Rehab Facility,No,92
+ADM-10242,PAT-1511,61,,Pulmonology,COPD Exacerbation,Elective,2026-04-11 00:00:00,2026-10-23 00:00:00,165911.03,HDFC ERGO,Discharged Home,No,195
+ADM-10004,PAT-1623,86,Female,Orthopedics,Femur Fracture,Elective,2025-10-04 20:00:00,2025-10-17 05:00:00,141587.75,Star Health,Transferred,No,12
+ADM-10695,PAT-1578,26,Male,General Medicine,Dengue Fever,Emergency,2025-03-08 10:00:00,2025-08-15 14:00:00,196012.2,,Transferred,No,160
+ADM-11192,PAT-1305,26,Female,Orthopedics,Lumbar Disc Herniation,Elective,2025-08-12 15:00:00,2025-08-22 02:00:00,90285.98,,Transferred,No,9
+ADM-10070,PAT-1536,38,Male,Neurology,Parkinson's Disease,Elective,2025-12-13 21:00:00,2026-02-01 22:00:00,107956.13,Self-Pay,Transferred,No,50
+ADM-11012,PAT-1114,77,Male,Neurology,Parkinson's Disease,Emergency,2025-09-24 09:00:00,2025-10-14 13:00:00,233754.46,Star Health,Transferred,No,20
+ADM-10052,PAT-1077,46,,Pulmonology,Asthma,Emergency,2026-02-09 00:00:00,2026-02-14 09:00:00,72597.56,,Transferred,No,5
+ADM-10578,PAT-1608,62,Female,Oncology,Colorectal Cancer,Urgent,2025-01-15 06:00:00,2025-01-24 11:00:00,66641.65,,Transferred,No,9
+ADM-10896,PAT-1166,48,Male,Cardiology,Heart Failure,Urgent,2026-07-11 17:00:00,2026-11-23 18:00:00,158120.35,Self-Pay,Transferred,Yes,135
+ADM-10612,PAT-1270,27,Female,Pulmonology,Pneumonia,Elective,2025-12-17 09:00:00,2025-12-29 17:00:00,85384.08,Self-Pay,Rehab Facility,Yes,12
+ADM-11109,PAT-1232,61,Female,Neurology,Migraine,Emergency,2025-04-04 12:00:00,2025-04-13 16:00:00,135920.14,Ayushman Bharat,Discharged Home,No,9
+ADM-11153,PAT-1152,81,Male,Neurology,Parkinson's Disease,Emergency,2025-02-09 20:00:00,2025-08-29 13:00:00,43763.14,Ayushman Bharat,Discharged Home,Yes,200
+ADM-10601,PAT-1432,41,Female,Neurology,Parkinson's Disease,Emergency,2025-07-16 18:00:00,2025-07-25 23:00:00,124823.73,ICICI Lombard,Transferred,No,9
+ADM-10891,PAT-1670,26,Male,General Medicine,Type 2 Diabetes,Elective,2025-12-03 22:00:00,2025-12-15 02:00:00,132350.33,Self-Pay,Transferred,No,11
+ADM-10210,PAT-1137,83,Male,General Medicine,Type 2 Diabetes,Urgent,2025-02-09 00:00:00,2025-09-13 00:00:00,108684.33,ICICI Lombard,Discharged Home,Yes,216
+ADM-10632,PAT-1166,33,Female,Pulmonology,Asthma,Elective,2025-07-15 06:00:00,2025-07-17 15:00:00,,Star Health,Rehab Facility,No,2
+ADM-10643,PAT-1207,69,Male,General Medicine,Dengue Fever,Elective,2025-11-26 04:00:00,2025-12-08 09:00:00,117356.34,Star Health,Against Medical Advice,No,12
+ADM-10591,PAT-1770,,Female,General Medicine,Sepsis,Elective,2026-01-18 19:00:00,2026-01-25 03:00:00,77013.66,ICICI Lombard,Against Medical Advice,No,6
+ADM-10962,PAT-1607,57,Male,General Medicine,Dengue Fever,Elective,2026-03-13 00:00:00,2026-03-15 00:00:00,7853.53,ICICI Lombard,Against Medical Advice,Yes,2
+ADM-10449,PAT-1086,82,Male,Neurology,Parkinson's Disease,Urgent,2025-01-01 07:00:00,2025-11-01 08:00:00,107619.97,ICICI Lombard,Transferred,No,304
+ADM-10886,PAT-1602,68,Female,Pulmonology,Pneumonia,Emergency,2025-02-04 15:00:00,2025-03-23 05:00:00,162800.26,ICICI Lombard,Transferred,Yes,46
+ADM-10664,PAT-1374,80,Female,General Medicine,Urinary Tract Infection,Emergency,2026-05-07 21:00:00,2026-05-20 07:00:00,162050.55,Ayushman Bharat,Transferred,No,12
+ADM-10899,PAT-1282,88,Female,Orthopedics,Lumbar Disc Herniation,Elective,2026-02-03 00:00:00,2026-02-23 00:00:00,,HDFC ERGO,Discharged Home,No,20
+ADM-10228,PAT-1012,66,Male,Cardiology,Atrial Fibrillation,Urgent,2025-09-23 05:00:00,2025-10-11 10:00:00,185837.37,ICICI Lombard,Rehab Facility,Yes,18
+ADM-10263,PAT-1775,40,Female,Oncology,Colorectal Cancer,Elective,2025-09-23 14:00:00,2025-10-09 13:00:00,107177.61,,Discharged Home,No,15
+ADM-10730,PAT-1068,50,Female,General Medicine,Dengue Fever,Emergency,2025-07-10 12:00:00,2025-09-30 01:00:00,71534.79,Star Health,Discharged Home,No,81
+ADM-10848,PAT-1812,24,Male,Orthopedics,Hip Fracture,Emergency,2025-08-10 03:00:00,2025-09-29 17:00:00,92828.77,,Rehab Facility,No,50
+ADM-10021,PAT-1001,86,Female,Pulmonology,Asthma,Elective,2025-03-13 21:00:00,2025-03-20 07:00:00,44118.37,HDFC ERGO,Transferred,No,6
+ADM-11136,PAT-1775,55,,Cardiology,Acute Myocardial Infarction,Elective,2026-05-18 08:00:00,2026-05-22 20:00:00,20756.62,Star Health,Discharged Home,No,4
+ADM-11146,PAT-1114,69,Male,Neurology,Epilepsy,Emergency,2025-01-19 10:00:00,2025-01-27 20:00:00,135437.43,Star Health,Transferred,No,8
+ADM-10441,PAT-1532,46,Male,General Medicine,Dengue Fever,Elective,2025-05-29 09:00:00,2025-12-06 13:00:00,82400.8,ICICI Lombard,Discharged Home,No,191
+ADM-10216,PAT-1394,20,Female,Oncology,Lymphoma,Emergency,2026-09-13 03:00:00,2026-09-19 11:00:00,71614.38,Self-Pay,Discharged Home,No,6
+ADM-10627,PAT-1825,24,,Oncology,Colorectal Cancer,Emergency,2026-03-08 13:00:00,2026-05-08 22:00:00,17962.85,Self-Pay,Discharged Home,Yes,61
+ADM-10261,PAT-1783,70,Female,Neurology,Migraine,Emergency,2025-07-12 03:00:00,2025-07-17 06:00:00,64756.2,Star Health,Rehab Facility,No,5
+ADM-10194,PAT-1599,83,,Orthopedics,Knee Osteoarthritis,Emergency,2026-01-02 21:00:00,2026-12-02 07:00:00,172565.72,ICICI Lombard,Against Medical Advice,Yes,333
+ADM-10748,PAT-1646,85,Female,Pulmonology,Pneumonia,Emergency,2025-01-23 13:00:00,2025-01-31 18:00:00,113806.29,Star Health,Transferred,No,8
+ADM-10546,PAT-1286,35,,Oncology,Colorectal Cancer,Urgent,2026-07-21 06:00:00,2026-07-25 12:00:00,26934.0,ICICI Lombard,Rehab Facility,Yes,4
+ADM-10579,PAT-1079,31,Female,Orthopedics,Knee Osteoarthritis,Elective,2026-01-08 03:00:00,2026-04-08 12:00:00,35501.39,,Against Medical Advice,No,90
+ADM-10710,PAT-1736,52,Male,Pulmonology,Pneumonia,Emergency,2026-04-04 00:00:00,2026-04-15 01:00:00,186249.13,Star Health,Rehab Facility,Yes,11
+ADM-11069,PAT-1599,,Male,General Medicine,Dengue Fever,Urgent,2026-04-29 00:00:00,2026-06-05 08:00:00,77391.22,,Transferred,No,37
+ADM-10141,PAT-1070,19,Male,Pulmonology,Pulmonary Embolism,Elective,2025-07-08 20:00:00,2025-08-19 23:00:00,78765.89,ICICI Lombard,Against Medical Advice,No,42
+ADM-10751,PAT-1163,66,,Cardiology,Heart Failure,Emergency,2025-01-27 00:00:00,2025-09-01 00:00:00,273981.05,HDFC ERGO,Rehab Facility,Yes,217
+ADM-10507,PAT-1402,57,Female,Orthopedics,Femur Fracture,Elective,2026-03-23 00:00:00,2026-10-03 19:00:00,102941.68,HDFC ERGO,Discharged Home,No,194
+ADM-10882,PAT-1804,73,Female,General Medicine,Type 2 Diabetes,Elective,2026-03-23 08:00:00,2026-03-26 09:00:00,38157.58,ICICI Lombard,Rehab Facility,No,3
+ADM-11182,PAT-1430,48,Female,General Medicine,Sepsis,Urgent,2026-01-05 03:00:00,2026-09-05 13:00:00,103176.66,ICICI Lombard,Rehab Facility,No,243
+ADM-10043,PAT-1116,33,Female,Orthopedics,Lumbar Disc Herniation,Urgent,2025-07-10 00:00:00,2025-10-21 00:00:00,114016.94,ICICI Lombard,Against Medical Advice,No,103
+ADM-10022,PAT-1430,66,Female,Pulmonology,Asthma,Elective,2026-07-16 00:00:00,2026-07-21 05:00:00,51316.42,,Transferred,No,5
+ADM-10563,PAT-1282,83,Female,Cardiology,Heart Failure,Elective,2025-04-13 22:00:00,2025-05-01 04:00:00,211778.06,Self-Pay,Against Medical Advice,No,17
+ADM-10782,PAT-1589,72,Female,Neurology,Parkinson's Disease,Urgent,2025-06-18 00:00:00,2025-06-22 11:00:00,49247.93,HDFC ERGO,Transferred,Yes,4
+ADM-10648,PAT-1226,52,Male,Pulmonology,Pulmonary Embolism,Urgent,2026-06-16 21:00:00,2026-06-23 22:00:00,94945.75,,Against Medical Advice,No,7
+ADM-11037,PAT-1010,78,Male,Neurology,Ischemic Stroke,Emergency,2026-05-22 07:00:00,2026-05-27 13:00:00,75537.72,,Against Medical Advice,Yes,5
+ADM-11022,PAT-1787,58,Female,Orthopedics,Hip Fracture,Urgent,2025-05-05 00:00:00,2025-05-15 00:00:00,126476.66,ICICI Lombard,Rehab Facility,No,10
+ADM-10779,PAT-1098,43,Female,Neurology,Migraine,Elective,2026-04-28 07:00:00,2026-05-16 13:00:00,198943.71,HDFC ERGO,Against Medical Advice,No,18
+ADM-11162,PAT-1127,54,Female,Pulmonology,Pneumonia,Elective,2026-03-10 23:00:00,2026-10-17 02:00:00,85465.48,Star Health,Against Medical Advice,No,220
+ADM-10014,PAT-1122,49,Male,Oncology,Lung Carcinoma,Elective,2026-05-11 18:00:00,2026-11-25 03:00:00,142210.19,Star Health,Discharged Home,No,197
+ADM-10188,PAT-1797,21,,Pulmonology,Pulmonary Embolism,Elective,2025-04-26 13:00:00,2025-05-04 14:00:00,36939.38,HDFC ERGO,Rehab Facility,No,8
+ADM-10917,PAT-1698,18,Male,Pulmonology,Pneumonia,Elective,2025-11-18 18:00:00,2025-11-24 19:00:00,70294.15,,Transferred,No,6
+ADM-10759,PAT-1291,70,Male,Pulmonology,Pulmonary Embolism,Elective,2026-04-20 19:00:00,2026-04-30 23:00:00,70146.55,Self-Pay,Rehab Facility,No,10
+ADM-10335,PAT-1755,26,Female,Pulmonology,Pneumonia,Elective,2026-09-19 00:00:00,2026-12-09 21:00:00,64681.59,Ayushman Bharat,Against Medical Advice,No,81
+ADM-10590,PAT-1486,59,Male,Oncology,Lung Carcinoma,Elective,2025-04-18 20:00:00,2025-04-30 21:00:00,92380.59,Self-Pay,Transferred,No,12
+ADM-10864,PAT-1556,88,Male,Pulmonology,COPD Exacerbation,Elective,2025-09-13 00:00:00,2025-09-25 00:00:00,123408.81,Ayushman Bharat,Against Medical Advice,No,12
+ADM-11197,PAT-1831,62,Female,Cardiology,Acute Myocardial Infarction,Emergency,2026-07-26 00:00:00,2026-09-08 00:00:00,243328.8,,Against Medical Advice,Yes,44
+ADM-10718,PAT-1388,48,Male,General Medicine,Urinary Tract Infection,Elective,2026-07-20 22:00:00,2026-08-04 06:00:00,64369.1,Ayushman Bharat,Discharged Home,No,14
+ADM-10862,PAT-1508,33,Male,Orthopedics,Femur Fracture,Emergency,2026-03-27 08:00:00,2026-10-04 15:00:00,137475.11,Star Health,Discharged Home,Yes,191
+ADM-11057,PAT-1749,37,Male,Orthopedics,Femur Fracture,Emergency,2026-05-18 13:00:00,2026-05-27 16:00:00,61478.88,Ayushman Bharat,Discharged Home,No,9
+ADM-10863,PAT-1058,69,Female,General Medicine,Urinary Tract Infection,Elective,2026-04-10 00:00:00,2026-05-10 00:00:00,10832.1,Self-Pay,Transferred,Yes,30
+ADM-10460,PAT-1231,65,Male,Neurology,Epilepsy,Urgent,2025-03-10 00:00:00,2025-10-18 00:00:00,129339.32,Star Health,Transferred,No,222
+ADM-10795,PAT-1377,85,Female,Orthopedics,Lumbar Disc Herniation,Elective,2025-03-26 14:00:00,2025-09-04 15:00:00,114854.15,Star Health,Transferred,No,162
+ADM-10150,PAT-1006,21,Female,Oncology,Lung Carcinoma,Elective,2025-01-16 00:00:00,2025-02-01 00:00:00,87913.7,Star Health,Discharged Home,No,16
+ADM-10945,PAT-1756,73,Male,General Medicine,Urinary Tract Infection,Urgent,2026-10-29 21:00:00,2026-11-06 22:00:00,109330.38,Ayushman Bharat,Rehab Facility,No,8
+ADM-10517,PAT-1029,85,Female,Neurology,Ischemic Stroke,Urgent,2025-03-28 11:00:00,2025-04-11 15:00:00,130554.27,,Against Medical Advice,Yes,14
+ADM-10544,PAT-1232,86,Male,Cardiology,Acute Myocardial Infarction,Emergency,2025-03-20 01:00:00,2025-03-25 09:00:00,48886.51,Ayushman Bharat,Discharged Home,No,5
+ADM-10835,PAT-1016,52,,Orthopedics,Lumbar Disc Herniation,Emergency,2025-06-02 11:00:00,2025-09-02 19:00:00,41672.81,Ayushman Bharat,Discharged Home,No,92
+ADM-10412,PAT-1400,67,Female,General Medicine,Urinary Tract Infection,Urgent,2026-04-08 20:00:00,2026-04-13 22:00:00,30937.71,Ayushman Bharat,Rehab Facility,Yes,5
+ADM-10571,PAT-1015,87,Male,Orthopedics,Femur Fracture,Emergency,2026-09-13 09:00:00,2026-09-26 15:00:00,143968.56,Ayushman Bharat,Discharged Home,No,13
+ADM-10747,PAT-1067,22,Male,Pulmonology,COPD Exacerbation,Emergency,2026-04-25 05:00:00,2026-05-06 13:00:00,167901.98,ICICI Lombard,Rehab Facility,No,11
+ADM-10860,PAT-1831,64,Female,Cardiology,Heart Failure,Urgent,2025-04-21 10:00:00,2025-04-23 18:00:00,16763.15,Star Health,Rehab Facility,No,2
+ADM-10349,PAT-1646,70,,Cardiology,Heart Failure,Elective,2026-04-28 23:00:00,2026-05-13 05:00:00,172645.32,Self-Pay,Rehab Facility,No,14
+ADM-11121,PAT-1105,50,,Oncology,Breast Cancer,Urgent,2026-06-08 02:00:00,2026-06-19 03:00:00,54346.85,ICICI Lombard,Discharged Home,No,11
+ADM-10960,PAT-1207,29,Female,General Medicine,Urinary Tract Infection,Emergency,2025-01-02 16:00:00,2025-02-13 04:00:00,78162.53,ICICI Lombard,Against Medical Advice,Yes,41
+ADM-10032,PAT-1476,52,Male,Orthopedics,Lumbar Disc Herniation,Elective,2025-07-09 14:00:00,2025-09-18 00:00:00,75876.35,Self-Pay,Rehab Facility,No,70
+ADM-10060,PAT-1095,65,,Orthopedics,Lumbar Disc Herniation,Urgent,2025-05-13 00:00:00,2025-06-05 13:00:00,29932.43,HDFC ERGO,Against Medical Advice,Yes,23
+ADM-10227,PAT-1502,83,Male,General Medicine,Sepsis,Emergency,2026-06-23 13:00:00,2026-07-01 22:00:00,126738.01,ICICI Lombard,Discharged Home,Yes,8
+ADM-10519,PAT-1401,46,Female,Pulmonology,Pulmonary Embolism,Emergency,2025-01-07 17:00:00,2025-06-25 06:00:00,40464.78,,Transferred,No,168
+ADM-11111,PAT-1262,77,Female,Pulmonology,Pneumonia,Elective,2026-07-21 02:00:00,2026-07-27 13:00:00,73539.16,Ayushman Bharat,Transferred,No,6
+ADM-10978,PAT-1159,23,,Oncology,Colorectal Cancer,Elective,2026-02-19 05:00:00,2026-08-02 17:00:00,134979.66,Star Health,Transferred,No,164
+ADM-10437,PAT-1487,30,Female,General Medicine,Sepsis,Urgent,2025-05-27 00:00:00,2025-07-06 00:00:00,73628.09,Ayushman Bharat,Discharged Home,No,40
+ADM-11126,PAT-1417,29,Female,Orthopedics,Lumbar Disc Herniation,Emergency,2025-01-19 10:00:00,2025-10-01 05:00:00,125888.08,HDFC ERGO,Against Medical Advice,Yes,254
+ADM-10610,PAT-1163,26,Male,Pulmonology,Pulmonary Embolism,Urgent,2026-04-27 12:00:00,2026-04-29 19:00:00,22600.1,,Discharged Home,No,2
+ADM-11110,PAT-1312,70,Female,Cardiology,Acute Myocardial Infarction,Elective,2026-06-02 16:00:00,2026-06-11 21:00:00,102721.89,ICICI Lombard,Against Medical Advice,No,9
+ADM-10478,PAT-1356,52,Female,Pulmonology,Asthma,Urgent,2025-03-04 00:00:00,2025-03-20 00:00:00,122410.49,Ayushman Bharat,Rehab Facility,No,16
+ADM-10067,PAT-1241,50,Female,Orthopedics,Hip Fracture,Emergency,2026-06-10 15:00:00,2026-10-15 01:00:00,98626.72,HDFC ERGO,Against Medical Advice,No,126
+ADM-11049,PAT-1397,24,Male,Oncology,Colorectal Cancer,Urgent,2025-08-13 07:00:00,2025-08-27 09:00:00,122274.0,Self-Pay,Rehab Facility,Yes,14
+ADM-10711,PAT-1467,87,Female,Neurology,Epilepsy,Elective,2026-10-17 11:00:00,2026-10-31 14:00:00,165052.67,Ayushman Bharat,Rehab Facility,No,14
+ADM-10373,PAT-1750,37,Female,Neurology,Epilepsy,Emergency,2025-07-26 14:00:00,2025-08-09 15:00:00,135494.46,ICICI Lombard,Transferred,No,14
+ADM-11122,PAT-1456,44,Male,Oncology,Lung Carcinoma,Urgent,2026-02-11 05:00:00,2026-10-18 02:00:00,126583.22,Self-Pay,Rehab Facility,No,248
+ADM-10003,PAT-1080,64,Male,Orthopedics,Hip Fracture,Urgent,2025-08-22 09:00:00,2025-08-24 13:00:00,24848.1,,Discharged Home,No,2
+ADM-10618,PAT-1201,74,Male,General Medicine,Type 2 Diabetes,Urgent,2026-06-09 00:00:00,2026-08-27 00:00:00,130973.94,,Against Medical Advice,No,79
+ADM-11010,PAT-1569,59,Male,Neurology,Epilepsy,Urgent,2025-11-09 05:00:00,2025-12-01 11:00:00,120193.26,Ayushman Bharat,Discharged Home,No,22
+ADM-10509,PAT-1218,59,Female,Oncology,Lymphoma,Elective,2026-09-09 06:00:00,2026-09-26 10:00:00,174676.56,Ayushman Bharat,Against Medical Advice,Yes,17
+ADM-10180,PAT-1320,18,Female,Neurology,Epilepsy,Urgent,2025-06-15 18:00:00,2025-12-06 15:00:00,41011.84,Star Health,Rehab Facility,No,173
+ADM-10331,PAT-1689,41,,Neurology,Parkinson's Disease,Emergency,2026-06-25 09:00:00,2026-11-06 07:00:00,165154.71,Star Health,Rehab Facility,No,133
+ADM-10444,PAT-1726,38,Male,Orthopedics,Femur Fracture,Elective,2025-05-29 06:00:00,2025-06-02 18:00:00,31764.58,Ayushman Bharat,Against Medical Advice,No,4
+ADM-10346,PAT-1791,60,,Oncology,Lymphoma,Urgent,2025-08-30 13:00:00,2025-09-06 16:00:00,49757.4,,Discharged Home,Yes,7
+ADM-10980,PAT-1710,,Male,Oncology,Colorectal Cancer,Urgent,2025-12-30 05:00:00,2026-01-19 11:00:00,109384.5,HDFC ERGO,Transferred,No,20
+ADM-10260,PAT-1668,87,Female,Orthopedics,Lumbar Disc Herniation,Urgent,2026-06-21 04:00:00,2026-06-28 07:00:00,36009.63,HDFC ERGO,Discharged Home,Yes,7
+ADM-10417,PAT-1473,,Female,General Medicine,Dengue Fever,Emergency,2025-01-13 20:00:00,2025-11-01 08:00:00,22763.03,HDFC ERGO,Against Medical Advice,No,291
+ADM-10786,PAT-1595,34,Male,Orthopedics,Femur Fracture,Elective,2026-10-11 00:00:00,2026-10-28 00:00:00,153841.1,Self-Pay,Discharged Home,Yes,17
+ADM-10190,PAT-1169,80,Male,Orthopedics,Lumbar Disc Herniation,Emergency,2026-04-06 07:00:00,2026-06-13 18:00:00,98097.69,Ayushman Bharat,Discharged Home,No,68
+ADM-11042,PAT-1598,32,Female,Cardiology,Heart Failure,Emergency,2026-08-17 03:00:00,2026-12-08 21:00:00,26818.64,ICICI Lombard,Against Medical Advice,No,113
+ADM-10887,PAT-1653,27,Female,Pulmonology,Pneumonia,Emergency,2025-02-08 20:00:00,2025-07-28 16:00:00,53661.22,Ayushman Bharat,Rehab Facility,No,169
+ADM-10053,PAT-1482,,Female,Pulmonology,Pulmonary Embolism,Urgent,2025-11-06 20:00:00,2025-11-13 22:00:00,51740.24,Ayushman Bharat,Rehab Facility,No,7
+ADM-10340,PAT-1508,61,Female,Oncology,Colorectal Cancer,Elective,2025-07-26 15:00:00,2025-08-16 17:00:00,103982.51,Star Health,Discharged Home,No,21
+ADM-10344,PAT-1573,72,Female,Cardiology,Acute Myocardial Infarction,Elective,2025-05-20 00:00:00,2025-05-29 00:00:00,122903.78,Self-Pay,Rehab Facility,No,9
+ADM-10085,PAT-1812,46,Male,Orthopedics,Knee Osteoarthritis,Elective,2025-01-27 11:00:00,2025-05-02 21:00:00,92821.59,Self-Pay,Against Medical Advice,No,95
+ADM-10244,PAT-1460,51,Male,Neurology,Ischemic Stroke,Urgent,2026-03-06 12:00:00,2026-09-06 13:00:00,45279.56,,Against Medical Advice,No,184
+ADM-10078,PAT-1399,23,Female,General Medicine,Urinary Tract Infection,Urgent,2025-01-17 11:00:00,2025-01-30 13:00:00,153780.42,,Transferred,Yes,13
+ADM-10050,PAT-1620,54,,Orthopedics,Knee Osteoarthritis,Urgent,2025-07-14 19:00:00,2025-07-20 06:00:00,28997.01,Star Health,Rehab Facility,Yes,5
+ADM-10986,PAT-1043,27,Male,Pulmonology,COPD Exacerbation,Urgent,2026-07-19 10:00:00,2026-07-21 14:00:00,21439.32,HDFC ERGO,Transferred,No,2
+ADM-11039,PAT-1507,39,Male,Cardiology,Heart Failure,Elective,2025-09-20 09:00:00,2025-09-28 16:00:00,98703.99,HDFC ERGO,Rehab Facility,No,8
+ADM-11164,PAT-1810,24,Female,General Medicine,Type 2 Diabetes,Urgent,2026-03-11 19:00:00,2026-10-26 13:00:00,64215.02,Star Health,Transferred,No,228
+ADM-10156,PAT-1662,70,Male,General Medicine,Type 2 Diabetes,Elective,2026-01-28 04:00:00,2026-04-02 08:00:00,97606.8,Ayushman Bharat,Against Medical Advice,No,64
+ADM-10920,PAT-1073,30,Female,Pulmonology,Pneumonia,Urgent,2026-01-16 15:00:00,2026-03-01 11:00:00,64144.52,Self-Pay,Discharged Home,No,43
+ADM-11024,PAT-1210,69,Female,General Medicine,Sepsis,Urgent,2025-12-24 00:00:00,2026-06-01 00:00:00,145026.62,Ayushman Bharat,Discharged Home,Yes,159
+ADM-11014,PAT-1700,41,Male,General Medicine,Dengue Fever,Elective,2026-11-08 06:00:00,2026-11-14 18:00:00,71702.19,,Against Medical Advice,No,6
+ADM-10806,PAT-1297,23,Male,Orthopedics,Hip Fracture,Urgent,2026-04-04 06:00:00,2026-04-10 11:00:00,79025.28,,Rehab Facility,No,6
+ADM-10832,PAT-1104,82,Male,Oncology,Lymphoma,Elective,2026-01-31 08:00:00,2026-10-01 00:00:00,,,Rehab Facility,No,242
+ADM-10754,PAT-1829,83,Male,Neurology,Parkinson's Disease,Emergency,2025-11-13 21:00:00,2025-11-25 01:00:00,82150.49,Ayushman Bharat,Transferred,Yes,11
+ADM-10309,PAT-1591,47,Male,General Medicine,Sepsis,Urgent,2026-04-30 14:00:00,2026-05-05 15:00:00,38046.56,Self-Pay,Discharged Home,No,5
+ADM-11088,PAT-1835,,,Cardiology,Heart Failure,Urgent,2025-01-16 07:00:00,2025-11-01 21:00:00,24304.35,HDFC ERGO,Discharged Home,No,289
+ADM-10852,PAT-1054,29,Male,Cardiology,Hypertension,Emergency,2025-05-13 00:00:00,2025-05-15 00:00:00,19394.8,Self-Pay,Transferred,No,2
+ADM-10628,PAT-1544,83,,Cardiology,Acute Myocardial Infarction,Emergency,2026-02-04 16:00:00,2026-03-18 08:00:00,143232.74,,Against Medical Advice,No,41
+ADM-10818,PAT-1410,87,Male,General Medicine,Sepsis,Emergency,2025-04-15 02:00:00,2025-04-25 05:00:00,145352.6,Ayushman Bharat,Rehab Facility,No,10
+ADM-10245,PAT-1784,54,Male,General Medicine,Type 2 Diabetes,Emergency,2026-06-20 00:00:00,2026-06-22 00:00:00,16049.38,,Against Medical Advice,No,2
+ADM-10074,PAT-1376,74,Female,Neurology,Parkinson's Disease,Emergency,2025-07-24 19:00:00,2025-07-30 00:00:00,50165.72,Star Health,Transferred,No,5
+ADM-10193,PAT-1192,68,Female,General Medicine,Urinary Tract Infection,Emergency,2026-01-03 01:00:00,2026-12-03 12:00:00,147885.91,Star Health,Against Medical Advice,No,334
+ADM-10439,PAT-1547,80,Male,Pulmonology,Pneumonia,Urgent,2026-08-09 02:00:00,2026-09-19 08:00:00,89382.48,HDFC ERGO,Rehab Facility,No,41
+ADM-10302,PAT-1064,72,Male,Pulmonology,Asthma,Emergency,2026-08-13 17:00:00,2026-08-16 23:00:00,38003.66,,Rehab Facility,Yes,3
+ADM-10390,PAT-1143,53,Female,Orthopedics,Lumbar Disc Herniation,Urgent,2025-09-25 22:00:00,2025-10-04 03:00:00,61963.87,,Discharged Home,Yes,8
+ADM-10503,PAT-1191,46,Male,Orthopedics,Femur Fracture,Elective,2026-07-11 01:00:00,2026-12-11 03:00:00,50019.34,ICICI Lombard,Rehab Facility,No,153
+ADM-11144,PAT-1056,77,Male,Neurology,Ischemic Stroke,Elective,2026-01-06 13:00:00,2026-05-15 01:00:00,83373.46,Self-Pay,Discharged Home,No,128
+ADM-10523,PAT-1368,29,Female,General Medicine,Urinary Tract Infection,Urgent,2026-07-21 17:00:00,2026-12-07 14:00:00,73932.74,,Rehab Facility,Yes,138
+ADM-10843,PAT-1388,22,Male,Orthopedics,Femur Fracture,Elective,2026-11-05 17:00:00,2026-11-10 05:00:00,51023.15,Ayushman Bharat,Transferred,No,4
+ADM-10447,PAT-1280,30,,Oncology,Lymphoma,Elective,2026-07-11 00:00:00,2026-10-23 00:00:00,183881.11,Self-Pay,Against Medical Advice,Yes,104
+ADM-10219,PAT-1578,53,Female,General Medicine,Dengue Fever,Urgent,2026-07-25 15:00:00,2026-07-28 21:00:00,29963.06,Star Health,Transferred,No,3
+ADM-10895,PAT-1490,75,Female,Orthopedics,Femur Fracture,Emergency,2025-02-21 14:00:00,2025-07-02 02:00:00,196866.07,HDFC ERGO,Against Medical Advice,Yes,130
+ADM-10497,PAT-1514,33,Female,General Medicine,Dengue Fever,Elective,2025-12-27 11:00:00,2026-10-01 20:00:00,186204.4,Ayushman Bharat,Against Medical Advice,No,278
+ADM-10140,PAT-1009,,Female,Orthopedics,Hip Fracture,Emergency,2026-01-28 02:00:00,2026-02-09 04:00:00,110143.88,,Transferred,No,12
+ADM-11050,PAT-1710,82,Female,Oncology,Breast Cancer,Emergency,2025-07-13 20:00:00,2025-07-23 07:00:00,85246.29,Self-Pay,Rehab Facility,Yes,9
+ADM-10307,PAT-1203,59,Female,Cardiology,Acute Myocardial Infarction,Emergency,2025-08-31 00:00:00,2025-09-15 00:00:00,159282.78,Ayushman Bharat,Rehab Facility,No,15
+ADM-10471,PAT-1547,62,Female,Oncology,Colorectal Cancer,Emergency,2026-07-17 08:00:00,2026-07-22 15:00:00,,ICICI Lombard,Transferred,No,5
+ADM-10524,PAT-1627,76,Male,Neurology,Ischemic Stroke,Emergency,2026-01-06 05:00:00,2026-05-26 21:00:00,61264.61,Ayushman Bharat,Discharged Home,Yes,140
+ADM-10995,PAT-1101,83,Female,Orthopedics,Knee Osteoarthritis,Elective,2026-07-09 23:00:00,2026-09-22 01:00:00,160925.67,Star Health,Discharged Home,No,74
+ADM-10918,PAT-1355,51,Female,Pulmonology,COPD Exacerbation,Elective,2025-10-17 01:00:00,2025-10-31 09:00:00,88437.96,,Rehab Facility,Yes,14
+ADM-10697,PAT-1068,42,,Neurology,Migraine,Emergency,2026-05-01 07:00:00,2026-05-09 18:00:00,103961.99,ICICI Lombard,Transferred,No,8
+ADM-10569,PAT-1160,68,,Pulmonology,Asthma,Emergency,2026-01-18 00:00:00,2026-01-25 00:00:00,109655.69,Star Health,Transferred,No,7
+ADM-11200,PAT-1314,66,,Cardiology,Hypertension,Emergency,2026-05-17 04:00:00,2026-05-30 08:00:00,188973.88,ICICI Lombard,Transferred,No,13
+ADM-10829,PAT-1773,66,Female,Oncology,Lymphoma,Urgent,2025-02-09 00:00:00,2025-03-03 02:00:00,135764.61,Self-Pay,Against Medical Advice,No,22
+ADM-10825,PAT-1802,20,Female,Orthopedics,Lumbar Disc Herniation,Emergency,2026-09-25 02:00:00,2026-12-09 22:00:00,152746.76,Self-Pay,Rehab Facility,No,75
+ADM-11077,PAT-1392,40,Male,Neurology,Parkinson's Disease,Emergency,2026-04-25 14:00:00,2026-07-04 05:00:00,192865.55,HDFC ERGO,Against Medical Advice,No,69
+ADM-10311,PAT-1302,29,Male,General Medicine,Sepsis,Urgent,2026-04-16 18:00:00,2026-04-29 04:00:00,141989.19,Ayushman Bharat,Discharged Home,No,12
+ADM-10620,PAT-1006,83,Female,General Medicine,Sepsis,Emergency,2026-03-19 21:00:00,2026-03-24 23:00:00,60103.79,Self-Pay,Rehab Facility,No,5
+ADM-11191,PAT-1761,,Female,Oncology,Breast Cancer,Emergency,2026-07-11 14:00:00,2026-10-17 09:00:00,361596.47,Ayushman Bharat,Against Medical Advice,No,97
+ADM-10317,PAT-1468,34,,Neurology,Migraine,Emergency,2026-05-11 11:00:00,2026-05-21 12:00:00,169800.4,HDFC ERGO,Transferred,No,10
+ADM-10597,PAT-1011,69,Female,Cardiology,Hypertension,Elective,2026-01-11 11:00:00,2026-12-10 03:00:00,250392.0,Ayushman Bharat,Discharged Home,Yes,332
+ADM-10101,PAT-1735,61,,Neurology,Epilepsy,Urgent,2026-10-17 12:00:00,2026-10-31 21:00:00,193564.13,Ayushman Bharat,Rehab Facility,Yes,14
+ADM-10139,PAT-1280,64,Male,Cardiology,Acute Myocardial Infarction,Emergency,2026-02-21 00:00:00,2026-10-02 00:00:00,,HDFC ERGO,Against Medical Advice,No,223
+ADM-10209,PAT-1269,27,Female,Cardiology,Heart Failure,Urgent,2026-04-09 16:00:00,2026-08-16 12:00:00,265770.44,Self-Pay,Rehab Facility,No,128
+ADM-10119,PAT-1580,67,Female,Oncology,Lymphoma,Urgent,2025-05-24 22:00:00,2025-05-28 07:00:00,20116.1,ICICI Lombard,Discharged Home,No,3
+ADM-10508,PAT-1523,70,Male,Oncology,Colorectal Cancer,Elective,2025-01-31 00:00:00,2025-06-02 00:00:00,39265.5,Star Health,Rehab Facility,No,122
+ADM-10089,PAT-1161,79,Female,Orthopedics,Knee Osteoarthritis,Elective,2025-08-12 00:00:00,2025-11-23 00:00:00,137699.61,Star Health,Discharged Home,No,103
+ADM-10102,PAT-1337,19,Male,Pulmonology,Pneumonia,Emergency,2025-02-05 14:00:00,2025-07-05 17:00:00,69898.7,Self-Pay,Transferred,No,150
+ADM-10493,PAT-1063,64,,General Medicine,Sepsis,Emergency,2025-05-08 00:00:00,2025-08-18 11:00:00,95005.79,Ayushman Bharat,Transferred,No,102
+ADM-11102,PAT-1019,27,Male,Pulmonology,Pneumonia,Emergency,2026-01-15 06:00:00,2026-01-24 16:00:00,140010.33,,Discharged Home,No,9
+ADM-10762,PAT-1173,50,Female,Orthopedics,Knee Osteoarthritis,Urgent,2025-06-17 11:00:00,2025-06-19 16:00:00,10303.21,Star Health,Rehab Facility,No,2
+ADM-11145,PAT-1553,54,,Orthopedics,Hip Fracture,Emergency,2025-05-29 12:00:00,2025-06-05 14:00:00,85388.41,,Discharged Home,No,7
+ADM-10392,PAT-1396,19,Male,General Medicine,Sepsis,Elective,2025-01-22 08:00:00,2025-10-01 07:00:00,75832.33,Ayushman Bharat,Rehab Facility,No,251
+ADM-10557,PAT-1464,,,Oncology,Lymphoma,Urgent,2025-04-14 04:00:00,2025-04-16 11:00:00,10387.28,HDFC ERGO,Against Medical Advice,No,2
+ADM-10707,PAT-1574,49,Male,Oncology,Lung Carcinoma,Emergency,2026-09-27 01:00:00,2026-09-28 06:00:00,12371.32,Ayushman Bharat,Rehab Facility,No,1
+ADM-10933,PAT-1625,34,,Cardiology,Acute Myocardial Infarction,Urgent,2025-02-04 00:00:00,2025-04-25 00:00:00,279824.53,HDFC ERGO,Discharged Home,No,80
+ADM-10606,PAT-1563,45,Female,Oncology,Colorectal Cancer,Elective,2026-08-10 03:00:00,2026-10-30 14:00:00,210946.05,Ayushman Bharat,Transferred,No,81
+ADM-10498,PAT-1291,73,Female,Neurology,Ischemic Stroke,Emergency,2025-02-04 00:00:00,2025-04-04 00:00:00,13032.93,,Rehab Facility,No,59
+ADM-10997,PAT-1360,71,Male,Oncology,Breast Cancer,Urgent,2025-11-03 11:00:00,2025-11-25 19:00:00,306051.23,Ayushman Bharat,Against Medical Advice,No,22
+ADM-10869,PAT-1266,35,Female,Cardiology,Atrial Fibrillation,Urgent,2026-06-19 09:00:00,2026-10-06 23:00:00,106870.53,Ayushman Bharat,Against Medical Advice,Yes,109
+ADM-10490,PAT-1582,64,,Neurology,Parkinson's Disease,Urgent,2025-05-13 14:00:00,2025-05-25 23:00:00,131770.9,Self-Pay,Discharged Home,No,12
+ADM-10970,PAT-1228,88,Male,Cardiology,Atrial Fibrillation,Emergency,2025-07-15 00:00:00,2025-07-22 00:00:00,55839.45,ICICI Lombard,Transferred,Yes,7
+ADM-10436,PAT-1377,78,Male,General Medicine,Type 2 Diabetes,Urgent,2025-07-12 06:00:00,2025-11-26 00:00:00,120343.62,ICICI Lombard,Against Medical Advice,No,136
+ADM-11080,PAT-1760,59,Male,General Medicine,Urinary Tract Infection,Emergency,2025-11-18 06:00:00,2025-11-29 17:00:00,123750.75,HDFC ERGO,Against Medical Advice,No,11
+ADM-10203,PAT-1764,21,Female,Pulmonology,COPD Exacerbation,Emergency,2025-03-17 01:00:00,2025-03-20 06:00:00,26089.33,Star Health,Discharged Home,No,3
+ADM-10327,PAT-1515,42,,Oncology,Lung Carcinoma,Elective,2026-04-17 02:00:00,2026-04-21 05:00:00,31777.61,ICICI Lombard,Transferred,No,4
+ADM-10215,PAT-1087,78,,General Medicine,Sepsis,Elective,2026-08-09 00:00:00,2026-09-21 00:00:00,91168.31,HDFC ERGO,Against Medical Advice,No,43
+ADM-10062,PAT-1184,57,Male,Neurology,Epilepsy,Emergency,2026-08-03 21:00:00,2026-08-16 23:00:00,77857.69,ICICI Lombard,Rehab Facility,No,13
+ADM-10160,PAT-1022,36,,Cardiology,Heart Failure,Elective,2026-10-11 12:00:00,2026-11-29 14:00:00,217689.54,,Rehab Facility,No,49
+ADM-11076,PAT-1544,47,Female,Pulmonology,Pneumonia,Emergency,2026-05-14 10:00:00,2026-05-19 14:00:00,45730.09,,Transferred,No,5
+ADM-10567,PAT-1029,82,Female,General Medicine,Urinary Tract Infection,Elective,2025-11-22 13:00:00,2025-11-29 21:00:00,63786.11,HDFC ERGO,Transferred,Yes,7
+ADM-10310,PAT-1427,23,Female,Pulmonology,Pulmonary Embolism,Urgent,2026-02-22 03:00:00,2026-08-02 15:00:00,,HDFC ERGO,Rehab Facility,No,161
+ADM-10338,PAT-1357,21,,Pulmonology,Pulmonary Embolism,Emergency,2026-03-15 11:00:00,2026-03-21 18:00:00,79925.9,ICICI Lombard,Transferred,Yes,6
+ADM-10514,PAT-1652,33,Male,Oncology,Lymphoma,Urgent,2026-05-17 00:00:00,2026-05-28 00:00:00,123839.35,HDFC ERGO,Discharged Home,No,11
+ADM-10265,PAT-1706,36,Female,Pulmonology,COPD Exacerbation,Urgent,2026-05-28 03:00:00,2026-05-31 13:00:00,25286.44,HDFC ERGO,Against Medical Advice,No,3
+ADM-10206,PAT-1216,83,Female,Orthopedics,Knee Osteoarthritis,Urgent,2025-09-16 06:00:00,2025-09-18 09:00:00,23269.79,,Discharged Home,No,2
+ADM-10125,PAT-1448,26,,General Medicine,Sepsis,Urgent,2025-11-07 07:00:00,2025-11-12 18:00:00,40407.06,,Against Medical Advice,No,5
+ADM-10791,PAT-1353,29,Male,Pulmonology,Pneumonia,Elective,2026-01-22 18:00:00,2026-01-24 22:00:00,27822.68,Self-Pay,Against Medical Advice,No,2
+ADM-10299,PAT-1306,31,Female,Pulmonology,Pulmonary Embolism,Emergency,2026-10-10 14:00:00,2026-10-22 18:00:00,170062.81,ICICI Lombard,Against Medical Advice,Yes,12
+ADM-10915,PAT-1081,68,Female,Orthopedics,Hip Fracture,Urgent,2025-02-04 17:00:00,2025-02-10 23:00:00,66890.72,Star Health,Discharged Home,No,6
+ADM-10041,PAT-1164,81,Male,Pulmonology,COPD Exacerbation,Elective,2025-04-01 10:00:00,2025-04-06 16:00:00,63583.25,Star Health,Transferred,No,5
+ADM-10723,PAT-1061,19,Male,Oncology,Colorectal Cancer,Urgent,2026-06-28 00:00:00,2026-08-07 00:00:00,65288.3,Self-Pay,Discharged Home,No,40
+ADM-10873,PAT-1559,51,Male,General Medicine,Urinary Tract Infection,Elective,2026-08-06 00:00:00,2026-11-06 00:00:00,24499.15,,Against Medical Advice,No,92
+ADM-10075,PAT-1279,83,Female,General Medicine,Sepsis,Elective,2025-12-24 00:00:00,2025-12-31 01:00:00,36926.76,ICICI Lombard,Transferred,Yes,7
+ADM-10735,PAT-1806,45,Male,Neurology,Migraine,Emergency,2025-07-11 17:00:00,2025-10-25 07:00:00,160085.84,ICICI Lombard,Rehab Facility,Yes,105
+ADM-11018,PAT-1336,62,,Oncology,Lung Carcinoma,Urgent,2025-02-22 05:00:00,2025-02-27 07:00:00,51437.13,ICICI Lombard,Transferred,No,5
+ADM-10989,PAT-1321,67,Female,General Medicine,Dengue Fever,Urgent,2025-11-15 00:00:00,2025-11-18 00:00:00,12425.56,Star Health,Transferred,No,3
+ADM-10122,PAT-1298,28,Female,Oncology,Breast Cancer,Urgent,2026-01-25 05:00:00,2026-01-30 10:00:00,43147.12,HDFC ERGO,Against Medical Advice,Yes,5
+ADM-10667,PAT-1697,45,Male,General Medicine,Sepsis,Urgent,2025-06-12 06:00:00,2025-11-24 02:00:00,59156.66,HDFC ERGO,Rehab Facility,Yes,164
+ADM-10428,PAT-1290,79,Male,Neurology,Parkinson's Disease,Emergency,2025-08-06 06:00:00,2025-09-06 07:00:00,10429.09,ICICI Lombard,Discharged Home,No,31
+ADM-10576,PAT-1009,73,Male,Pulmonology,Asthma,Urgent,2026-01-16 18:00:00,2026-01-27 21:00:00,70866.26,Ayushman Bharat,Transferred,No,11
+ADM-10543,PAT-1565,67,,General Medicine,Dengue Fever,Urgent,2026-03-14 17:00:00,2026-03-17 19:00:00,23979.7,Self-Pay,Discharged Home,Yes,3
+ADM-10923,PAT-1188,41,Female,Oncology,Breast Cancer,Emergency,2025-08-15 09:00:00,2025-08-26 11:00:00,66048.25,ICICI Lombard,Transferred,No,11
+ADM-11092,PAT-1320,35,Male,Cardiology,Acute Myocardial Infarction,Elective,2026-02-16 06:00:00,2026-02-19 14:00:00,,ICICI Lombard,Discharged Home,No,3
+ADM-10166,PAT-1211,55,Male,General Medicine,Urinary Tract Infection,Elective,2026-04-28 15:00:00,2026-05-09 20:00:00,68820.09,Ayushman Bharat,Rehab Facility,No,11
+ADM-11156,PAT-1597,76,Male,Oncology,Lung Carcinoma,Urgent,2026-06-22 20:00:00,2026-12-07 05:00:00,238494.04,Self-Pay,Transferred,No,167
+ADM-10320,PAT-1315,,Male,Neurology,Epilepsy,Urgent,2026-06-24 07:00:00,2026-07-03 11:00:00,78586.67,ICICI Lombard,Discharged Home,No,9
+ADM-10049,PAT-1654,50,Female,Neurology,Parkinson's Disease,Elective,2025-03-05 17:00:00,2025-04-20 07:00:00,61209.54,,Discharged Home,Yes,45
+ADM-11149,PAT-1832,48,Male,General Medicine,Sepsis,Elective,2025-09-01 11:00:00,2025-10-01 14:00:00,10516.23,HDFC ERGO,Discharged Home,No,30
+ADM-10850,PAT-1215,29,Male,Orthopedics,Lumbar Disc Herniation,Urgent,2025-01-25 02:00:00,2025-01-30 06:00:00,31660.44,Ayushman Bharat,Discharged Home,Yes,5
+ADM-10858,PAT-1577,75,Male,General Medicine,Type 2 Diabetes,Elective,2026-03-30 18:00:00,2026-11-04 00:00:00,75217.19,Ayushman Bharat,Discharged Home,No,218
+ADM-11142,PAT-1618,87,Female,Orthopedics,Hip Fracture,Urgent,2025-03-08 18:00:00,2025-11-08 01:00:00,34153.72,ICICI Lombard,Discharged Home,No,244
+ADM-10671,PAT-1480,32,Female,Cardiology,Acute Myocardial Infarction,Emergency,2025-03-25 17:00:00,2025-11-03 07:00:00,206617.29,,Rehab Facility,No,222
+ADM-10789,PAT-1084,79,,Cardiology,Atrial Fibrillation,Emergency,2026-08-10 23:00:00,2026-10-29 00:00:00,272142.41,HDFC ERGO,Discharged Home,No,79
+ADM-10290,PAT-1605,75,Male,Orthopedics,Knee Osteoarthritis,Elective,2025-05-07 00:00:00,2025-07-19 00:00:00,187214.27,HDFC ERGO,Against Medical Advice,No,73
+ADM-11033,PAT-1625,,Female,Cardiology,Atrial Fibrillation,Emergency,2025-01-21 01:00:00,2025-06-02 13:00:00,130867.38,Star Health,Discharged Home,No,132
+ADM-10726,PAT-1721,36,,Pulmonology,Asthma,Elective,2026-02-15 19:00:00,2026-07-02 08:00:00,76682.11,Ayushman Bharat,Transferred,No,136
+ADM-11178,PAT-1543,35,Male,Oncology,Lung Carcinoma,Elective,2025-07-15 09:00:00,2025-07-20 10:00:00,43400.88,ICICI Lombard,Discharged Home,No,5
+ADM-10094,PAT-1611,47,Female,Cardiology,Acute Myocardial Infarction,Urgent,2026-10-07 23:00:00,2026-10-28 06:00:00,95998.4,HDFC ERGO,Against Medical Advice,Yes,20
+ADM-10558,PAT-1713,55,Male,Neurology,Ischemic Stroke,Urgent,2025-02-16 02:00:00,2025-02-28 10:00:00,103668.68,Self-Pay,Discharged Home,No,12
+ADM-10258,PAT-1574,20,Male,Orthopedics,Lumbar Disc Herniation,Elective,2026-07-02 23:00:00,2026-11-02 00:00:00,20231.84,Ayushman Bharat,Discharged Home,No,122
+ADM-11099,PAT-1018,52,Female,General Medicine,Sepsis,Elective,2025-09-11 06:00:00,2025-11-23 17:00:00,140885.1,Star Health,Transferred,Yes,73
+ADM-11112,PAT-1590,19,,Oncology,Colorectal Cancer,Emergency,2026-04-11 20:00:00,2026-04-30 03:00:00,178914.12,HDFC ERGO,Against Medical Advice,No,18
+ADM-10222,PAT-1199,84,Male,Orthopedics,Lumbar Disc Herniation,Emergency,2026-02-11 00:00:00,2026-05-11 02:00:00,30951.97,Star Health,Rehab Facility,No,89
+ADM-10942,PAT-1610,65,Male,General Medicine,Urinary Tract Infection,Elective,2025-07-06 03:00:00,2025-07-20 07:00:00,99732.46,HDFC ERGO,Against Medical Advice,No,14
+ADM-10912,PAT-1485,57,,Oncology,Breast Cancer,Urgent,2025-03-14 01:00:00,2025-03-23 07:00:00,88506.57,ICICI Lombard,Transferred,No,9
+ADM-10943,PAT-1125,54,Male,Pulmonology,Pneumonia,Emergency,2025-06-25 15:00:00,2025-11-06 13:00:00,198183.06,HDFC ERGO,Discharged Home,No,133
+ADM-10073,PAT-1611,38,Female,Pulmonology,Pulmonary Embolism,Emergency,2026-02-25 11:00:00,2026-03-08 23:00:00,99093.71,Ayushman Bharat,Transferred,No,11
+ADM-10064,PAT-1539,23,Female,General Medicine,Type 2 Diabetes,Emergency,2025-05-11 06:00:00,2025-11-18 09:00:00,149908.86,Self-Pay,Rehab Facility,No,191
+ADM-10812,PAT-1349,,,Neurology,Parkinson's Disease,Urgent,2025-09-30 02:00:00,2025-10-18 09:00:00,238911.9,,Transferred,No,18
+ADM-10272,PAT-1121,,Female,General Medicine,Urinary Tract Infection,Elective,2026-01-08 21:00:00,2026-07-28 20:00:00,20577.77,ICICI Lombard,Rehab Facility,No,200
+ADM-10559,PAT-1155,65,Female,Pulmonology,Pulmonary Embolism,Elective,2026-03-26 05:00:00,2026-04-04 17:00:00,65923.3,Ayushman Bharat,Rehab Facility,No,9
+ADM-10985,PAT-1073,70,Female,Cardiology,Atrial Fibrillation,Elective,2026-11-12 22:00:00,2026-12-02 05:00:00,206141.7,ICICI Lombard,Transferred,Yes,19
+ADM-10047,PAT-1232,73,Male,Pulmonology,Pulmonary Embolism,Emergency,2025-03-11 00:00:00,2025-04-11 06:00:00,7353.64,Star Health,Against Medical Advice,No,31
+ADM-11085,PAT-1827,53,,General Medicine,Sepsis,Urgent,2025-01-06 17:00:00,2025-01-11 03:00:00,53325.87,Self-Pay,Rehab Facility,No,4
+ADM-10103,PAT-1224,79,Female,General Medicine,Dengue Fever,Urgent,2026-07-17 15:00:00,2026-07-31 00:00:00,142522.23,ICICI Lombard,Discharged Home,No,13
+ADM-10547,PAT-1602,28,Male,Neurology,Parkinson's Disease,Emergency,2026-01-27 12:00:00,2026-02-11 13:00:00,201924.26,Star Health,Rehab Facility,Yes,15
+ADM-11090,PAT-1116,46,Male,Neurology,Ischemic Stroke,Emergency,2026-02-19 18:00:00,2026-09-03 03:00:00,221550.92,HDFC ERGO,Against Medical Advice,No,195
+ADM-10703,PAT-1043,47,Female,Orthopedics,Lumbar Disc Herniation,Elective,2026-10-19 22:00:00,2026-12-10 21:00:00,79030.35,Self-Pay,Against Medical Advice,No,51
+ADM-10780,PAT-1422,27,Male,Pulmonology,Pneumonia,Emergency,2025-08-08 06:00:00,2025-08-14 08:00:00,75609.35,HDFC ERGO,Discharged Home,No,6
+ADM-10673,PAT-1616,38,Female,Oncology,Lung Carcinoma,Emergency,2025-03-08 13:00:00,2025-03-25 22:00:00,241798.52,Star Health,Against Medical Advice,No,17
+ADM-11038,PAT-1175,31,Female,Oncology,Lung Carcinoma,Urgent,2026-06-06 00:00:00,2026-10-06 00:00:00,36421.55,Ayushman Bharat,Discharged Home,No,122
+ADM-10430,PAT-1714,36,Male,Oncology,Breast Cancer,Elective,2025-01-10 00:00:00,2025-11-09 00:00:00,201813.73,Self-Pay,Transferred,No,303
+ADM-10682,PAT-1451,41,Female,Cardiology,Atrial Fibrillation,Elective,2025-03-29 11:00:00,2025-04-01 14:00:00,24718.05,,Rehab Facility,No,3
+ADM-10488,PAT-1458,61,Male,Neurology,Ischemic Stroke,Urgent,2026-01-02 07:00:00,2026-08-02 17:00:00,97627.9,Star Health,Against Medical Advice,No,212
+ADM-10883,PAT-1226,82,,Oncology,Lymphoma,Emergency,2025-06-09 11:00:00,2025-09-15 18:00:00,70324.77,ICICI Lombard,Rehab Facility,Yes,98
+ADM-10916,PAT-1102,82,Female,Cardiology,Acute Myocardial Infarction,Elective,2025-10-30 22:00:00,2025-11-15 09:00:00,157823.04,ICICI Lombard,Discharged Home,No,15
+ADM-10722,PAT-1024,41,Female,Orthopedics,Lumbar Disc Herniation,Urgent,2025-09-27 15:00:00,2025-09-30 02:00:00,19633.67,Star Health,Rehab Facility,No,2
+ADM-11000,PAT-1261,54,Female,Neurology,Epilepsy,Urgent,2026-01-06 09:00:00,2026-05-06 16:00:00,53861.51,Star Health,Against Medical Advice,No,120
+ADM-10232,PAT-1646,69,,Cardiology,Acute Myocardial Infarction,Elective,2025-02-09 21:00:00,2025-08-22 10:00:00,77845.43,Ayushman Bharat,Against Medical Advice,No,193
+ADM-11147,PAT-1655,28,Female,Cardiology,Hypertension,Urgent,2025-03-17 19:00:00,2025-06-04 01:00:00,228577.33,HDFC ERGO,Rehab Facility,No,78
+ADM-10905,PAT-1802,87,Female,Pulmonology,Asthma,Emergency,2026-09-16 22:00:00,2026-09-27 05:00:00,72983.45,,Rehab Facility,No,10
+ADM-10035,PAT-1102,55,Female,Neurology,Migraine,Emergency,2026-01-07 04:00:00,2026-10-07 05:00:00,64121.12,Ayushman Bharat,Against Medical Advice,No,273
+ADM-10773,PAT-1762,27,Female,General Medicine,Sepsis,Elective,2025-04-26 18:00:00,2025-04-28 05:00:00,11114.13,,Discharged Home,No,1
+ADM-10279,PAT-1631,60,,Orthopedics,Femur Fracture,Urgent,2025-05-15 02:00:00,2025-05-29 14:00:00,157458.71,Self-Pay,Rehab Facility,No,14
+ADM-11141,PAT-1685,32,Female,Cardiology,Hypertension,Emergency,2025-02-21 09:00:00,2025-02-22 19:00:00,5774.64,Star Health,Transferred,Yes,1
+ADM-10582,PAT-1025,77,,Pulmonology,Pulmonary Embolism,Emergency,2026-09-24 17:00:00,2026-09-29 00:00:00,31802.21,ICICI Lombard,Rehab Facility,No,4
+ADM-11030,PAT-1114,48,,Neurology,Epilepsy,Elective,2025-05-07 14:00:00,2025-05-16 18:00:00,109416.77,ICICI Lombard,Discharged Home,No,9
+ADM-10411,PAT-1230,69,,Pulmonology,Asthma,Urgent,2025-01-24 00:00:00,2025-06-02 00:00:00,99285.94,Ayushman Bharat,Transferred,No,129
+ADM-10117,PAT-1713,28,Female,Pulmonology,COPD Exacerbation,Elective,2026-01-24 12:00:00,2026-02-02 20:00:00,55153.3,Star Health,Discharged Home,No,9
+ADM-11187,PAT-1492,36,Female,Oncology,Breast Cancer,Emergency,2025-09-10 22:00:00,2025-10-27 09:00:00,277740.5,ICICI Lombard,Against Medical Advice,No,46
+ADM-10359,PAT-1403,31,,Neurology,Ischemic Stroke,Emergency,2026-04-17 22:00:00,2026-10-05 06:00:00,125266.65,,Transferred,No,170
+ADM-10174,PAT-1291,,,Orthopedics,Knee Osteoarthritis,Urgent,2025-07-31 08:00:00,2025-11-08 15:00:00,120789.87,HDFC ERGO,Rehab Facility,Yes,100
+ADM-10111,PAT-1338,75,,Neurology,Epilepsy,Emergency,2025-02-10 12:00:00,2025-10-24 22:00:00,322743.19,ICICI Lombard,Rehab Facility,No,256
+ADM-10399,PAT-1110,26,Male,Orthopedics,Lumbar Disc Herniation,Elective,2026-03-21 00:00:00,2026-08-03 00:00:00,60895.99,ICICI Lombard,Transferred,No,135
+ADM-10964,PAT-1473,44,Female,Neurology,Ischemic Stroke,Elective,2026-08-10 19:00:00,2026-09-21 09:00:00,175293.44,ICICI Lombard,Rehab Facility,No,41
+ADM-10034,PAT-1763,63,Female,General Medicine,Urinary Tract Infection,Elective,2025-06-09 07:00:00,2025-08-25 03:00:00,132678.65,Self-Pay,Rehab Facility,No,76
+ADM-10114,PAT-1511,61,Male,General Medicine,Dengue Fever,Emergency,2025-12-27 00:00:00,2025-12-30 00:00:00,52155.28,,Discharged Home,No,3
+ADM-10615,PAT-1350,44,Female,Orthopedics,Hip Fracture,Urgent,2025-07-21 11:00:00,2025-07-29 19:00:00,92715.5,ICICI Lombard,Discharged Home,No,8
+ADM-10226,PAT-1271,43,,Orthopedics,Knee Osteoarthritis,Emergency,2025-03-05 00:00:00,2025-05-14 00:00:00,187012.85,Self-Pay,Rehab Facility,No,70
+ADM-10901,PAT-1725,46,Male,Cardiology,Atrial Fibrillation,Emergency,2026-02-13 19:00:00,2026-05-03 00:00:00,110269.39,ICICI Lombard,Transferred,No,78
+ADM-10224,PAT-1710,66,Male,General Medicine,Urinary Tract Infection,Elective,2026-01-05 19:00:00,2026-04-17 18:00:00,167891.25,ICICI Lombard,Discharged Home,No,101
+ADM-10853,PAT-1037,42,Female,General Medicine,Sepsis,Urgent,2025-01-14 21:00:00,2025-01-18 05:00:00,28348.29,Star Health,Against Medical Advice,Yes,3
+ADM-11008,PAT-1554,59,Male,Oncology,Lymphoma,Elective,2025-06-24 03:00:00,2025-07-02 12:00:00,99113.19,HDFC ERGO,Discharged Home,No,8
+ADM-10699,PAT-1667,71,Male,Neurology,Epilepsy,Elective,2026-03-10 12:00:00,2026-10-21 15:00:00,127777.4,HDFC ERGO,Rehab Facility,No,225
+ADM-11087,PAT-1128,71,Female,General Medicine,Sepsis,Elective,2025-01-07 00:00:00,2025-06-20 00:00:00,114648.3,Ayushman Bharat,Rehab Facility,Yes,164
+ADM-10878,PAT-1099,74,Male,General Medicine,Sepsis,Elective,2026-07-10 16:00:00,2026-09-30 05:00:00,75600.67,,Against Medical Advice,No,81
+ADM-10689,PAT-1191,47,Female,General Medicine,Dengue Fever,Urgent,2026-10-18 09:00:00,2026-10-22 16:00:00,18265.36,Star Health,Discharged Home,No,4
+ADM-10463,PAT-1255,32,,Neurology,Parkinson's Disease,Emergency,2026-01-05 22:00:00,2026-06-05 10:00:00,63106.42,ICICI Lombard,Transferred,Yes,150
+ADM-10420,PAT-1014,42,Female,Pulmonology,Pneumonia,Emergency,2026-11-12 05:00:00,2026-11-24 08:00:00,183726.47,Ayushman Bharat,Against Medical Advice,No,12
+ADM-10636,PAT-1161,62,Female,Cardiology,Heart Failure,Emergency,2026-03-05 14:00:00,2026-05-17 23:00:00,78869.97,Self-Pay,Rehab Facility,Yes,73
+ADM-11013,PAT-1245,84,Male,Orthopedics,Hip Fracture,Urgent,2026-01-05 16:00:00,2026-10-05 19:00:00,55384.55,HDFC ERGO,Rehab Facility,No,273
+ADM-11180,PAT-1162,46,Female,General Medicine,Urinary Tract Infection,Urgent,2026-07-16 00:00:00,2026-07-28 00:00:00,108784.47,,Discharged Home,No,12
+ADM-11045,PAT-1202,47,Male,Oncology,Lymphoma,Elective,2026-04-05 01:00:00,2026-04-22 04:00:00,161737.13,HDFC ERGO,Discharged Home,No,17
+ADM-10300,PAT-1546,75,Male,Cardiology,Heart Failure,Elective,2025-02-13 12:00:00,2025-02-17 16:00:00,43766.96,Star Health,Transferred,No,4
+ADM-10736,PAT-1390,,Male,General Medicine,Urinary Tract Infection,Emergency,2025-10-03 11:00:00,2025-10-08 19:00:00,62888.74,ICICI Lombard,Discharged Home,No,5
+ADM-10991,PAT-1589,30,Female,Orthopedics,Hip Fracture,Urgent,2026-07-17 00:00:00,2026-07-18 04:00:00,11037.79,,Transferred,Yes,1
+ADM-10926,PAT-1378,41,Male,Neurology,Parkinson's Disease,Emergency,2026-09-03 04:00:00,2026-09-04 12:00:00,15622.01,,Transferred,Yes,1
+ADM-10424,PAT-1510,37,Female,Orthopedics,Knee Osteoarthritis,Urgent,2026-09-05 14:00:00,2026-09-17 20:00:00,143714.68,Star Health,Transferred,No,12
+ADM-11152,PAT-1337,29,Male,Oncology,Lung Carcinoma,Urgent,2026-07-16 19:00:00,2026-07-30 01:00:00,162112.5,HDFC ERGO,Rehab Facility,No,13
+ADM-10186,PAT-1368,58,Female,Pulmonology,COPD Exacerbation,Emergency,2025-01-10 04:00:00,2025-01-21 15:00:00,119051.46,HDFC ERGO,Discharged Home,Yes,11
+ADM-10113,PAT-1100,78,,Neurology,Migraine,Elective,2026-02-28 00:00:00,2026-03-19 00:00:00,190917.76,Self-Pay,Transferred,Yes,19
+ADM-10684,PAT-1269,73,Male,Cardiology,Hypertension,Urgent,2025-03-24 10:00:00,2025-04-11 11:00:00,187733.01,Ayushman Bharat,Against Medical Advice,No,18
+ADM-10082,PAT-1654,25,Male,Pulmonology,Asthma,Urgent,2025-06-13 00:00:00,2025-06-16 10:00:00,20225.87,,Against Medical Advice,No,3
+ADM-10681,PAT-1425,70,Female,Oncology,Lymphoma,Urgent,2025-10-15 00:00:00,2025-10-24 00:00:00,93431.19,Star Health,Rehab Facility,No,9
+ADM-10269,PAT-1037,22,Female,Oncology,Colorectal Cancer,Elective,2025-03-31 00:00:00,2025-04-04 00:00:00,43115.14,,Rehab Facility,No,4
+ADM-11009,PAT-1003,68,Female,Pulmonology,COPD Exacerbation,Emergency,2026-04-29 07:00:00,2026-05-12 18:00:00,149487.13,Self-Pay,Rehab Facility,No,13
+ADM-10405,PAT-1335,53,,Orthopedics,Knee Osteoarthritis,Urgent,2025-03-25 00:00:00,2025-08-04 00:00:00,167479.13,,Rehab Facility,No,132
+ADM-10221,PAT-1269,28,Male,Cardiology,Hypertension,Urgent,2026-03-11 00:00:00,2026-11-14 00:00:00,61650.76,Self-Pay,Rehab Facility,No,248
+ADM-10012,PAT-1667,19,Male,Orthopedics,Femur Fracture,Elective,2026-05-22 00:00:00,2026-08-05 00:00:00,114926.09,,Against Medical Advice,No,75
+ADM-10965,PAT-1299,57,Female,Neurology,Migraine,Urgent,2025-05-05 12:00:00,2025-05-24 22:00:00,212876.54,ICICI Lombard,Against Medical Advice,No,19
+ADM-11097,PAT-1309,79,Female,Cardiology,Hypertension,Urgent,2026-01-27 18:00:00,2026-03-02 22:00:00,97080.79,HDFC ERGO,Rehab Facility,No,34
+ADM-10603,PAT-1226,54,Female,Pulmonology,Pulmonary Embolism,Urgent,2026-02-09 10:00:00,2026-11-09 17:00:00,67829.46,Self-Pay,Transferred,No,273
+ADM-10600,PAT-1441,62,Female,Pulmonology,Pulmonary Embolism,Emergency,2025-03-20 10:00:00,2025-03-26 11:00:00,79194.28,,Rehab Facility,No,6
+ADM-10790,PAT-1558,87,Female,Neurology,Ischemic Stroke,Emergency,2025-06-29 09:00:00,2025-07-16 19:00:00,198004.63,HDFC ERGO,Against Medical Advice,Yes,17
+ADM-10143,PAT-1661,48,Female,General Medicine,Sepsis,Elective,2026-10-16 00:00:00,2026-10-19 00:00:00,15012.98,HDFC ERGO,Against Medical Advice,No,3
+ADM-10472,PAT-1262,86,Female,Oncology,Lymphoma,Urgent,2025-09-21 20:00:00,2025-10-13 06:00:00,148124.3,HDFC ERGO,Against Medical Advice,No,21
+ADM-11025,PAT-1375,55,Female,Pulmonology,COPD Exacerbation,Urgent,2025-12-09 12:00:00,2025-12-23 19:00:00,87729.67,Ayushman Bharat,Discharged Home,Yes,14
+ADM-10613,PAT-1730,38,Male,Pulmonology,Pulmonary Embolism,Urgent,2026-02-04 00:00:00,2026-03-27 21:00:00,36385.81,ICICI Lombard,Transferred,Yes,51
+ADM-11068,PAT-1817,19,Female,Pulmonology,Asthma,Elective,2026-05-28 01:00:00,2026-05-29 04:00:00,12084.82,Star Health,Against Medical Advice,No,1
+ADM-10211,PAT-1224,47,Male,Neurology,Epilepsy,Emergency,2025-07-31 16:00:00,2025-12-08 23:00:00,207234.04,,Rehab Facility,No,130
+ADM-10416,PAT-1245,38,Male,Pulmonology,COPD Exacerbation,Urgent,2025-08-11 15:00:00,2025-08-19 00:00:00,81733.89,HDFC ERGO,Discharged Home,No,7
+ADM-11021,PAT-1107,24,Male,Neurology,Parkinson's Disease,Elective,2026-08-23 06:00:00,2026-08-31 12:00:00,59794.15,,Discharged Home,No,8
+ADM-10353,PAT-1121,44,Female,Neurology,Parkinson's Disease,Elective,2025-05-14 13:00:00,2025-05-21 23:00:00,79826.09,HDFC ERGO,Against Medical Advice,Yes,7
+ADM-11196,PAT-1683,25,Female,Oncology,Breast Cancer,Urgent,2026-05-14 00:00:00,2026-05-24 00:00:00,126645.71,HDFC ERGO,Discharged Home,No,10
+ADM-10720,PAT-1493,18,Female,Pulmonology,Pulmonary Embolism,Emergency,2025-06-11 05:00:00,2025-10-11 11:00:00,56406.83,HDFC ERGO,Discharged Home,Yes,122
+ADM-10913,PAT-1802,64,Female,Neurology,Migraine,Emergency,2026-07-03 16:00:00,2026-09-03 23:00:00,28951.63,ICICI Lombard,Rehab Facility,No,62
+ADM-10169,PAT-1744,26,Male,General Medicine,Urinary Tract Infection,Elective,2026-01-07 15:00:00,2026-06-17 14:00:00,118805.98,Star Health,Discharged Home,No,160
+ADM-11195,PAT-1642,32,Female,Cardiology,Heart Failure,Elective,2025-01-14 00:00:00,2025-01-20 00:00:00,31092.9,ICICI Lombard,Rehab Facility,No,6
+ADM-11105,PAT-1289,73,Male,Orthopedics,Hip Fracture,Elective,2025-12-24 08:00:00,2026-01-07 13:00:00,124148.97,Ayushman Bharat,Discharged Home,No,14
+ADM-10767,PAT-1039,25,Male,Pulmonology,Asthma,Elective,2025-06-06 08:00:00,2025-12-06 15:00:00,55402.36,HDFC ERGO,Discharged Home,Yes,183
+ADM-11129,PAT-1290,34,Male,Oncology,Lymphoma,Urgent,2025-06-28 04:00:00,2025-06-30 09:00:00,12505.86,Ayushman Bharat,Discharged Home,No,2
+ADM-10285,PAT-1415,87,Female,Pulmonology,Pulmonary Embolism,Emergency,2025-07-19 00:00:00,2025-12-07 00:00:00,95074.24,Ayushman Bharat,Against Medical Advice,Yes,141
+ADM-10658,PAT-1745,73,Female,Orthopedics,Lumbar Disc Herniation,Urgent,2025-08-11 10:00:00,2025-12-11 20:00:00,47119.41,Star Health,Rehab Facility,No,122
+ADM-11183,PAT-1818,75,Male,Pulmonology,Pulmonary Embolism,Elective,2026-08-18 10:00:00,2026-08-30 15:00:00,101962.0,Self-Pay,Discharged Home,No,12
+ADM-11163,PAT-1411,79,Male,General Medicine,Sepsis,Urgent,2026-06-01 01:00:00,2026-10-01 08:00:00,41708.39,Star Health,Against Medical Advice,Yes,122
+ADM-10407,PAT-1455,47,Male,Cardiology,Atrial Fibrillation,Elective,2026-04-21 21:00:00,2026-07-04 14:00:00,66287.52,ICICI Lombard,Discharged Home,Yes,73
+ADM-10949,PAT-1180,21,Male,Pulmonology,Pulmonary Embolism,Emergency,2025-12-19 04:00:00,2025-12-31 10:00:00,161446.53,Ayushman Bharat,Transferred,Yes,12
+ADM-10836,PAT-1278,48,,Oncology,Colorectal Cancer,Elective,2025-06-16 04:00:00,2025-06-27 13:00:00,55599.58,Ayushman Bharat,Against Medical Advice,No,11
+ADM-10909,PAT-1067,62,Male,Pulmonology,COPD Exacerbation,Emergency,2026-08-12 11:00:00,2026-08-13 21:00:00,15211.24,,Discharged Home,No,1
+ADM-10787,PAT-1247,28,Male,Oncology,Lung Carcinoma,Elective,2025-09-25 00:00:00,2025-10-13 00:00:00,224281.14,HDFC ERGO,Against Medical Advice,No,18
+ADM-10911,PAT-1575,55,Female,Pulmonology,Pulmonary Embolism,Elective,2026-08-31 17:00:00,2026-10-09 21:00:00,69423.63,Self-Pay,Transferred,No,39
+ADM-11046,PAT-1170,80,Female,Pulmonology,COPD Exacerbation,Elective,2025-12-03 00:00:00,2025-12-07 04:00:00,38844.66,Ayushman Bharat,Transferred,No,4
+ADM-10803,PAT-1428,50,Male,Pulmonology,Pneumonia,Urgent,2026-03-07 13:00:00,2026-07-15 14:00:00,92474.07,Star Health,Discharged Home,No,130
+ADM-10408,PAT-1804,47,Male,Cardiology,Atrial Fibrillation,Emergency,2026-07-14 06:00:00,2026-07-25 10:00:00,162258.07,,Rehab Facility,No,11
+ADM-11133,PAT-1034,27,Female,Neurology,Ischemic Stroke,Emergency,2026-06-13 18:00:00,2026-06-30 00:00:00,193277.17,,Against Medical Advice,No,16
+ADM-10126,PAT-1556,,Female,Cardiology,Acute Myocardial Infarction,Urgent,2026-11-18 22:00:00,2026-12-11 11:00:00,63864.39,Star Health,Rehab Facility,No,22
+ADM-10135,PAT-1169,44,,Orthopedics,Lumbar Disc Herniation,Urgent,2025-10-15 19:00:00,2025-10-24 22:00:00,63357.83,Ayushman Bharat,Discharged Home,No,9
+ADM-10121,PAT-1324,29,Male,Neurology,Migraine,Elective,2025-04-15 04:00:00,2025-04-18 07:00:00,16443.85,Ayushman Bharat,Discharged Home,No,3
+ADM-11154,PAT-1134,26,Male,Oncology,Lung Carcinoma,Emergency,2026-01-19 06:00:00,2026-02-10 07:00:00,313374.58,Star Health,Rehab Facility,No,22
+ADM-10588,PAT-1423,42,Male,Orthopedics,Lumbar Disc Herniation,Elective,2026-03-27 08:00:00,2026-03-29 16:00:00,18937.81,Self-Pay,Against Medical Advice,No,2
+ADM-10282,PAT-1177,27,Female,Pulmonology,COPD Exacerbation,Urgent,2026-09-03 14:00:00,2026-09-09 23:00:00,44558.04,Ayushman Bharat,Rehab Facility,No,6
+ADM-10750,PAT-1446,73,Female,General Medicine,Type 2 Diabetes,Elective,2026-01-15 03:00:00,2026-01-20 07:00:00,41326.37,HDFC ERGO,Rehab Facility,No,5
+ADM-11028,PAT-1138,45,Male,Neurology,Parkinson's Disease,Elective,2025-02-08 13:00:00,2025-07-08 22:00:00,35352.94,HDFC ERGO,Discharged Home,No,150
+ADM-10144,PAT-1788,26,Male,Neurology,Ischemic Stroke,Emergency,2026-02-23 03:00:00,2026-12-02 16:00:00,104020.44,Star Health,Transferred,Yes,282
+ADM-11081,PAT-1078,21,Female,Oncology,Breast Cancer,Emergency,2026-04-05 06:00:00,2026-05-17 18:00:00,82331.35,Star Health,Against Medical Advice,Yes,42
+ADM-10020,PAT-1656,86,Male,Cardiology,Atrial Fibrillation,Emergency,2026-08-18 08:00:00,2026-08-20 10:00:00,21614.35,Star Health,Against Medical Advice,No,2
+ADM-10729,PAT-1210,61,Female,Pulmonology,Asthma,Emergency,2026-02-18 20:00:00,2026-06-02 15:00:00,103798.41,Ayushman Bharat,Discharged Home,No,103
+ADM-10568,PAT-1548,32,Male,Oncology,Breast Cancer,Urgent,2026-07-07 00:00:00,2026-07-08 07:00:00,13166.17,ICICI Lombard,Transferred,No,1
+ADM-10131,PAT-1833,56,Male,Oncology,Breast Cancer,Elective,2025-05-01 07:00:00,2025-05-11 09:00:00,93528.36,,Transferred,No,10
+ADM-10434,PAT-1009,18,Female,Oncology,Lung Carcinoma,Emergency,2026-02-07 10:00:00,2026-06-19 00:00:00,148139.85,ICICI Lombard,Rehab Facility,No,131
+ADM-11062,PAT-1600,86,Male,General Medicine,Urinary Tract Infection,Emergency,2025-12-22 00:00:00,2026-05-01 00:00:00,224744.54,HDFC ERGO,Transferred,Yes,130
+ADM-10550,PAT-1270,74,Female,Cardiology,Heart Failure,Elective,2025-02-23 00:00:00,2025-07-02 00:00:00,214702.81,HDFC ERGO,Rehab Facility,Yes,129
+ADM-10281,PAT-1569,56,Male,General Medicine,Dengue Fever,Emergency,2026-07-10 10:00:00,2026-09-28 07:00:00,137612.24,Self-Pay,Transferred,No,79
+ADM-10098,PAT-1685,46,Female,Orthopedics,Hip Fracture,Elective,2025-05-12 00:00:00,2025-12-14 00:00:00,110321.21,,Transferred,No,216
+ADM-11134,PAT-1304,35,Male,Cardiology,Acute Myocardial Infarction,Emergency,2026-06-16 00:00:00,2026-06-24 00:00:00,139365.99,Self-Pay,Against Medical Advice,Yes,8
+ADM-10792,PAT-1747,23,Female,General Medicine,Dengue Fever,Emergency,2025-04-09 13:00:00,2025-09-14 23:00:00,58268.08,HDFC ERGO,Transferred,No,158
+ADM-10794,PAT-1541,69,Male,Orthopedics,Hip Fracture,Emergency,2026-02-14 19:00:00,2026-02-26 00:00:00,148999.13,,Transferred,Yes,11
+ADM-10171,PAT-1050,52,Male,Cardiology,Atrial Fibrillation,Elective,2025-06-11 00:00:00,2025-10-15 00:00:00,254438.24,Star Health,Transferred,No,126
+ADM-10708,PAT-1077,20,Male,Cardiology,Atrial Fibrillation,Emergency,2025-04-10 16:00:00,2025-09-27 14:00:00,41899.31,HDFC ERGO,Against Medical Advice,Yes,169
+ADM-10483,PAT-1113,22,Male,Orthopedics,Hip Fracture,Elective,2026-03-19 06:00:00,2026-10-03 21:00:00,59258.58,Ayushman Bharat,Transferred,No,198
+ADM-10061,PAT-1229,62,,Oncology,Lung Carcinoma,Elective,2026-08-25 16:00:00,2026-11-08 07:00:00,,ICICI Lombard,Discharged Home,No,74
+ADM-10389,PAT-1668,18,Male,General Medicine,Urinary Tract Infection,Urgent,2026-01-25 11:00:00,2026-02-08 22:00:00,100414.4,,Discharged Home,Yes,14
+ADM-10134,PAT-1778,87,Female,General Medicine,Sepsis,Elective,2025-03-02 00:00:00,2025-08-02 00:00:00,28075.84,,Against Medical Advice,No,153
+ADM-10486,PAT-1049,57,Male,Neurology,Parkinson's Disease,Urgent,2025-01-08 00:00:00,2025-07-19 00:00:00,99417.8,Star Health,Against Medical Advice,No,192
+ADM-10937,PAT-1221,35,,Pulmonology,Asthma,Elective,2025-04-06 03:00:00,2025-06-15 12:00:00,105282.2,,Against Medical Advice,No,70
+ADM-10826,PAT-1753,88,Female,Cardiology,Atrial Fibrillation,Elective,2026-04-27 05:00:00,2026-08-04 20:00:00,199892.94,Ayushman Bharat,Against Medical Advice,Yes,99
+ADM-10510,PAT-1325,43,Female,Cardiology,Hypertension,Emergency,2025-09-10 13:00:00,2025-10-13 15:00:00,,Self-Pay,Discharged Home,Yes,33
+ADM-10024,PAT-1735,81,Female,Orthopedics,Hip Fracture,Emergency,2026-03-15 00:00:00,2026-12-03 00:00:00,47096.98,Self-Pay,Rehab Facility,No,263
+ADM-10251,PAT-1740,79,Female,General Medicine,Urinary Tract Infection,Emergency,2026-08-14 12:00:00,2026-08-16 13:00:00,21564.73,Self-Pay,Discharged Home,No,2
+ADM-10030,PAT-1796,57,Male,Oncology,Colorectal Cancer,Urgent,2026-01-20 12:00:00,2026-01-27 14:00:00,77863.33,Self-Pay,Discharged Home,No,7
+ADM-10091,PAT-1506,78,Male,Oncology,Lung Carcinoma,Elective,2025-05-18 08:00:00,2025-05-30 15:00:00,76190.7,ICICI Lombard,Discharged Home,No,12
+ADM-10473,PAT-1377,79,Male,General Medicine,Dengue Fever,Emergency,2025-06-30 00:00:00,2025-10-07 00:00:00,93081.53,HDFC ERGO,Discharged Home,No,99
+ADM-10712,PAT-1442,50,Female,Neurology,Parkinson's Disease,Elective,2026-07-07 21:00:00,2026-07-13 22:00:00,35267.88,Self-Pay,Transferred,No,6
+ADM-10897,PAT-1171,23,,Cardiology,Acute Myocardial Infarction,Emergency,2025-06-29 00:00:00,2025-06-30 02:00:00,6986.05,Self-Pay,Against Medical Advice,No,1
+ADM-10672,PAT-1044,37,Male,Neurology,Migraine,Elective,2025-07-25 20:00:00,2025-07-28 03:00:00,13279.48,Star Health,Transferred,No,2
+ADM-10528,PAT-1710,63,Female,Neurology,Parkinson's Disease,Elective,2026-02-25 14:00:00,2026-02-26 23:00:00,5340.08,ICICI Lombard,Transferred,No,1
+ADM-10801,PAT-1270,33,Female,General Medicine,Sepsis,Elective,2026-01-12 19:00:00,2026-01-26 01:00:00,96936.64,ICICI Lombard,Discharged Home,No,13
+ADM-10944,PAT-1697,21,Male,Pulmonology,Pulmonary Embolism,Urgent,2025-12-31 05:00:00,2026-01-03 07:00:00,26229.07,,Rehab Facility,No,3
+ADM-10875,PAT-1435,,Male,Orthopedics,Knee Osteoarthritis,Elective,2026-09-11 19:00:00,2026-11-20 22:00:00,60781.87,HDFC ERGO,Discharged Home,No,70
+ADM-10086,PAT-1787,27,Female,Neurology,Parkinson's Disease,Elective,2026-06-14 00:00:00,2026-06-19 00:00:00,43049.37,HDFC ERGO,Transferred,No,5
+ADM-10884,PAT-1234,19,Female,Pulmonology,Pneumonia,Emergency,2025-05-02 05:00:00,2025-05-05 10:00:00,32974.88,HDFC ERGO,Rehab Facility,No,3
+ADM-10690,PAT-1505,25,Male,General Medicine,Dengue Fever,Emergency,2025-01-04 10:00:00,2025-11-04 16:00:00,123842.63,ICICI Lombard,Against Medical Advice,No,304
+ADM-10893,PAT-1437,86,Female,Oncology,Lung Carcinoma,Elective,2026-09-18 03:00:00,2026-10-09 19:00:00,77134.99,Self-Pay,Discharged Home,No,21
+ADM-10363,PAT-1535,24,Male,Cardiology,Heart Failure,Urgent,2026-03-16 21:00:00,2026-12-03 13:00:00,27684.69,HDFC ERGO,Transferred,Yes,261
+ADM-10099,PAT-1774,59,Male,Pulmonology,COPD Exacerbation,Urgent,2026-08-20 19:00:00,2026-11-08 07:00:00,55468.04,Ayushman Bharat,Against Medical Advice,No,79
+ADM-11086,PAT-1111,46,Female,Oncology,Breast Cancer,Elective,2025-06-18 00:00:00,2025-11-06 00:00:00,73868.05,Ayushman Bharat,Discharged Home,No,141
+ADM-10080,PAT-1771,54,Male,Cardiology,Atrial Fibrillation,Emergency,2026-01-26 01:00:00,2026-12-01 13:00:00,101964.91,Star Health,Against Medical Advice,No,309
+ADM-10674,PAT-1003,67,,Oncology,Breast Cancer,Urgent,2025-02-06 18:00:00,2025-02-24 20:00:00,162469.23,,Transferred,No,18
+ADM-10975,PAT-1215,40,Female,Pulmonology,Pulmonary Embolism,Emergency,2025-02-09 05:00:00,2025-08-29 00:00:00,28535.15,,Discharged Home,No,200
+ADM-10560,PAT-1330,40,Female,Cardiology,Hypertension,Urgent,2025-10-12 18:00:00,2025-11-02 00:00:00,112524.7,ICICI Lombard,Discharged Home,No,20
+ADM-10778,PAT-1541,,Female,Oncology,Lung Carcinoma,Elective,2025-07-18 05:00:00,2025-07-22 17:00:00,48574.54,Self-Pay,Rehab Facility,No,4
+ADM-10771,PAT-1417,,,Pulmonology,Pulmonary Embolism,Urgent,2025-01-09 01:00:00,2025-08-09 05:00:00,50964.97,ICICI Lombard,Transferred,No,212
+ADM-11041,PAT-1384,44,Female,Orthopedics,Lumbar Disc Herniation,Elective,2025-07-04 07:00:00,2025-10-04 15:00:00,22053.08,ICICI Lombard,Rehab Facility,No,92
+ADM-10631,PAT-1222,21,Female,General Medicine,Dengue Fever,Emergency,2026-03-31 23:00:00,2026-04-15 11:00:00,151658.41,HDFC ERGO,Discharged Home,No,14
+ADM-10243,PAT-1705,35,Male,Cardiology,Hypertension,Urgent,2025-10-29 17:00:00,2025-11-14 21:00:00,143196.0,Self-Pay,Transferred,No,16
+ADM-10972,PAT-1448,26,Female,Neurology,Ischemic Stroke,Elective,2025-08-01 10:00:00,2025-08-03 13:00:00,24859.59,ICICI Lombard,Against Medical Advice,No,2
+ADM-10605,PAT-1425,20,,Neurology,Epilepsy,Elective,2026-05-07 00:00:00,2026-07-18 00:00:00,84596.19,,Against Medical Advice,No,72
+ADM-10482,PAT-1030,36,Male,Orthopedics,Hip Fracture,Urgent,2026-03-03 00:00:00,2026-03-16 00:00:00,175672.57,Star Health,Rehab Facility,No,13
+ADM-10580,PAT-1214,47,Female,Cardiology,Acute Myocardial Infarction,Emergency,2026-02-05 00:00:00,2026-05-13 00:00:00,119309.38,Self-Pay,Against Medical Advice,No,97
+ADM-10304,PAT-1211,52,Male,General Medicine,Sepsis,Emergency,2026-09-18 22:00:00,2026-09-20 08:00:00,16909.79,HDFC ERGO,Discharged Home,No,1
+ADM-10151,PAT-1237,84,Female,Pulmonology,Pulmonary Embolism,Urgent,2025-03-28 18:00:00,2025-03-31 03:00:00,10421.78,ICICI Lombard,Rehab Facility,No,2
+ADM-10552,PAT-1731,50,Male,Pulmonology,COPD Exacerbation,Urgent,2025-08-29 00:00:00,2025-08-31 00:00:00,12876.8,Ayushman Bharat,Rehab Facility,No,2
+ADM-10749,PAT-1568,46,Female,General Medicine,Type 2 Diabetes,Urgent,2026-07-16 23:00:00,2026-10-07 16:00:00,31624.36,ICICI Lombard,Discharged Home,No,82
+ADM-10403,PAT-1347,49,Female,Orthopedics,Knee Osteoarthritis,Elective,2025-04-14 00:00:00,2025-04-28 11:00:00,180706.53,ICICI Lombard,Transferred,No,14
+ADM-10104,PAT-1577,88,Male,Orthopedics,Knee Osteoarthritis,Elective,2026-06-17 14:00:00,2026-06-20 01:00:00,10727.89,Ayushman Bharat,Discharged Home,No,2
+ADM-10804,PAT-1119,72,,Cardiology,Acute Myocardial Infarction,Emergency,2026-06-17 06:00:00,2026-06-29 13:00:00,176189.91,HDFC ERGO,Discharged Home,Yes,12
+ADM-11166,PAT-1766,87,Female,Neurology,Migraine,Urgent,2026-03-06 13:00:00,2026-05-06 23:00:00,9269.91,Ayushman Bharat,Against Medical Advice,No,61
+ADM-10027,PAT-1488,,,General Medicine,Dengue Fever,Emergency,2025-07-10 13:00:00,2025-10-15 14:00:00,113797.23,Ayushman Bharat,Discharged Home,No,97
+ADM-10592,PAT-1607,,Male,Pulmonology,Pneumonia,Emergency,2026-11-11 10:00:00,2026-11-24 11:00:00,196854.96,HDFC ERGO,Rehab Facility,Yes,13
+ADM-10685,PAT-1036,52,Female,General Medicine,Urinary Tract Infection,Urgent,2026-03-11 13:00:00,2026-03-23 19:00:00,83821.02,,Discharged Home,Yes,12
+ADM-10974,PAT-1259,74,Male,Pulmonology,Pulmonary Embolism,Elective,2026-01-09 00:00:00,2026-01-17 07:00:00,82357.05,ICICI Lombard,Rehab Facility,No,8
+ADM-11051,PAT-1290,52,,General Medicine,Dengue Fever,Emergency,2025-02-24 03:00:00,2025-02-25 12:00:00,14187.09,Self-Pay,Transferred,No,1
+ADM-10768,PAT-1140,30,Male,Cardiology,Atrial Fibrillation,Elective,2025-11-22 03:00:00,2025-11-28 13:00:00,40196.6,Star Health,Rehab Facility,No,6
+ADM-11161,PAT-1675,85,Female,Oncology,Lymphoma,Elective,2025-06-12 00:00:00,2025-11-25 00:00:00,145100.65,HDFC ERGO,Transferred,No,166
+ADM-10337,PAT-1137,67,Female,Cardiology,Hypertension,Elective,2026-07-30 05:00:00,2026-08-16 06:00:00,176135.76,HDFC ERGO,Rehab Facility,Yes,17
+ADM-10562,PAT-1464,32,Female,Pulmonology,Pulmonary Embolism,Elective,2026-05-21 08:00:00,2026-05-23 11:00:00,15720.7,Self-Pay,Rehab Facility,No,2
+ADM-10421,PAT-1123,31,Male,Neurology,Ischemic Stroke,Elective,2026-11-01 10:00:00,2026-11-02 17:00:00,10750.64,Ayushman Bharat,Rehab Facility,Yes,1
+ADM-10294,PAT-1024,25,Male,Pulmonology,COPD Exacerbation,Urgent,2025-05-03 02:00:00,2025-05-17 12:00:00,182686.33,ICICI Lombard,Rehab Facility,No,14
+ADM-10676,PAT-1824,23,Female,General Medicine,Dengue Fever,Emergency,2026-04-10 11:00:00,2026-08-10 18:00:00,43584.91,,Transferred,No,122
+ADM-10218,PAT-1085,87,Female,Neurology,Ischemic Stroke,Urgent,2025-01-25 20:00:00,2025-08-01 18:00:00,206392.38,ICICI Lombard,Against Medical Advice,No,187
+ADM-10947,PAT-1833,86,Male,Cardiology,Atrial Fibrillation,Urgent,2026-06-16 21:00:00,2026-06-18 22:00:00,25270.36,,Transferred,No,2
+ADM-10332,PAT-1505,54,Female,Oncology,Colorectal Cancer,Urgent,2026-03-31 07:00:00,2026-04-18 14:00:00,92903.17,,Against Medical Advice,No,18
+ADM-10230,PAT-1804,50,Male,Oncology,Lymphoma,Emergency,2025-06-17 01:00:00,2025-06-24 06:00:00,67193.32,Star Health,Against Medical Advice,No,7
+ADM-10561,PAT-1237,36,Male,Orthopedics,Hip Fracture,Urgent,2025-02-10 17:00:00,2025-02-19 21:00:00,42703.96,Self-Pay,Transferred,No,9
+ADM-11006,PAT-1134,23,Female,General Medicine,Urinary Tract Infection,Elective,2026-07-27 12:00:00,2026-08-10 18:00:00,113251.36,Self-Pay,Against Medical Advice,No,14
+ADM-11072,PAT-1047,65,Male,General Medicine,Urinary Tract Infection,Urgent,2026-07-18 12:00:00,2026-07-30 17:00:00,152921.9,Star Health,Rehab Facility,No,12
+ADM-10202,PAT-1667,83,Male,Cardiology,Heart Failure,Urgent,2025-03-31 17:00:00,2025-09-03 06:00:00,120720.7,,Discharged Home,No,155
+ADM-11061,PAT-1784,81,,Orthopedics,Knee Osteoarthritis,Elective,2025-09-13 00:00:00,2025-09-27 11:00:00,141038.99,Star Health,Rehab Facility,No,14
+ADM-10954,PAT-1671,67,Female,Pulmonology,Pneumonia,Emergency,2026-04-11 04:00:00,2026-10-26 03:00:00,61797.86,ICICI Lombard,Discharged Home,No,197
+ADM-10661,PAT-1020,25,Male,Cardiology,Heart Failure,Emergency,2025-02-01 16:00:00,2025-03-01 17:00:00,12370.93,Ayushman Bharat,Transferred,Yes,28
+ADM-11115,PAT-1209,39,Female,Oncology,Lymphoma,Elective,2025-01-25 00:00:00,2025-06-02 00:00:00,81130.41,,Against Medical Advice,No,128
+ADM-11160,PAT-1667,35,Female,Pulmonology,COPD Exacerbation,Urgent,2025-04-07 08:00:00,2025-04-19 09:00:00,79986.66,ICICI Lombard,Against Medical Advice,No,12
+ADM-10657,PAT-1588,76,Male,General Medicine,Dengue Fever,Emergency,2025-04-07 00:00:00,2025-06-25 00:00:00,143347.31,Self-Pay,Rehab Facility,Yes,79
+ADM-10161,PAT-1228,40,Female,Neurology,Epilepsy,Emergency,2025-01-22 05:00:00,2025-02-01 22:00:00,147957.2,Star Health,Against Medical Advice,No,10
+ADM-10084,PAT-1710,80,Female,Cardiology,Heart Failure,Elective,2025-06-26 22:00:00,2025-12-07 00:00:00,162667.17,HDFC ERGO,Transferred,Yes,163
+ADM-10487,PAT-1488,22,Male,Orthopedics,Femur Fracture,Emergency,2026-03-10 02:00:00,2026-10-15 06:00:00,177057.66,,Rehab Facility,No,219
+ADM-11199,PAT-1096,75,Male,Cardiology,Acute Myocardial Infarction,Urgent,2025-08-11 00:00:00,2025-11-21 00:00:00,88796.18,ICICI Lombard,Against Medical Advice,No,102
+ADM-11174,PAT-1541,86,Female,Cardiology,Atrial Fibrillation,Elective,2025-02-12 23:00:00,2025-02-16 07:00:00,19028.6,HDFC ERGO,Against Medical Advice,No,3
+ADM-11066,PAT-1723,78,Female,Oncology,Lymphoma,Urgent,2025-04-01 00:00:00,2025-09-01 00:00:00,27817.68,Self-Pay,Against Medical Advice,No,153
+ADM-10607,PAT-1181,18,Male,Neurology,Epilepsy,Urgent,2025-04-30 23:00:00,2025-11-04 12:00:00,90741.9,Self-Pay,Against Medical Advice,No,187
+ADM-10506,PAT-1222,35,Female,Pulmonology,Asthma,Elective,2026-09-05 06:00:00,2026-11-05 12:00:00,24371.22,HDFC ERGO,Rehab Facility,No,61
+ADM-11179,PAT-1672,83,Female,Pulmonology,Pneumonia,Emergency,2025-01-04 16:00:00,2025-01-14 04:00:00,134704.4,Star Health,Against Medical Advice,No,9
+ADM-11071,PAT-1216,32,Male,Oncology,Breast Cancer,Elective,2026-07-09 09:00:00,2026-07-26 11:00:00,223929.27,ICICI Lombard,Transferred,No,17
+ADM-10725,PAT-1687,65,Female,General Medicine,Sepsis,Elective,2026-09-22 16:00:00,2026-09-30 03:00:00,66163.69,Self-Pay,Discharged Home,No,7
+ADM-10208,PAT-1004,46,Female,Pulmonology,Asthma,Elective,2025-05-18 21:00:00,2025-05-31 03:00:00,88823.78,HDFC ERGO,Transferred,No,12
+ADM-10297,PAT-1680,37,Female,Neurology,Ischemic Stroke,Urgent,2026-01-06 22:00:00,2026-05-18 15:00:00,,Ayushman Bharat,Discharged Home,No,131
+ADM-10158,PAT-1672,86,,Pulmonology,Pneumonia,Urgent,2026-02-02 11:00:00,2026-02-16 14:00:00,170225.96,Self-Pay,Transferred,Yes,14
+ADM-10958,PAT-1153,43,Male,Orthopedics,Femur Fracture,Elective,2026-06-29 18:00:00,2026-11-07 02:00:00,72032.23,Self-Pay,Transferred,No,130
+ADM-11176,PAT-1138,61,Female,Oncology,Lung Carcinoma,Emergency,2026-01-27 17:00:00,2026-07-01 12:00:00,222709.19,Self-Pay,Discharged Home,No,154
+ADM-10348,PAT-1259,57,Female,Pulmonology,COPD Exacerbation,Urgent,2025-07-09 15:00:00,2025-08-31 14:00:00,48492.99,HDFC ERGO,Against Medical Advice,Yes,52
+ADM-10910,PAT-1761,74,Male,Oncology,Breast Cancer,Emergency,2025-03-02 14:00:00,2025-06-02 21:00:00,34112.76,Self-Pay,Rehab Facility,No,92
+ADM-10565,PAT-1039,51,Male,General Medicine,Urinary Tract Infection,Elective,2026-02-07 02:00:00,2026-06-28 21:00:00,27471.33,HDFC ERGO,Discharged Home,No,141
+ADM-11108,PAT-1459,19,Female,Neurology,Migraine,Urgent,2025-08-19 00:00:00,2025-08-24 00:00:00,30715.44,Star Health,Rehab Facility,No,5
+ADM-10785,PAT-1161,86,Female,Oncology,Lymphoma,Elective,2025-06-26 19:00:00,2025-12-07 00:00:00,181258.05,Ayushman Bharat,Discharged Home,No,163
+ADM-10902,PAT-1386,69,Female,General Medicine,Type 2 Diabetes,Urgent,2025-05-09 02:00:00,2025-08-28 17:00:00,62919.82,ICICI Lombard,Discharged Home,No,111
+ADM-10650,PAT-1746,50,Male,Pulmonology,Asthma,Emergency,2025-10-24 15:00:00,2025-11-10 14:00:00,191779.34,,Against Medical Advice,No,16
+ADM-10781,PAT-1348,33,Male,Neurology,Ischemic Stroke,Elective,2025-10-18 04:00:00,2025-11-10 17:00:00,54904.32,Self-Pay,Transferred,No,23
+ADM-11193,PAT-1678,31,Male,General Medicine,Type 2 Diabetes,Emergency,2026-02-08 02:00:00,2026-08-08 11:00:00,45412.02,,Rehab Facility,No,181
+ADM-10418,PAT-1840,38,Female,Cardiology,Acute Myocardial Infarction,Elective,2025-05-08 17:00:00,2025-05-21 20:00:00,142156.82,Self-Pay,Transferred,No,13
+ADM-10717,PAT-1816,86,,Cardiology,Atrial Fibrillation,Urgent,2026-05-18 00:00:00,2026-05-31 01:00:00,89641.31,Star Health,Against Medical Advice,No,13
+ADM-10706,PAT-1369,47,Male,Neurology,Ischemic Stroke,Elective,2025-01-13 06:00:00,2025-01-19 12:00:00,49148.59,Ayushman Bharat,Against Medical Advice,No,6
+ADM-10716,PAT-1366,19,Female,Oncology,Colorectal Cancer,Elective,2026-01-19 06:00:00,2026-01-29 13:00:00,101366.94,ICICI Lombard,Against Medical Advice,No,10
+ADM-10595,PAT-1786,64,Male,Oncology,Lymphoma,Emergency,2026-10-24 07:00:00,2026-10-29 15:00:00,53976.91,Ayushman Bharat,Against Medical Advice,No,5
+ADM-10575,PAT-1107,27,Female,Orthopedics,Knee Osteoarthritis,Urgent,2025-05-05 00:00:00,2025-09-05 00:00:00,36817.01,Ayushman Bharat,Against Medical Advice,No,123
+ADM-10214,PAT-1022,34,Male,Oncology,Breast Cancer,Urgent,2026-06-09 01:00:00,2026-06-28 04:00:00,117996.78,,Rehab Facility,No,19
+ADM-10347,PAT-1324,78,Female,Orthopedics,Knee Osteoarthritis,Elective,2026-05-02 22:00:00,2026-05-09 03:00:00,61531.44,,Transferred,No,6
+ADM-10239,PAT-1713,60,Male,Orthopedics,Lumbar Disc Herniation,Elective,2025-03-15 17:00:00,2025-03-23 20:00:00,98111.06,Ayushman Bharat,Transferred,No,8
+ADM-11044,PAT-1578,22,Female,Neurology,Ischemic Stroke,Elective,2025-04-11 01:00:00,2025-06-11 08:00:00,24653.72,,Transferred,No,61
+ADM-10326,PAT-1613,87,Male,Neurology,Migraine,Urgent,2026-01-25 00:00:00,2026-07-01 00:00:00,129122.44,HDFC ERGO,Transferred,No,157
+ADM-10737,PAT-1778,38,Male,Oncology,Lung Carcinoma,Elective,2025-03-23 16:00:00,2025-04-02 00:00:00,77768.92,Star Health,Transferred,No,9
+ADM-10445,PAT-1695,25,Male,Neurology,Epilepsy,Emergency,2025-01-05 16:00:00,2025-05-22 22:00:00,218871.0,HDFC ERGO,Against Medical Advice,No,137
+ADM-10404,PAT-1539,73,Female,Cardiology,Acute Myocardial Infarction,Emergency,2025-01-08 13:00:00,2025-07-14 06:00:00,237225.56,ICICI Lombard,Transferred,No,186
+ADM-10784,PAT-1111,38,Female,Cardiology,Hypertension,Emergency,2026-03-22 07:00:00,2026-03-28 12:00:00,71574.19,ICICI Lombard,Against Medical Advice,No,6
+ADM-10946,PAT-1759,46,Female,General Medicine,Sepsis,Urgent,2026-03-17 00:00:00,2026-03-28 00:00:00,78619.69,ICICI Lombard,Transferred,No,11
+ADM-11177,PAT-1586,46,Male,Neurology,Migraine,Urgent,2026-06-10 17:00:00,2026-08-10 20:00:00,20722.83,Star Health,Rehab Facility,No,61
+ADM-10797,PAT-1790,31,Male,Orthopedics,Lumbar Disc Herniation,Elective,2025-05-18 14:00:00,2025-05-29 02:00:00,48566.39,HDFC ERGO,Transferred,No,10
+ADM-10453,PAT-1107,33,Female,Oncology,Colorectal Cancer,Urgent,2026-03-06 09:00:00,2026-05-17 03:00:00,174605.91,ICICI Lombard,Against Medical Advice,No,71
+ADM-10900,PAT-1378,53,Male,Pulmonology,Pulmonary Embolism,Emergency,2025-06-12 00:00:00,2025-12-18 01:00:00,127646.66,ICICI Lombard,Discharged Home,No,189
+ADM-10296,PAT-1182,31,Female,Oncology,Breast Cancer,Urgent,2026-05-11 00:00:00,2026-10-21 00:00:00,171175.18,Star Health,Discharged Home,No,163
+ADM-10164,PAT-1350,66,Female,Pulmonology,COPD Exacerbation,Elective,2026-09-01 19:00:00,2026-09-10 07:00:00,48539.79,HDFC ERGO,Against Medical Advice,Yes,8
+ADM-10093,PAT-1627,68,Male,Pulmonology,Asthma,Urgent,2026-06-06 17:00:00,2026-06-15 05:00:00,61174.21,,Discharged Home,No,8
+ADM-10715,PAT-1147,57,Female,General Medicine,Sepsis,Urgent,2026-10-16 03:00:00,2026-10-30 07:00:00,79103.05,Star Health,Against Medical Advice,Yes,14
+ADM-10596,PAT-1035,71,Female,Orthopedics,Hip Fracture,Elective,2025-03-26 11:00:00,2025-04-06 23:00:00,,Ayushman Bharat,Against Medical Advice,No,11
+ADM-11089,PAT-1286,22,Male,Orthopedics,Knee Osteoarthritis,Elective,2025-07-17 07:00:00,2025-07-21 10:00:00,31585.79,ICICI Lombard,Discharged Home,No,4
+ADM-10998,PAT-1782,63,Male,Cardiology,Atrial Fibrillation,Elective,2025-07-29 09:00:00,2025-08-18 18:00:00,151968.56,,Rehab Facility,No,20
+ADM-10256,PAT-1482,86,Female,Oncology,Colorectal Cancer,Urgent,2026-05-16 00:00:00,2026-10-05 00:00:00,54017.6,Self-Pay,Rehab Facility,No,142
+ADM-10225,PAT-1717,49,Male,Cardiology,Atrial Fibrillation,Emergency,2026-07-08 11:00:00,2026-07-22 05:00:00,269952.44,,Transferred,No,13
+ADM-10976,PAT-1093,38,Female,Pulmonology,Asthma,Emergency,2026-01-18 01:00:00,2026-01-26 13:00:00,96914.13,,Against Medical Advice,No,8
+ADM-10802,PAT-1552,47,Female,Oncology,Colorectal Cancer,Emergency,2026-08-24 04:00:00,2026-09-07 08:00:00,235291.02,ICICI Lombard,Rehab Facility,Yes,14
+ADM-11017,PAT-1553,84,Male,Neurology,Migraine,Elective,2025-10-29 08:00:00,2025-11-10 23:00:00,184703.7,ICICI Lombard,Against Medical Advice,No,12
+ADM-10273,PAT-1405,21,,Orthopedics,Lumbar Disc Herniation,Elective,2026-05-19 16:00:00,2026-06-05 15:00:00,168669.2,,Discharged Home,No,16
+ADM-10108,PAT-1211,22,Female,Oncology,Lung Carcinoma,Emergency,2025-02-03 16:00:00,2025-02-15 12:00:00,109336.65,Self-Pay,Rehab Facility,No,11
+ADM-10308,PAT-1139,42,Female,Neurology,Epilepsy,Elective,2025-05-30 00:00:00,2025-11-05 00:00:00,160989.4,,Transferred,No,159
+ADM-10967,PAT-1106,75,Female,Cardiology,Heart Failure,Elective,2025-02-14 15:00:00,2025-02-25 20:00:00,115366.06,HDFC ERGO,Discharged Home,No,11
+ADM-10939,PAT-1373,46,Female,Neurology,Ischemic Stroke,Urgent,2025-04-09 02:00:00,2025-07-09 14:00:00,25061.53,,Against Medical Advice,No,91
+ADM-10635,PAT-1030,57,Female,Pulmonology,Asthma,Urgent,2025-08-12 01:00:00,2025-11-25 00:00:00,166195.48,Self-Pay,Transferred,No,104
+ADM-10063,PAT-1738,28,Male,Orthopedics,Hip Fracture,Urgent,2025-02-04 19:00:00,2025-03-25 08:00:00,52383.24,Self-Pay,Against Medical Advice,Yes,48
+ADM-11198,PAT-1246,22,Female,Orthopedics,Knee Osteoarthritis,Elective,2026-09-21 18:00:00,2026-09-30 19:00:00,102504.43,Self-Pay,Discharged Home,No,9
+ADM-10894,PAT-1150,82,Male,Pulmonology,Pulmonary Embolism,Urgent,2026-05-08 18:00:00,2026-08-13 04:00:00,82328.22,,Transferred,No,96
+ADM-10253,PAT-1805,34,Male,Cardiology,Heart Failure,Urgent,2026-02-13 08:00:00,2026-02-16 15:00:00,17343.82,Self-Pay,Transferred,No,3
+ADM-10807,PAT-1629,24,Male,Pulmonology,Pulmonary Embolism,Urgent,2025-01-19 19:00:00,2025-02-02 20:00:00,71623.71,Ayushman Bharat,Rehab Facility,No,14
+ADM-11117,PAT-1785,28,Female,Oncology,Breast Cancer,Elective,2025-03-05 17:00:00,2025-09-05 00:00:00,59199.21,Self-Pay,Against Medical Advice,No,183
+ADM-10162,PAT-1144,27,Female,Neurology,Epilepsy,Urgent,2025-01-04 22:00:00,2025-04-24 09:00:00,142824.02,Star Health,Against Medical Advice,No,109
+ADM-11119,PAT-1115,71,Female,Cardiology,Acute Myocardial Infarction,Emergency,2026-09-24 10:00:00,2026-10-12 18:00:00,314195.05,Self-Pay,Rehab Facility,Yes,18
+ADM-10919,PAT-1659,47,Male,General Medicine,Sepsis,Elective,2025-01-13 06:00:00,2025-01-25 16:00:00,68370.44,ICICI Lombard,Discharged Home,Yes,12
+ADM-10783,PAT-1302,75,Female,Oncology,Lung Carcinoma,Emergency,2025-07-29 11:00:00,2025-08-19 16:00:00,326008.9,,Against Medical Advice,No,21
+ADM-11186,PAT-1158,87,Male,Pulmonology,COPD Exacerbation,Urgent,2025-05-18 00:00:00,2025-05-29 08:00:00,124245.57,HDFC ERGO,Transferred,Yes,11
+ADM-10274,PAT-1533,58,Male,Oncology,Breast Cancer,Urgent,2025-06-12 00:00:00,2025-09-12 00:00:00,31355.56,ICICI Lombard,Rehab Facility,No,92
+ADM-10068,PAT-1069,56,,Neurology,Migraine,Urgent,2025-03-17 09:00:00,2025-04-01 17:00:00,108408.48,Ayushman Bharat,Against Medical Advice,Yes,15
+ADM-10868,PAT-1558,28,Female,Neurology,Epilepsy,Emergency,2025-03-27 14:00:00,2025-03-29 02:00:00,9065.98,Self-Pay,Against Medical Advice,No,1
+ADM-10577,PAT-1338,35,Female,Oncology,Lymphoma,Emergency,2025-11-22 13:00:00,2025-11-28 16:00:00,83729.36,Self-Pay,Against Medical Advice,No,6
+ADM-10341,PAT-1606,26,Male,Oncology,Lymphoma,Emergency,2025-12-22 02:00:00,2026-12-01 07:00:00,196267.4,Self-Pay,Transferred,No,344
+ADM-10834,PAT-1314,55,Female,Cardiology,Atrial Fibrillation,Emergency,2025-04-20 00:00:00,2025-04-26 00:00:00,85608.72,ICICI Lombard,Discharged Home,No,6
+ADM-10380,PAT-1270,72,Female,Pulmonology,Pulmonary Embolism,Emergency,2025-01-06 00:00:00,2025-05-28 00:00:00,47629.05,Self-Pay,Rehab Facility,No,142
+ADM-10414,PAT-1442,78,Female,Oncology,Colorectal Cancer,Urgent,2025-07-27 00:00:00,2025-08-19 00:00:00,112369.74,Ayushman Bharat,Against Medical Advice,No,23
+ADM-10983,PAT-1073,58,Female,Pulmonology,Pulmonary Embolism,Elective,2026-01-10 22:00:00,2026-05-10 05:00:00,38512.97,Ayushman Bharat,Against Medical Advice,No,119
+ADM-10393,PAT-1037,44,Male,Orthopedics,Hip Fracture,Elective,2026-06-08 16:00:00,2026-08-14 19:00:00,87861.15,ICICI Lombard,Transferred,No,67
+ADM-11004,PAT-1737,69,Male,Oncology,Colorectal Cancer,Urgent,2025-07-28 00:00:00,2025-09-08 07:00:00,75840.34,Ayushman Bharat,Against Medical Advice,No,42
+ADM-10705,PAT-1402,54,Female,Cardiology,Hypertension,Emergency,2025-09-07 03:00:00,2025-11-07 10:00:00,16003.39,Self-Pay,Rehab Facility,No,61
+ADM-10343,PAT-1764,56,,General Medicine,Urinary Tract Infection,Emergency,2026-10-26 13:00:00,2026-12-10 06:00:00,192939.63,Ayushman Bharat,Against Medical Advice,Yes,44
+ADM-11067,PAT-1158,43,Female,Oncology,Lymphoma,Elective,2026-05-08 15:00:00,2026-05-13 00:00:00,26614.03,Star Health,Transferred,No,4
+ADM-10793,PAT-1066,24,Male,General Medicine,Type 2 Diabetes,Urgent,2026-06-26 23:00:00,2026-06-28 04:00:00,6185.73,Ayushman Bharat,Transferred,No,1
+ADM-10855,PAT-1824,62,Female,Pulmonology,COPD Exacerbation,Emergency,2025-08-23 14:00:00,2025-08-25 17:00:00,19007.67,Star Health,Rehab Facility,No,2
+ADM-10415,PAT-1473,29,Male,Pulmonology,Asthma,Urgent,2025-01-11 00:00:00,2025-11-11 00:00:00,86047.28,,Discharged Home,No,304
+ADM-10365,PAT-1005,19,Female,Pulmonology,Pulmonary Embolism,Urgent,2026-02-19 21:00:00,2026-04-03 07:00:00,124308.91,Star Health,Transferred,No,42
+ADM-10238,PAT-1019,86,Male,Orthopedics,Lumbar Disc Herniation,Elective,2025-05-09 22:00:00,2025-05-18 10:00:00,37119.09,ICICI Lombard,Against Medical Advice,No,8
+ADM-10851,PAT-1215,81,Male,Oncology,Breast Cancer,Elective,2025-02-19 20:00:00,2025-02-25 08:00:00,28108.76,,Transferred,No,5
+ADM-10484,PAT-1760,25,Female,General Medicine,Type 2 Diabetes,Urgent,2026-02-05 02:00:00,2026-04-25 15:00:00,72790.34,Self-Pay,Rehab Facility,Yes,79
+ADM-10637,PAT-1628,30,Female,General Medicine,Sepsis,Emergency,2026-06-12 04:00:00,2026-06-25 07:00:00,87758.08,HDFC ERGO,Rehab Facility,Yes,13
+ADM-10182,PAT-1703,61,Female,Neurology,Epilepsy,Elective,2025-01-20 00:00:00,2025-01-28 00:00:00,74352.15,,Rehab Facility,No,8
+ADM-10289,PAT-1644,39,Male,Cardiology,Heart Failure,Elective,2026-05-12 02:00:00,2026-05-17 11:00:00,34472.42,Self-Pay,Transferred,No,5
+ADM-11016,PAT-1268,61,Male,Oncology,Lung Carcinoma,Urgent,2025-07-02 03:00:00,2025-09-02 12:00:00,9322.28,Star Health,Discharged Home,No,62
+ADM-10653,PAT-1092,69,,Neurology,Migraine,Urgent,2025-12-29 12:00:00,2026-01-03 19:00:00,61192.22,HDFC ERGO,Against Medical Advice,No,5
+ADM-10564,PAT-1225,51,Female,Orthopedics,Knee Osteoarthritis,Urgent,2026-05-24 00:00:00,2026-05-27 00:00:00,34113.58,,Transferred,No,3
+ADM-10587,PAT-1785,19,Female,Pulmonology,Pulmonary Embolism,Emergency,2025-09-24 20:00:00,2025-10-09 09:00:00,204407.16,HDFC ERGO,Rehab Facility,No,14
+ADM-11139,PAT-1131,58,Male,Cardiology,Hypertension,Elective,2025-03-20 19:00:00,2025-03-24 03:00:00,37819.97,HDFC ERGO,Rehab Facility,No,3
+ADM-10284,PAT-1091,83,Female,Orthopedics,Hip Fracture,Elective,2026-07-17 01:00:00,2026-07-18 13:00:00,7180.99,,Against Medical Advice,No,1
+ADM-10249,PAT-1623,87,Female,General Medicine,Urinary Tract Infection,Elective,2026-04-04 12:00:00,2026-04-06 00:00:00,4654.87,HDFC ERGO,Rehab Facility,Yes,1
+ADM-10841,PAT-1824,87,,Cardiology,Acute Myocardial Infarction,Emergency,2025-05-30 09:00:00,2025-10-05 06:00:00,260716.12,Ayushman Bharat,Rehab Facility,No,127
+ADM-11159,PAT-1296,41,,Oncology,Colorectal Cancer,Emergency,2025-02-07 19:00:00,2025-06-17 12:00:00,113825.81,,Rehab Facility,No,129
+ADM-10927,PAT-1101,39,Male,Neurology,Parkinson's Disease,Urgent,2025-01-05 21:00:00,2025-01-18 07:00:00,66775.36,,Rehab Facility,No,12
+ADM-10641,PAT-1232,32,Male,Oncology,Colorectal Cancer,Emergency,2025-12-22 09:00:00,2026-06-01 16:00:00,257455.46,HDFC ERGO,Transferred,No,161
+ADM-10485,PAT-1028,38,Male,Cardiology,Acute Myocardial Infarction,Urgent,2025-01-12 09:00:00,2025-01-19 18:00:00,47482.29,Ayushman Bharat,Discharged Home,Yes,7
+ADM-11113,PAT-1273,83,Female,Orthopedics,Femur Fracture,Elective,2026-10-23 14:00:00,2026-11-03 18:00:00,122738.1,HDFC ERGO,Against Medical Advice,No,11
+ADM-10652,PAT-1724,61,,General Medicine,Sepsis,Emergency,2025-11-27 00:00:00,2025-11-29 04:00:00,24561.53,HDFC ERGO,Discharged Home,No,2
+ADM-10465,PAT-1252,24,Female,Cardiology,Heart Failure,Urgent,2025-06-12 14:00:00,2025-11-26 06:00:00,68964.99,,Transferred,Yes,166
+ADM-10769,PAT-1565,30,Female,Cardiology,Hypertension,Emergency,2026-11-05 10:00:00,2026-11-14 22:00:00,152047.65,ICICI Lombard,Against Medical Advice,No,9
+ADM-10448,PAT-1065,86,Female,Pulmonology,Pneumonia,Urgent,2025-01-05 00:00:00,2025-05-15 00:00:00,104801.38,ICICI Lombard,Discharged Home,No,130
+ADM-10254,PAT-1248,73,Male,Pulmonology,COPD Exacerbation,Urgent,2026-02-28 13:00:00,2026-03-06 19:00:00,64358.36,Ayushman Bharat,Transferred,No,6
+ADM-10731,PAT-1071,88,Male,Neurology,Ischemic Stroke,Urgent,2026-10-03 00:00:00,2026-12-03 00:00:00,20862.84,Self-Pay,Rehab Facility,Yes,61
+ADM-11118,PAT-1842,51,Female,General Medicine,Sepsis,Emergency,2025-07-31 22:00:00,2025-08-13 08:00:00,193509.41,,Discharged Home,No,12
+ADM-11056,PAT-1319,23,Male,Pulmonology,Pneumonia,Elective,2026-03-20 18:00:00,2026-06-03 07:00:00,145731.22,,Transferred,No,74
+ADM-10549,PAT-1390,48,Female,Cardiology,Atrial Fibrillation,Emergency,2025-09-13 00:00:00,2025-09-23 00:00:00,88163.75,Self-Pay,Rehab Facility,Yes,10
+ADM-10396,PAT-1168,26,Female,Pulmonology,COPD Exacerbation,Elective,2026-03-19 00:00:00,2026-03-29 11:00:00,89989.77,HDFC ERGO,Discharged Home,No,10
+ADM-10880,PAT-1713,23,Male,Cardiology,Hypertension,Emergency,2026-09-03 21:00:00,2026-12-03 01:00:00,30428.22,HDFC ERGO,Discharged Home,No,90
+ADM-10881,PAT-1527,59,Male,Oncology,Lymphoma,Elective,2025-08-01 01:00:00,2025-09-01 11:00:00,7337.78,Ayushman Bharat,Rehab Facility,Yes,31
+ADM-10541,PAT-1209,60,,Pulmonology,Pneumonia,Elective,2025-03-16 18:00:00,2025-03-27 06:00:00,51722.49,Ayushman Bharat,Transferred,No,10
+ADM-10355,PAT-1005,66,Male,General Medicine,Sepsis,Urgent,2025-02-12 18:00:00,2025-02-15 23:00:00,23166.54,ICICI Lombard,Discharged Home,No,3
+ADM-10011,PAT-1689,30,Male,General Medicine,Type 2 Diabetes,Emergency,2025-07-16 06:00:00,2025-07-25 14:00:00,100068.37,Star Health,Discharged Home,No,9
+ADM-11132,PAT-1782,37,Female,General Medicine,Type 2 Diabetes,Emergency,2025-03-15 10:00:00,2025-10-03 09:00:00,51809.46,ICICI Lombard,Transferred,No,201
+ADM-10907,PAT-1064,46,Female,Neurology,Migraine,Emergency,2026-04-16 05:00:00,2026-04-23 08:00:00,81195.08,ICICI Lombard,Discharged Home,No,7
+ADM-10611,PAT-1299,23,Male,General Medicine,Dengue Fever,Emergency,2025-01-05 09:00:00,2025-04-17 04:00:00,198781.54,Ayushman Bharat,Transferred,Yes,101
+ADM-10819,PAT-1385,45,Female,Cardiology,Atrial Fibrillation,Elective,2026-05-09 00:00:00,2026-08-30 00:00:00,56085.31,HDFC ERGO,Against Medical Advice,No,113
+ADM-11026,PAT-1675,83,Female,General Medicine,Sepsis,Elective,2025-01-29 05:00:00,2025-07-02 15:00:00,40900.65,ICICI Lombard,Rehab Facility,No,154
+ADM-10381,PAT-1121,70,Male,Cardiology,Atrial Fibrillation,Emergency,2026-06-20 04:00:00,2026-06-24 10:00:00,23828.94,ICICI Lombard,Rehab Facility,No,4
+ADM-10624,PAT-1109,38,Male,Pulmonology,Pulmonary Embolism,Emergency,2026-07-11 12:00:00,2026-11-20 00:00:00,120940.2,ICICI Lombard,Discharged Home,No,131
+ADM-10259,PAT-1568,46,Female,Neurology,Epilepsy,Emergency,2026-01-27 16:00:00,2026-02-19 02:00:00,273419.75,HDFC ERGO,Transferred,No,22
+ADM-10683,PAT-1299,28,Male,Oncology,Lung Carcinoma,Urgent,2026-03-09 00:00:00,2026-08-28 00:00:00,56664.6,HDFC ERGO,Rehab Facility,No,172
+ADM-10581,PAT-1386,78,Male,Neurology,Ischemic Stroke,Urgent,2025-08-08 05:00:00,2025-08-29 10:00:00,192273.65,ICICI Lombard,Transferred,No,21
+ADM-10844,PAT-1203,45,Male,Pulmonology,COPD Exacerbation,Elective,2025-06-07 05:00:00,2025-09-07 15:00:00,25240.3,Self-Pay,Discharged Home,No,92
+ADM-10688,PAT-1487,81,Male,Pulmonology,Pulmonary Embolism,Elective,2026-07-09 00:00:00,2026-08-30 00:00:00,56007.88,Star Health,Transferred,Yes,52
+ADM-10521,PAT-1500,78,Male,Cardiology,Atrial Fibrillation,Emergency,2026-06-22 00:00:00,2026-06-28 00:00:00,57667.01,ICICI Lombard,Rehab Facility,No,6
+ADM-11169,PAT-1764,80,Male,Oncology,Breast Cancer,Emergency,2025-07-29 14:00:00,2025-08-16 01:00:00,205981.09,Star Health,Transferred,No,17
+ADM-10325,PAT-1265,25,Female,Neurology,Epilepsy,Elective,2025-06-17 01:00:00,2025-06-26 07:00:00,65282.7,HDFC ERGO,Discharged Home,No,9
+ADM-10440,PAT-1118,32,Male,Neurology,Ischemic Stroke,Urgent,2026-01-23 00:00:00,2026-12-01 00:00:00,105470.52,,Transferred,No,312
+ADM-10240,PAT-1755,43,Female,Pulmonology,Pneumonia,Elective,2026-02-03 21:00:00,2026-02-09 03:00:00,57874.42,ICICI Lombard,Discharged Home,No,5
+ADM-10776,PAT-1704,79,Female,Neurology,Parkinson's Disease,Emergency,2026-03-25 04:00:00,2026-03-26 08:00:00,12176.99,ICICI Lombard,Discharged Home,Yes,1
+ADM-10372,PAT-1706,31,Female,Cardiology,Hypertension,Emergency,2025-04-19 00:00:00,2025-09-05 00:00:00,262107.45,Ayushman Bharat,Against Medical Advice,Yes,139
+ADM-10745,PAT-1820,33,Female,General Medicine,Type 2 Diabetes,Urgent,2026-07-16 23:00:00,2026-07-29 09:00:00,148017.28,HDFC ERGO,Transferred,No,12
+ADM-10357,PAT-1193,47,Female,Cardiology,Atrial Fibrillation,Emergency,2026-04-24 13:00:00,2026-04-28 21:00:00,56178.88,Star Health,Rehab Facility,No,4
+ADM-10467,PAT-1721,30,Male,Oncology,Colorectal Cancer,Elective,2026-05-01 06:00:00,2026-05-19 18:00:00,152514.35,Self-Pay,Rehab Facility,No,18
+ADM-10395,PAT-1370,23,Female,Orthopedics,Lumbar Disc Herniation,Elective,2026-06-07 15:00:00,2026-06-30 14:00:00,73037.36,HDFC ERGO,Transferred,No,22
+ADM-10207,PAT-1256,80,Male,Neurology,Epilepsy,Emergency,2025-10-19 19:00:00,2025-10-22 23:00:00,27764.69,Ayushman Bharat,Transferred,No,3
+ADM-10458,PAT-1552,33,Male,Neurology,Migraine,Elective,2025-07-08 00:00:00,2025-08-28 10:00:00,285847.42,Ayushman Bharat,Discharged Home,No,51
+ADM-10429,PAT-1418,33,Female,Oncology,Breast Cancer,Elective,2025-02-10 08:00:00,2025-09-19 23:00:00,60578.33,ICICI Lombard,Discharged Home,No,221
+ADM-10629,PAT-1021,55,Male,Oncology,Lung Carcinoma,Emergency,2025-02-09 00:00:00,2025-08-19 00:00:00,133050.46,ICICI Lombard,Transferred,No,191
+ADM-11095,PAT-1062,31,Male,Neurology,Migraine,Elective,2025-01-11 10:00:00,2025-01-15 15:00:00,21813.97,Ayushman Bharat,Against Medical Advice,No,4
+ADM-10426,PAT-1093,88,,Orthopedics,Hip Fracture,Elective,2026-04-24 09:00:00,2026-04-27 21:00:00,30766.76,Ayushman Bharat,Discharged Home,No,3
+ADM-10234,PAT-1268,28,Female,General Medicine,Sepsis,Emergency,2025-10-18 14:00:00,2025-10-29 17:00:00,65607.13,Self-Pay,Rehab Facility,No,11
+ADM-11157,PAT-1199,81,Male,Pulmonology,Pulmonary Embolism,Urgent,2025-01-08 11:00:00,2025-01-19 19:00:00,74881.73,Self-Pay,Rehab Facility,No,11
+ADM-10095,PAT-1707,82,,Oncology,Lung Carcinoma,Urgent,2025-05-22 16:00:00,2025-05-30 01:00:00,52364.55,,Rehab Facility,No,7
+ADM-11091,PAT-1167,34,Male,Oncology,Colorectal Cancer,Urgent,2026-07-06 20:00:00,2026-07-14 22:00:00,56479.4,ICICI Lombard,Against Medical Advice,No,8
+ADM-10057,PAT-1759,32,Female,Cardiology,Hypertension,Elective,2026-06-15 02:00:00,2026-10-06 18:00:00,47762.63,Star Health,Against Medical Advice,No,113
+ADM-10287,PAT-1034,79,Female,Neurology,Parkinson's Disease,Urgent,2025-03-23 00:00:00,2025-09-04 00:00:00,90784.09,,Rehab Facility,No,165
+ADM-10774,PAT-1377,70,Female,Pulmonology,Pulmonary Embolism,Urgent,2025-07-26 00:00:00,2025-07-30 00:00:00,40482.81,Ayushman Bharat,Against Medical Advice,Yes,4
+ADM-11128,PAT-1522,33,Male,Pulmonology,Pulmonary Embolism,Emergency,2026-06-15 00:00:00,2026-06-20 00:00:00,35675.9,Self-Pay,Against Medical Advice,No,5
+ADM-10097,PAT-1838,36,Male,Cardiology,Heart Failure,Elective,2026-03-29 00:00:00,2026-08-04 00:00:00,120273.55,HDFC ERGO,Discharged Home,No,128
+ADM-10361,PAT-1123,73,Female,Neurology,Migraine,Urgent,2025-04-26 15:00:00,2025-09-04 11:00:00,167433.72,Ayushman Bharat,Against Medical Advice,No,130
+ADM-10378,PAT-1126,33,Female,Neurology,Parkinson's Disease,Elective,2025-08-30 23:00:00,2025-09-19 09:00:00,237931.49,Self-Pay,Transferred,No,19
+ADM-10268,PAT-1622,48,Female,Oncology,Lymphoma,Elective,2026-02-24 00:00:00,2026-02-28 00:00:00,31163.33,,Rehab Facility,Yes,4
+ADM-10476,PAT-1105,31,Male,General Medicine,Type 2 Diabetes,Emergency,2025-01-25 07:00:00,2025-02-01 14:00:00,58151.64,Star Health,Against Medical Advice,No,7
+ADM-11094,PAT-1683,69,Male,General Medicine,Sepsis,Urgent,2025-01-27 19:00:00,2025-03-02 21:00:00,69476.95,HDFC ERGO,Rehab Facility,No,34
+ADM-10065,PAT-1073,23,Female,Cardiology,Heart Failure,Elective,2026-01-09 20:00:00,2026-08-13 13:00:00,89264.61,ICICI Lombard,Discharged Home,No,215
+ADM-10077,PAT-1064,81,Male,Oncology,Breast Cancer,Urgent,2025-05-28 00:00:00,2025-11-06 00:00:00,151361.38,Self-Pay,Discharged Home,Yes,162
+ADM-10570,PAT-1289,47,Female,Pulmonology,COPD Exacerbation,Elective,2025-05-07 12:00:00,2025-05-18 19:00:00,77714.86,Ayushman Bharat,Discharged Home,No,11
+ADM-10280,PAT-1372,60,,Neurology,Parkinson's Disease,Emergency,2025-08-03 15:00:00,2025-12-03 21:00:00,39059.23,Star Health,Rehab Facility,No,122
+ADM-10278,PAT-1555,58,Male,Orthopedics,Knee Osteoarthritis,Emergency,2025-03-14 00:00:00,2025-03-24 00:00:00,163515.97,,Against Medical Advice,Yes,10
+ADM-11140,PAT-1080,67,Female,Neurology,Ischemic Stroke,Urgent,2025-12-29 16:00:00,2025-12-30 22:00:00,12173.72,Self-Pay,Against Medical Advice,Yes,1
+ADM-11064,PAT-1082,53,Male,Cardiology,Atrial Fibrillation,Elective,2025-04-05 00:00:00,2025-04-30 00:00:00,46953.25,Ayushman Bharat,Transferred,No,25
+ADM-10422,PAT-1785,31,Female,Oncology,Breast Cancer,Elective,2025-04-20 06:00:00,2025-08-04 19:00:00,121993.82,,Against Medical Advice,No,106
+ADM-10512,PAT-1627,56,Female,General Medicine,Type 2 Diabetes,Elective,2026-09-25 03:00:00,2026-09-26 07:00:00,5498.79,HDFC ERGO,Rehab Facility,No,1
+ADM-10870,PAT-1327,29,,Orthopedics,Femur Fracture,Urgent,2025-03-29 09:00:00,2025-04-08 16:00:00,52983.09,HDFC ERGO,Against Medical Advice,No,10
+ADM-10823,PAT-1782,87,Female,Orthopedics,Knee Osteoarthritis,Urgent,2025-12-24 10:00:00,2026-01-04 13:00:00,140775.6,Star Health,Rehab Facility,No,11
+ADM-11107,PAT-1176,41,Male,Orthopedics,Knee Osteoarthritis,Elective,2025-11-12 08:00:00,2025-11-25 13:00:00,85549.5,Ayushman Bharat,Rehab Facility,No,13
+ADM-10040,PAT-1093,20,,Pulmonology,COPD Exacerbation,Emergency,2026-04-27 00:00:00,2026-09-05 00:00:00,144793.75,,Discharged Home,No,131
+ADM-10291,PAT-1743,44,Male,Pulmonology,COPD Exacerbation,Urgent,2025-09-28 03:00:00,2025-09-29 06:00:00,13508.39,ICICI Lombard,Transferred,No,1
+ADM-10655,PAT-1569,42,Female,Orthopedics,Femur Fracture,Urgent,2025-09-10 04:00:00,2025-09-25 22:00:00,169656.53,HDFC ERGO,Rehab Facility,No,15
+ADM-10525,PAT-1222,33,Male,General Medicine,Type 2 Diabetes,Elective,2025-12-27 21:00:00,2026-01-10 22:00:00,179870.04,Star Health,Rehab Facility,No,14
+ADM-10155,PAT-1094,60,Male,Cardiology,Heart Failure,Emergency,2026-08-11 13:00:00,2026-08-24 21:00:00,99802.11,Star Health,Transferred,Yes,13
+ADM-10646,PAT-1278,23,Female,Neurology,Parkinson's Disease,Elective,2026-08-23 05:00:00,2026-09-08 10:00:00,223636.01,,Against Medical Advice,No,16
+ADM-10212,PAT-1592,40,Female,Pulmonology,Asthma,Urgent,2026-01-11 02:00:00,2026-10-11 07:00:00,70672.78,Self-Pay,Transferred,No,273
+ADM-10076,PAT-1140,,Female,Oncology,Lung Carcinoma,Emergency,2025-09-20 06:00:00,2025-09-25 15:00:00,74210.25,Self-Pay,Against Medical Advice,No,5
+ADM-11170,PAT-1714,65,Female,Neurology,Migraine,Elective,2025-01-26 21:00:00,2025-07-02 06:00:00,130492.14,Self-Pay,Against Medical Advice,No,156
+ADM-10838,PAT-1084,72,Male,Cardiology,Heart Failure,Emergency,2025-02-13 04:00:00,2025-02-23 10:00:00,64888.85,Star Health,Rehab Facility,No,10
+ADM-10827,PAT-1399,87,,Pulmonology,COPD Exacerbation,Urgent,2026-04-15 00:00:00,2026-08-04 00:00:00,96228.27,Self-Pay,Against Medical Advice,No,111
+ADM-10056,PAT-1600,47,Male,Orthopedics,Lumbar Disc Herniation,Emergency,2025-05-14 17:00:00,2025-05-19 20:00:00,35950.82,Star Health,Transferred,Yes,5
+ADM-10315,PAT-1192,76,Male,Cardiology,Acute Myocardial Infarction,Elective,2025-03-20 03:00:00,2025-03-26 08:00:00,35578.39,,Transferred,Yes,6
+ADM-11190,PAT-1107,57,Male,Neurology,Ischemic Stroke,Urgent,2025-04-15 04:00:00,2025-04-23 15:00:00,76717.32,Self-Pay,Discharged Home,No,8
+ADM-10197,PAT-1208,22,Male,General Medicine,Sepsis,Urgent,2026-01-11 21:00:00,2026-10-25 17:00:00,77580.25,,Rehab Facility,No,286
+ADM-10196,PAT-1727,63,Male,General Medicine,Urinary Tract Infection,Elective,2025-01-14 00:00:00,2025-01-16 00:00:00,14072.59,Star Health,Rehab Facility,No,2
+ADM-10345,PAT-1065,70,Male,Pulmonology,Pulmonary Embolism,Urgent,2025-05-24 07:00:00,2025-05-26 17:00:00,24750.65,HDFC ERGO,Discharged Home,No,2
+ADM-10283,PAT-1506,25,Male,Orthopedics,Hip Fracture,Emergency,2026-08-11 04:00:00,2026-11-16 13:00:00,64537.86,Ayushman Bharat,Rehab Facility,No,97
+ADM-10669,PAT-1706,,,Orthopedics,Lumbar Disc Herniation,Urgent,2025-01-11 20:00:00,2025-01-24 03:00:00,68693.26,Ayushman Bharat,Discharged Home,Yes,12
+ADM-10039,PAT-1272,27,Male,Orthopedics,Lumbar Disc Herniation,Elective,2025-05-20 19:00:00,2025-08-05 14:00:00,110292.66,ICICI Lombard,Discharged Home,No,76
+ADM-11114,PAT-1420,78,Male,Pulmonology,COPD Exacerbation,Urgent,2025-01-17 16:00:00,2025-01-26 01:00:00,93754.49,HDFC ERGO,Against Medical Advice,Yes,8
+ADM-10687,PAT-1159,76,Female,Neurology,Ischemic Stroke,Emergency,2025-05-23 06:00:00,2025-05-26 09:00:00,17011.84,ICICI Lombard,Transferred,Yes,3
+ADM-10885,PAT-1627,21,Male,Cardiology,Atrial Fibrillation,Urgent,2025-04-13 02:00:00,2025-04-25 11:00:00,126893.64,Star Health,Against Medical Advice,No,12
+ADM-11175,PAT-1062,60,Female,Cardiology,Heart Failure,Urgent,2025-10-16 03:00:00,2025-12-10 23:00:00,25847.86,Self-Pay,Against Medical Advice,No,55
+ADM-11120,PAT-1674,24,Female,Orthopedics,Femur Fracture,Urgent,2026-06-07 03:00:00,2026-07-13 11:00:00,56564.19,,Discharged Home,No,36
+ADM-10112,PAT-1015,42,Female,Cardiology,Acute Myocardial Infarction,Urgent,2026-09-19 05:00:00,2026-11-09 22:00:00,56814.01,Ayushman Bharat,Against Medical Advice,No,51
+ADM-10400,PAT-1150,61,Male,Neurology,Epilepsy,Emergency,2025-01-09 00:00:00,2025-09-19 00:00:00,295441.92,Ayushman Bharat,Rehab Facility,No,253
+ADM-10379,PAT-1731,49,Male,Neurology,Migraine,Elective,2025-04-11 04:00:00,2025-04-25 11:00:00,181171.74,Self-Pay,Against Medical Advice,No,14
+ADM-11137,PAT-1508,43,Female,Orthopedics,Femur Fracture,Elective,2025-05-03 07:00:00,2025-12-03 09:00:00,34491.74,,Discharged Home,No,214
+ADM-10069,PAT-1594,23,Female,Oncology,Breast Cancer,Elective,2026-09-29 18:00:00,2026-12-09 15:00:00,211736.41,Ayushman Bharat,Against Medical Advice,No,70
+ADM-10828,PAT-1517,37,,Orthopedics,Knee Osteoarthritis,Elective,2025-02-19 00:00:00,2025-09-02 00:00:00,98839.96,,Rehab Facility,No,195
+ADM-10026,PAT-1553,37,Female,General Medicine,Sepsis,Emergency,2026-01-03 00:00:00,2026-07-03 00:00:00,61500.22,Self-Pay,Against Medical Advice,Yes,181
+ADM-10402,PAT-1210,18,Male,Cardiology,Atrial Fibrillation,Emergency,2026-07-23 03:00:00,2026-07-28 08:00:00,49494.61,ICICI Lombard,Transferred,No,5
+ADM-10368,PAT-1499,83,Male,Pulmonology,Pneumonia,Urgent,2025-04-03 16:00:00,2025-05-03 23:00:00,10658.85,Ayushman Bharat,Against Medical Advice,No,30
+ADM-10540,PAT-1076,48,,Oncology,Colorectal Cancer,Elective,2026-09-26 01:00:00,2026-10-14 13:00:00,249423.7,Star Health,Transferred,No,18
+ADM-10763,PAT-1183,75,Male,Cardiology,Heart Failure,Elective,2026-09-22 08:00:00,2026-09-25 14:00:00,18895.05,Star Health,Discharged Home,No,3
+ADM-10148,PAT-1036,71,Female,Neurology,Parkinson's Disease,Urgent,2025-11-24 08:00:00,2025-11-27 18:00:00,18611.31,Ayushman Bharat,Rehab Facility,No,3
+ADM-10501,PAT-1631,24,,Oncology,Breast Cancer,Urgent,2026-04-02 23:00:00,2026-11-02 06:00:00,32675.94,,Rehab Facility,No,213
+ADM-10877,PAT-1411,78,,Pulmonology,COPD Exacerbation,Urgent,2025-05-16 08:00:00,2025-10-05 22:00:00,48468.46,Self-Pay,Transferred,No,142
+ADM-10293,PAT-1472,48,Female,Pulmonology,Asthma,Urgent,2025-04-07 10:00:00,2025-07-13 11:00:00,48853.24,HDFC ERGO,Discharged Home,No,97
+ADM-10005,PAT-1580,58,Female,Pulmonology,Pulmonary Embolism,Urgent,2026-04-15 04:00:00,2026-04-20 07:00:00,34980.23,HDFC ERGO,Against Medical Advice,No,5
+ADM-11123,PAT-1770,20,Female,Orthopedics,Knee Osteoarthritis,Urgent,2026-10-25 14:00:00,2026-11-05 19:00:00,49728.04,Ayushman Bharat,Discharged Home,No,11
+ADM-10833,PAT-1844,18,Female,Neurology,Ischemic Stroke,Emergency,2026-05-08 19:00:00,2026-05-24 22:00:00,223890.36,HDFC ERGO,Against Medical Advice,Yes,16
+ADM-10109,PAT-1242,36,Female,Oncology,Lymphoma,Elective,2025-09-10 01:00:00,2025-10-27 11:00:00,154051.3,Self-Pay,Rehab Facility,No,47
+ADM-10931,PAT-1717,19,Male,Pulmonology,COPD Exacerbation,Elective,2025-06-02 07:00:00,2025-06-16 10:00:00,110770.31,HDFC ERGO,Discharged Home,Yes,14
+ADM-10678,PAT-1052,61,Male,Orthopedics,Femur Fracture,Emergency,2026-03-30 00:00:00,2026-11-04 04:00:00,173800.97,HDFC ERGO,Transferred,No,219
+ADM-10264,PAT-1533,76,,Cardiology,Hypertension,Urgent,2025-02-24 02:00:00,2025-10-02 17:00:00,112784.9,ICICI Lombard,Discharged Home,No,220
+ADM-10617,PAT-1623,53,Male,Pulmonology,COPD Exacerbation,Emergency,2026-06-20 09:00:00,2026-06-21 13:00:00,12527.59,,Discharged Home,No,1
+ADM-10867,PAT-1441,35,Male,Orthopedics,Hip Fracture,Urgent,2026-04-17 17:00:00,2026-05-01 20:00:00,174856.65,ICICI Lombard,Discharged Home,No,14
+ADM-10656,PAT-1847,49,,Oncology,Breast Cancer,Emergency,2026-04-06 22:00:00,2026-06-21 07:00:00,226820.19,Ayushman Bharat,Rehab Facility,No,75
+ADM-11075,PAT-1157,55,Female,Pulmonology,Asthma,Elective,2026-04-19 14:00:00,2026-04-22 15:00:00,19301.86,,Against Medical Advice,No,3
+ADM-10831,PAT-1348,51,Male,Pulmonology,Pneumonia,Urgent,2025-12-12 23:00:00,2025-12-21 02:00:00,79733.72,Self-Pay,Rehab Facility,No,8
+ADM-10200,PAT-1074,58,Male,Orthopedics,Hip Fracture,Urgent,2025-06-13 13:00:00,2025-06-22 22:00:00,97215.1,Ayushman Bharat,Discharged Home,No,9
+ADM-10935,PAT-1771,23,Female,Orthopedics,Knee Osteoarthritis,Emergency,2026-08-08 00:00:00,2026-08-21 00:00:00,193352.7,Ayushman Bharat,Transferred,Yes,13
+ADM-11151,PAT-1401,86,Female,Cardiology,Hypertension,Elective,2026-05-20 09:00:00,2026-11-06 15:00:00,297930.23,,Rehab Facility,No,170
+ADM-10159,PAT-1576,81,Male,Neurology,Parkinson's Disease,Emergency,2025-04-03 01:00:00,2025-04-11 11:00:00,45064.93,ICICI Lombard,Discharged Home,Yes,8
+ADM-11124,PAT-1175,69,Female,Orthopedics,Hip Fracture,Urgent,2025-05-17 00:00:00,2025-05-21 10:00:00,46781.58,ICICI Lombard,Rehab Facility,Yes,4
+ADM-10031,PAT-1355,65,Male,Oncology,Colorectal Cancer,Emergency,2026-07-03 15:00:00,2026-11-03 22:00:00,56097.16,Self-Pay,Against Medical Advice,No,123
+ADM-10213,PAT-1450,27,Male,Pulmonology,Pneumonia,Emergency,2025-07-17 00:00:00,2025-11-07 00:00:00,91546.05,HDFC ERGO,Against Medical Advice,No,113
+ADM-10350,PAT-1464,24,Female,Pulmonology,Pulmonary Embolism,Urgent,2025-05-20 00:00:00,2025-05-27 04:00:00,41995.19,Self-Pay,Against Medical Advice,No,7
+ADM-10845,PAT-1655,88,Male,Orthopedics,Knee Osteoarthritis,Elective,2026-10-31 11:00:00,2026-12-11 15:00:00,90503.22,Ayushman Bharat,Against Medical Advice,Yes,41
+ADM-11096,PAT-1653,77,Male,Orthopedics,Lumbar Disc Herniation,Emergency,2025-06-07 02:00:00,2025-06-16 11:00:00,117772.7,HDFC ERGO,Discharged Home,No,9
+ADM-10888,PAT-1838,65,Male,Oncology,Colorectal Cancer,Emergency,2025-05-26 09:00:00,2025-07-05 21:00:00,178633.74,Ayushman Bharat,Rehab Facility,Yes,40
+ADM-10513,PAT-1835,18,Female,Cardiology,Heart Failure,Emergency,2025-02-19 09:00:00,2025-02-22 14:00:00,26490.62,HDFC ERGO,Against Medical Advice,No,3
+ADM-10133,PAT-1171,21,,Orthopedics,Hip Fracture,Elective,2025-08-19 17:00:00,2025-08-24 20:00:00,46027.38,ICICI Lombard,Discharged Home,No,5
+ADM-10189,PAT-1531,30,Female,Pulmonology,Pulmonary Embolism,Elective,2026-11-11 21:00:00,2026-11-23 04:00:00,142720.47,Ayushman Bharat,Against Medical Advice,No,11
+ADM-10665,PAT-1289,75,,Orthopedics,Femur Fracture,Elective,2026-03-22 12:00:00,2026-03-24 20:00:00,19663.81,,Discharged Home,No,2
+ADM-10173,PAT-1033,64,Female,Orthopedics,Lumbar Disc Herniation,Elective,2026-02-06 00:00:00,2026-06-13 00:00:00,96117.81,ICICI Lombard,Discharged Home,No,127
+ADM-10423,PAT-1069,75,Female,Oncology,Breast Cancer,Urgent,2026-08-25 22:00:00,2026-08-27 02:00:00,5678.53,HDFC ERGO,Rehab Facility,No,1
+ADM-10640,PAT-1762,83,Male,Neurology,Migraine,Elective,2026-05-15 17:00:00,2026-05-31 04:00:00,176265.88,HDFC ERGO,Discharged Home,Yes,15
+ADM-10176,PAT-1305,79,Male,Neurology,Migraine,Elective,2025-09-25 20:00:00,2025-10-17 01:00:00,142440.26,ICICI Lombard,Transferred,No,21
+ADM-10499,PAT-1430,76,Male,General Medicine,Sepsis,Elective,2025-05-21 19:00:00,2025-08-05 11:00:00,,ICICI Lombard,Rehab Facility,No,75
+ADM-10984,PAT-1326,38,Male,Oncology,Lung Carcinoma,Elective,2025-03-24 12:00:00,2025-04-05 21:00:00,69255.62,ICICI Lombard,Discharged Home,No,12
+ADM-10205,PAT-1815,87,Male,Pulmonology,Asthma,Urgent,2026-10-26 00:00:00,2026-10-27 00:00:00,9940.83,,Rehab Facility,Yes,1
+ADM-10123,PAT-1608,76,Male,Orthopedics,Hip Fracture,Elective,2025-07-12 19:00:00,2025-12-15 01:00:00,74793.95,Ayushman Bharat,Rehab Facility,No,155
+ADM-10106,PAT-1784,71,Male,General Medicine,Dengue Fever,Elective,2025-03-24 21:00:00,2025-04-05 06:00:00,61897.17,Star Health,Discharged Home,Yes,11
+ADM-11029,PAT-1589,23,Female,General Medicine,Urinary Tract Infection,Urgent,2026-07-11 19:00:00,2026-11-19 07:00:00,105572.72,ICICI Lombard,Rehab Facility,No,130
+ADM-11083,PAT-1179,72,Male,Cardiology,Acute Myocardial Infarction,Emergency,2025-01-31 00:00:00,2025-02-14 00:00:00,226792.87,Ayushman Bharat,Discharged Home,No,14
+ADM-10107,PAT-1305,87,Female,Oncology,Breast Cancer,Emergency,2026-04-17 11:00:00,2026-04-22 16:00:00,73575.96,Star Health,Transferred,No,5
+ADM-10398,PAT-1572,66,Female,Cardiology,Acute Myocardial Infarction,Urgent,2026-07-11 19:00:00,2026-09-11 03:00:00,10382.69,ICICI Lombard,Transferred,No,61
+ADM-11053,PAT-1319,46,Male,General Medicine,Type 2 Diabetes,Elective,2025-03-31 05:00:00,2025-10-04 07:00:00,111615.85,HDFC ERGO,Rehab Facility,No,187
+ADM-10195,PAT-1824,70,Male,Pulmonology,Asthma,Urgent,2026-07-21 20:00:00,2026-07-26 00:00:00,44091.23,HDFC ERGO,Rehab Facility,No,4
+ADM-10871,PAT-1573,37,Female,Pulmonology,Pulmonary Embolism,Urgent,2026-10-13 00:00:00,2026-10-18 00:00:00,65474.27,Ayushman Bharat,Transferred,Yes,5
+ADM-10892,PAT-1338,57,Male,Cardiology,Heart Failure,Urgent,2026-02-26 23:00:00,2026-10-02 14:00:00,124491.74,ICICI Lombard,Rehab Facility,No,217
+ADM-11015,PAT-1192,66,Female,Cardiology,Hypertension,Urgent,2026-01-23 00:00:00,2026-11-02 00:00:00,123386.98,,Against Medical Advice,No,283
+ADM-10903,PAT-1379,72,Female,Neurology,Ischemic Stroke,Urgent,2026-04-13 00:00:00,2026-11-04 00:00:00,5760.66,,Transferred,No,205
+ADM-10500,PAT-1674,71,Female,Orthopedics,Femur Fracture,Emergency,2025-01-16 00:00:00,2025-01-19 06:00:00,28184.9,Ayushman Bharat,Transferred,No,3
+ADM-10585,PAT-1198,20,Male,Pulmonology,Pneumonia,Urgent,2026-01-13 03:00:00,2026-11-01 16:00:00,5117.07,Ayushman Bharat,Discharged Home,No,292
+ADM-10660,PAT-1824,78,Female,Neurology,Ischemic Stroke,Elective,2025-12-30 00:00:00,2026-01-13 00:00:00,93143.15,Self-Pay,Rehab Facility,Yes,14
+ADM-10029,PAT-1229,23,,Cardiology,Acute Myocardial Infarction,Emergency,2026-07-10 00:00:00,2026-09-29 00:00:00,89178.23,,Discharged Home,No,81
+ADM-10593,PAT-1314,48,,Orthopedics,Hip Fracture,Urgent,2025-08-09 04:00:00,2025-09-19 13:00:00,85522.39,,Against Medical Advice,No,41
+ADM-10017,PAT-1003,34,Female,Neurology,Parkinson's Disease,Urgent,2026-03-14 17:00:00,2026-03-15 19:00:00,13087.32,HDFC ERGO,Discharged Home,No,1
+ADM-10275,PAT-1726,,Female,Neurology,Migraine,Emergency,2026-06-22 00:00:00,2026-06-28 00:00:00,40348.04,ICICI Lombard,Against Medical Advice,No,6
+ADM-10438,PAT-1493,48,Female,Orthopedics,Hip Fracture,Emergency,2026-03-22 22:00:00,2026-03-24 01:00:00,8954.25,,Transferred,No,1
+ADM-10649,PAT-1834,23,Male,Pulmonology,Pulmonary Embolism,Urgent,2026-06-20 01:00:00,2026-06-27 12:00:00,45866.63,Ayushman Bharat,Discharged Home,No,7
+ADM-10956,PAT-1046,50,Male,Cardiology,Heart Failure,Elective,2025-03-30 13:00:00,2025-04-08 15:00:00,98061.2,Self-Pay,Against Medical Advice,No,9
+ADM-11059,PAT-1678,25,Female,Orthopedics,Hip Fracture,Emergency,2026-02-27 03:00:00,2026-12-03 12:00:00,223417.45,Star Health,Rehab Facility,No,279
+ADM-11078,PAT-1069,44,Male,Orthopedics,Femur Fracture,Elective,2025-05-22 11:00:00,2025-06-01 14:00:00,113593.38,Star Health,Rehab Facility,No,10
+ADM-10938,PAT-1151,57,,Pulmonology,Pulmonary Embolism,Elective,2025-08-14 06:00:00,2025-08-23 12:00:00,122785.69,,Discharged Home,No,9
+ADM-10534,PAT-1740,19,Female,Neurology,Migraine,Urgent,2026-06-22 12:00:00,2026-07-09 14:00:00,182433.24,,Rehab Facility,No,17
+ADM-10235,PAT-1561,87,Female,Oncology,Lymphoma,Urgent,2026-10-14 18:00:00,2026-10-29 03:00:00,127059.67,HDFC ERGO,Rehab Facility,No,14
+ADM-10191,PAT-1105,22,Male,Oncology,Lung Carcinoma,Urgent,2026-07-10 05:00:00,2026-09-26 20:00:00,77381.15,Self-Pay,Against Medical Advice,No,78
+ADM-10733,PAT-1226,39,Female,Orthopedics,Hip Fracture,Emergency,2025-02-09 21:00:00,2025-08-09 04:00:00,40794.9,,Against Medical Advice,No,180
+ADM-10305,PAT-1542,64,,Oncology,Breast Cancer,Elective,2026-10-04 21:00:00,2026-10-12 02:00:00,41422.96,Star Health,Discharged Home,No,7
+ADM-10406,PAT-1538,81,Female,Neurology,Ischemic Stroke,Emergency,2025-08-13 06:00:00,2025-08-28 10:00:00,186150.35,Star Health,Rehab Facility,No,15
+ADM-11189,PAT-1647,58,Female,Pulmonology,Asthma,Emergency,2026-10-22 02:00:00,2026-10-31 10:00:00,105834.3,Self-Pay,Transferred,Yes,9
+ADM-10599,PAT-1555,55,Male,General Medicine,Dengue Fever,Elective,2025-11-01 20:00:00,2025-11-03 06:00:00,9547.05,HDFC ERGO,Against Medical Advice,No,1
+ADM-10988,PAT-1106,32,Male,Neurology,Ischemic Stroke,Elective,2025-11-13 09:00:00,2025-11-18 20:00:00,30938.91,Ayushman Bharat,Transferred,No,5
+ADM-10766,PAT-1087,30,Male,Oncology,Lung Carcinoma,Urgent,2025-05-20 15:00:00,2025-06-06 00:00:00,166991.88,Ayushman Bharat,Rehab Facility,No,16
+ADM-10172,PAT-1452,70,Female,General Medicine,Type 2 Diabetes,Urgent,2025-06-17 00:00:00,2025-12-06 00:00:00,,Star Health,Transferred,Yes,172
+ADM-10775,PAT-1162,25,Female,General Medicine,Sepsis,Elective,2025-04-24 09:00:00,2025-04-27 14:00:00,35892.31,Ayushman Bharat,Transferred,No,3
+ADM-10566,PAT-1773,71,Female,Neurology,Parkinson's Disease,Emergency,2025-06-30 14:00:00,2025-07-12 01:00:00,153941.96,Ayushman Bharat,Transferred,No,11
+ADM-10740,PAT-1251,32,Female,Orthopedics,Hip Fracture,Emergency,2026-01-22 04:00:00,2026-01-23 09:00:00,10315.83,Self-Pay,Rehab Facility,No,1
+ADM-10518,PAT-1198,69,Female,Oncology,Lymphoma,Urgent,2026-03-20 03:00:00,2026-11-04 04:00:00,110105.79,HDFC ERGO,Against Medical Advice,Yes,229
+ADM-10136,PAT-1283,34,Female,Orthopedics,Knee Osteoarthritis,Urgent,2025-09-12 00:00:00,2025-11-26 00:00:00,136034.88,Ayushman Bharat,Rehab Facility,No,75
+ADM-10479,PAT-1148,34,Female,General Medicine,Urinary Tract Infection,Elective,2026-03-23 22:00:00,2026-11-03 15:00:00,161619.45,Ayushman Bharat,Transferred,No,224
+ADM-10494,PAT-1685,41,,Cardiology,Hypertension,Elective,2025-01-11 05:00:00,2025-08-11 11:00:00,83626.52,Star Health,Transferred,No,212
+ADM-10961,PAT-1826,54,Male,Pulmonology,Asthma,Elective,2025-01-08 22:00:00,2025-01-09 23:00:00,8910.54,ICICI Lombard,Against Medical Advice,No,1
+ADM-10616,PAT-1408,60,Male,Cardiology,Heart Failure,Emergency,2026-04-03 18:00:00,2026-04-20 22:00:00,132504.47,HDFC ERGO,Discharged Home,Yes,17
+ADM-10002,PAT-1459,18,,Orthopedics,Lumbar Disc Herniation,Elective,2025-06-09 06:00:00,2025-06-22 12:00:00,102833.95,Star Health,Against Medical Advice,Yes,13
+ADM-11173,PAT-1699,27,Female,General Medicine,Urinary Tract Infection,Elective,2025-04-20 04:00:00,2025-04-23 09:00:00,30278.76,HDFC ERGO,Transferred,No,3
+ADM-10469,PAT-1169,83,Female,Oncology,Lymphoma,Urgent,2025-10-06 06:00:00,2025-10-12 07:00:00,66713.14,Self-Pay,Rehab Facility,No,6
+ADM-11098,PAT-1478,55,Female,Neurology,Migraine,Urgent,2026-05-31 11:00:00,2026-06-17 20:00:00,104245.09,Ayushman Bharat,Transferred,No,17
+ADM-11093,PAT-1579,75,Male,Oncology,Breast Cancer,Emergency,2026-02-10 14:00:00,2026-02-14 02:00:00,25144.24,ICICI Lombard,Transferred,No,3
+ADM-10370,PAT-1815,38,Male,Orthopedics,Hip Fracture,Urgent,2026-05-10 04:00:00,2026-05-13 08:00:00,36114.25,Star Health,Rehab Facility,No,3
